@@ -1,0 +1,104 @@
+/* The road to Baby Roshan: the bar runs into the courier at its end. */
+.courier {
+  display: grid;
+  grid-template-columns: auto minmax(120px, 1fr) 118px auto;
+  align-items: center;
+  column-gap: 26px;
+  margin: 20px 0;
+  padding: 10px 24px;
+  border: 1px solid #a873ff59;
+  border-radius: 16px;
+  background: linear-gradient(100deg, #131b24 35%, #2b1a47);
+}
+.courier p {
+  margin: 0;
+  color: #cfd6df;
+}
+.courier .courier-count {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 650;
+}
+.courier-count strong {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.courier progress {
+  display: block;
+  appearance: none;
+  width: calc(100% + 40px);
+  height: 14px;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff1f;
+}
+.courier progress::-webkit-progress-bar {
+  background: #ffffff1f;
+}
+.courier progress::-webkit-progress-value {
+  border-radius: 14px;
+  background: linear-gradient(90deg, #7c4dff, #d65cff 70%, #ffb347);
+  transition: width 0.4s;
+}
+.courier img {
+  z-index: 1;
+  width: 118px;
+  height: auto;
+  filter: drop-shadow(0 5px 12px #0009);
+}
+.courier[data-done="true"] {
+  border-color: #ffb347;
+}
+.courier[data-done="true"] img {
+  filter: drop-shadow(0 0 14px #ffb347b3);
+}
+.courier-act .act {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.side .courier {
+  grid-template-columns: minmax(0, 1fr) 118px;
+  margin: 0;
+}
+.side .courier {
+  gap: 10px 8px;
+  padding: 16px 18px;
+}
+.side .courier progress {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  width: 100%;
+}
+.side .courier img {
+  width: 112px;
+}
+.side .courier-act {
+  grid-column: 1 / -1;
+}
+@media (max-width: 900px) {
+  .courier {
+    grid-template-columns: minmax(0, 1fr) 104px;
+    gap: 10px 12px;
+    padding: 16px;
+  }
+  .courier progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+  }
+  .courier img {
+    width: 104px;
+  }
+  .courier-act {
+    grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .courier progress::-webkit-progress-value {
+    transition: none;
+  }
+}

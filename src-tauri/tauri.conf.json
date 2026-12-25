@@ -1,0 +1,42 @@
+{
+  "productName": "Aegis",
+  "version": "1.15.1",
+  "identifier": "local.midway.aegis",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Aegis",
+        "width": 1360,
+        "height": 900,
+        "minWidth": 800,
+        "minHeight": 600,
+        "dragDropEnabled": false,
+        "decorations": false,
+        "backgroundColor": "#0b1016"
+      }
+    ],
+    "security": {
+      "capabilities": [
+        {
+          "identifier": "main",
+          "windows": ["main"],
+          "permissions": [
+            "core:default",
+            "core:window:allow-minimize",
+            "core:window:allow-toggle-maximize",
+            "core:window:allow-close",
+            "core:window:allow-start-dragging"
+          ]
+        }
+      ],
+      "csp": "default-src 'self' ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; media-src blob:; img-src 'self' data: blob:"
+    }
+  },
+  "bundle": { "active": false }
+}

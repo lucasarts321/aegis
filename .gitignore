@@ -1,0 +1,19 @@
+node_modules/
+dist/
+release/
+.work/
+target/
+src-tauri/gen/
+*.zip
+*.sqlite*
+*.log
+.env*
+*.key
+
+# Valve's pictures. Run npm run art to copy them from your own Dota folder.
+reference/**/*.png
+reference/renders/
+scripts/vision-*.png
+
+# Screenshots written by the browser tests
+docs/**/*.png

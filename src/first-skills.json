@@ -1,0 +1,46 @@
+{
+  "Hoodwink": {
+    "start": "Acorn Shot",
+    "max": "Acorn Shot",
+    "avoid": "Bushwhack"
+  },
+  "Sniper": {
+    "start": "Assassinate"
+  },
+  "Gyrocopter": {
+    "max": "Rocket Barrage",
+    "avoid": "Homing Missile"
+  },
+  "Kunkka": {
+    "max": "Torrent"
+  },
+  "Legion Commander": {
+    "start": "Gladiators, Unite!"
+  },
+  "Snapfire": {
+    "start": "Lil' Shredder",
+    "max": "Lil' Shredder",
+    "avoid": "Scatterblast"
+  },
+  "Techies": {
+    "start": "Reactive Tazer"
+  },
+  "Venomancer": {
+    "max": "Snakekiss"
+  },
+  "Void Spirit": {
+    "start": "Astral Step",
+    "max": "Aether Remnant"
+  },
+  "Windranger": {
+    "start": "Windrun"
+  },
+  "Muerta": {
+    "start": "The Calling",
+    "max": "The Calling",
+    "avoid": "Gunslinger"
+  },
+  "Timbersaw": {
+    "start": "Chakram"
+  }
+}

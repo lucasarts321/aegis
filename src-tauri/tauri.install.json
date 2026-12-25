@@ -1,0 +1,27 @@
+{
+  "mainBinaryName": "Aegis",
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "category": "Game",
+    "shortDescription": "Aegis",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.ico"],
+    "resources": {
+      "../reference/dota/catalog.json": "reference/dota/catalog.json",
+      "../reference/midway/catalog.json": "reference/midway/catalog.json",
+      "../LICENSE": "LICENSE.txt",
+      "../THIRD-PARTY.md": "THIRD-PARTY.md",
+      "../third-party/": "third-party/",
+      "../third-party/": "third-party/",
+      "../docs/quick-start.md": "quick-start.md",
+      "gen/update-source.txt": "update-source.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "languages": ["English"]
+      }
+    }
+  }
+}

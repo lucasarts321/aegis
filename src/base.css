@@ -1,0 +1,414 @@
+:root {
+  font:
+    15px/1.55 "Manrope Variable",
+    sans-serif;
+  --gold: #ebc583;
+  --panel: #171c21;
+  --line: #333b42;
+  --muted: #a8adb7;
+  color: #f6f4ef;
+  color-scheme: dark;
+  accent-color: var(--gold);
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  transition:
+    background 0.16s,
+    color 0.16s;
+}
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.bar {
+  border-bottom: 1px solid #b9995a47;
+  background: #0b0f13;
+}
+.bar > div,
+.workspace {
+  width: min(1280px, 91%);
+  margin: auto;
+}
+.bar > div,
+.brand,
+.bar nav,
+.tools,
+.bar button,
+.primary,
+.history .row {
+  display: flex;
+  align-items: center;
+}
+.bar > div,
+.history .row {
+  justify-content: space-between;
+}
+.brand {
+  font:
+    600 24px Cinzel,
+    serif;
+  letter-spacing: 0.14em;
+  gap: 10px;
+  color: #f1d59e;
+}
+.bar nav {
+  gap: clamp(3px, 0.65vw, 12px);
+}
+.bar button,
+.primary,
+.history button {
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 650;
+  padding: 10px 14px;
+  border-radius: 4px;
+  color: var(--muted);
+}
+.bar nav button {
+  height: 68px;
+  position: relative;
+  border-radius: 0;
+  padding: 0 9px;
+}
+.bar button:hover,
+.history button:hover,
+.close:hover {
+  color: #fff;
+  background: #ffffff09;
+}
+.bar button[aria-current],
+.bar .pair {
+  color: var(--gold);
+}
+.bar button[aria-current]:after {
+  content: "";
+  background: var(--gold);
+  height: 2px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.tools {
+  gap: 10px;
+}
+.bar .pair {
+  border: 1px solid #ebc58350;
+  background: #ebc58309;
+}
+.workspace {
+  padding: 34px 0 40px;
+}
+.settings,
+.history article,
+.history details,
+.history form,
+.toast {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 28px;
+}
+.settings {
+  color: inherit;
+  width: min(435px, 94vw);
+  box-shadow: 0 28px 90px #0009;
+}
+.settings::backdrop {
+  background: #06090ec9;
+  backdrop-filter: blur(6px);
+}
+.close {
+  position: absolute;
+  right: 20px;
+  top: 22px;
+  padding: 8px;
+}
+.settings h2,
+.history h2,
+.history h1 {
+  margin: 0;
+  font-family: Cinzel, serif;
+  font-weight: 600;
+}
+.settings p,
+.history p,
+.history small {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.settings label,
+.history label {
+  display: block;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.settings select,
+.settings input[type="range"],
+.history input,
+.history select {
+  display: block;
+  width: 100%;
+  background: #101318;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  margin: 6px 0 0;
+}
+.primary,
+.history button.primary,
+.history button.primary:hover {
+  color: #221a0e;
+  background: var(--gold);
+  justify-content: center;
+  padding: 12px 18px;
+  font-weight: 800;
+}
+.primary:hover {
+  filter: brightness(1.08);
+}
+.settings .primary {
+  width: 100%;
+}
+.code {
+  text-align: center;
+}
+.toast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.history {
+  max-width: 940px;
+  margin: auto;
+}
+.history article,
+.history form,
+.history details {
+  margin: 20px 0;
+}
+.history strong,
+.history summary {
+  color: var(--gold);
+}
+.history summary {
+  cursor: pointer;
+}
+.numbers,
+.history form,
+.roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+.history label {
+  margin: 0;
+}
+.history .notes {
+  grid-column: 1/-1;
+}
+.numbers,
+.roster {
+  margin-top: 22px;
+}
+.numbers b {
+  display: block;
+  font-size: 23px;
+}
+.history article button {
+  padding: 4px 0;
+  font-size: 13px;
+}
+body {
+  background: radial-gradient(ellipse at 50% 0, #1e252a, transparent 70%)
+    #0b0f13;
+  min-height: 100dvh;
+  isolation: isolate;
+}
+.bar nav button[aria-current] {
+  background: linear-gradient(0deg, #f9c56b14, transparent 80%);
+}
+.bar nav button[aria-current]:before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  position: absolute;
+  bottom: -2px;
+  left: calc(50% - 3px);
+  transform: rotate(45deg);
+  background: var(--gold);
+  box-shadow: 0 0 10px #ffa736a8;
+}
+.history .journal-title,
+.journal-items {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.history .journal-art,
+.journal-items button {
+  padding: 0;
+  display: flex;
+}
+.journal-title .art {
+  width: 108px;
+  aspect-ratio: 1.77;
+  border-radius: 3px;
+}
+.journal-items {
+  gap: 9px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.journal-items .art {
+  height: 40px;
+  border-radius: 2px;
+}
+.journal-items .art img {
+  width: auto;
+}
+.roster > span {
+  display: grid;
+  gap: 6px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 650;
+  align-self: start;
+}
+.roster .art {
+  width: 100%;
+  aspect-ratio: 1.77;
+  border-radius: 3px;
+}
+.history .art:hover {
+  outline: 1px solid var(--gold);
+}
+@media (max-width: 1280px) {
+  .bar > div,
+  .workspace {
+    width: 94%;
+  }
+  .bar nav {
+    gap: 5px;
+  }
+  .bar button,
+  .bar nav button {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 1120px) {
+  .bar > div {
+    flex-wrap: wrap;
+    padding-top: 12px;
+  }
+  .bar nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .bar nav button {
+    height: 50px;
+  }
+}
+@media (max-width: 800px) {
+  .bar nav button {
+    font-size: 13px;
+    padding-inline: 4px;
+    gap: 4px;
+  }
+}
+@media (max-width: 460px) {
+  .bar nav {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .bar nav button {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 690px) {
+  .bar button,
+  .bar nav button {
+    font-size: 12px;
+    gap: 4px;
+    padding: 8px 4px;
+  }
+  .brand {
+    font-size: 17px;
+    gap: 4px;
+  }
+  .brand img {
+    width: 30px;
+  }
+  .tools {
+    gap: 4px;
+  }
+  .workspace {
+    padding-top: 16px;
+  }
+  .journal-title .art {
+    width: 65px;
+  }
+  .history article {
+    padding: 14px;
+  }
+  .journal-title small {
+    font-size: 11px;
+  }
+  .history .journal-title {
+    gap: 9px;
+  }
+  .history h2 {
+    font-size: 17px;
+  }
+  .history h1 {
+    font-size: 20px;
+  }
+  .bar nav svg {
+    display: none;
+  }
+}
+@media (max-width: 435px) {
+  .bar nav button {
+    font-size: 11px;
+    padding-inline: 1px;
+  }
+  .bar nav {
+    gap: 2px;
+  }
+}
+@media (max-width: 350px) {
+  .bar nav button {
+    font-size: 10px;
+  }
+  .tools svg {
+    display: none;
+  }
+  .bar .tools button[aria-label] svg {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

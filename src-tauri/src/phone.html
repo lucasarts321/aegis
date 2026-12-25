@@ -1,0 +1,2243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1016" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Aegis" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>AEGIS · Midway coach</title>
+    <style>
+      /* phone.rs fills in the files, so the page needs no other request. */
+      @font-face {
+        font-family: Manrope;
+        font-weight: 200 800;
+        src: url("{{manrope}}") format("woff2");
+      }
+      @font-face {
+        font-family: Cinzel;
+        font-weight: 600;
+        src: url("{{cinzel}}") format("woff2");
+      }
+      :root {
+        --gold: #f3ca86;
+        --mint: #7fe0b4;
+        --sub: #aab6c2;
+        --line: #ffffff1c;
+        --surface: #141c25;
+        --ink: #f7f6f2;
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.45 Manrope,
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        -webkit-text-size-adjust: 100%;
+        background: #0b1016;
+        overflow-wrap: anywhere;
+      }
+      main {
+        margin: auto;
+        max-width: 580px;
+        padding: env(safe-area-inset-top, 0px)
+          max(17px, env(safe-area-inset-right))
+          calc(env(safe-area-inset-bottom, 0px) + 20px)
+          max(17px, env(safe-area-inset-left));
+      }
+      h1,
+      h2,
+      p,
+      dl,
+      dd,
+      ol,
+      ul {
+        margin: 0;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      svg {
+        width: 18px;
+        height: 18px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.85;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        vertical-align: middle;
+        flex: none;
+      }
+      button,
+      summary {
+        -webkit-tap-highlight-color: transparent;
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      button {
+        padding: 0;
+        background: transparent;
+        border: 0;
+        font: inherit;
+        color: inherit;
+      }
+      button:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--mint);
+        outline-offset: 3px;
+      }
+      button:active,
+      summary:active {
+        opacity: 0.65;
+      }
+      header,
+      .logo,
+      #link,
+      .nameplate,
+      .label,
+      .line,
+      .heading,
+      .price,
+      .group,
+      summary,
+      .later li,
+      .note,
+      footer,
+      .slots,
+      .slot,
+      button {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+      }
+      header,
+      .line,
+      summary,
+      footer,
+      .price {
+        justify-content: space-between;
+      }
+      header {
+        height: 56px;
+        border-bottom: 1px solid var(--line);
+      }
+      .logo {
+        font:
+          600 18px Cinzel,
+          serif;
+        color: #f3d9ac;
+        letter-spacing: 0.12em;
+      }
+      .logo svg {
+        width: 30px;
+        height: 32px;
+        stroke: none;
+      }
+      #link {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--gold);
+      }
+      #link.on {
+        color: var(--mint);
+      }
+      #warning {
+        padding: 12px 0;
+        color: var(--gold);
+        font-size: 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      #link svg {
+        width: 16px;
+        height: 16px;
+      }
+      .nameplate {
+        gap: 12px;
+        padding: 13px 0 11px;
+      }
+      .nameplate h2 {
+        font-size: 21px;
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+      }
+      #mode {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--sub);
+        margin-top: 3px;
+      }
+      .slot {
+        position: relative;
+        background: #101821;
+        color: #9aabbc;
+        justify-content: center;
+        border: 1px solid #ffffff21;
+        border-radius: 8px;
+        overflow: hidden;
+        aspect-ratio: 1.16;
+        isolation: isolate;
+      }
+      .slot img {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+      #heroArt .slot {
+        width: 60px;
+        aspect-ratio: 1.43;
+      }
+      .who {
+        flex: 1;
+        min-width: 0;
+      }
+      .purse {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .purse dt {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+      .purse dd {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 19px;
+        font-weight: 800;
+      }
+      .purse svg {
+        width: 17px;
+        height: 17px;
+      }
+      .coin,
+      .price b {
+        color: var(--gold);
+      }
+      .lives svg {
+        color: #ff8984;
+        fill: currentColor;
+        stroke-width: 1;
+      }
+      #card {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        padding: 16px 18px 18px;
+        background: var(--surface);
+        border: 1px solid #f3ca8659;
+        border-radius: 16px;
+        box-shadow: 0 12px 30px #0003;
+      }
+      #card:before {
+        content: "";
+        height: 1px;
+        position: absolute;
+        top: 0;
+        left: 10%;
+        right: 10%;
+        background: linear-gradient(90deg, transparent, #ffdea1, transparent);
+      }
+      #card.idle {
+        border-color: #395064;
+        background: linear-gradient(135deg, #192734, #121922);
+      }
+      #card.idle:before {
+        background: linear-gradient(90deg, transparent, #81bcce, transparent);
+      }
+      #card.idle .label {
+        color: #afcfe8;
+      }
+      .label {
+        color: var(--gold);
+        font-size: 14px;
+        font-weight: 680;
+        line-height: 1.5;
+      }
+      .label svg {
+        width: 17px;
+        height: 17px;
+      }
+      #speak {
+        height: 44px;
+        width: 44px;
+        flex: none;
+        border-radius: 50%;
+        justify-content: center;
+        margin: -4px -5px -4px 0;
+        border: 1px solid #ffffff29;
+        background: #ffffff07;
+      }
+      #speak svg {
+        width: 20px;
+        height: 20px;
+      }
+      #speak[aria-pressed="true"] {
+        color: #12151a;
+        background: var(--gold);
+      }
+      .heading {
+        gap: 13px;
+        margin: 5px 0 12px;
+      }
+      #primary .slot {
+        width: 68px;
+        aspect-ratio: 1;
+        border-color: #c6a7749e;
+        color: var(--gold);
+        background: #241f17;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px #0003;
+      }
+      #primary svg {
+        width: 32px;
+        height: 32px;
+      }
+      h1 {
+        font-size: clamp(26px, 7.6vw, 34px);
+        font-weight: 740;
+        line-height: 1.11;
+        letter-spacing: -0.037em;
+        text-wrap: balance;
+      }
+      #reason,
+      #state p {
+        color: #d1d8df;
+        font-size: 15px;
+        line-height: 1.5;
+        text-wrap: pretty;
+        white-space: pre-line;
+      }
+      #effect {
+        color: #ffda9c;
+        font-size: 14px;
+        font-weight: 590;
+        margin-bottom: 9px;
+      }
+      .price {
+        font-size: 14px;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        margin-top: 16px;
+      }
+      .price span {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .price b {
+        font-size: 18px;
+      }
+      .price svg {
+        width: 16px;
+        height: 16px;
+        color: var(--gold);
+      }
+      .price .balance {
+        color: var(--sub);
+      }
+      .price .balance b {
+        color: var(--ink);
+      }
+      .later,
+      #notes {
+        list-style: none;
+        padding: 0;
+      }
+      .later li {
+        padding-top: 12px;
+        margin-top: 12px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+        font-weight: 600;
+        gap: 10px;
+      }
+      .later .slot {
+        width: 44px;
+        flex: none;
+      }
+      .later small {
+        display: block;
+        color: var(--sub);
+        font-weight: 500;
+      }
+      .later .group {
+        margin-left: auto;
+        color: var(--gold);
+      }
+      #steps {
+        list-style: none;
+        padding: 0;
+      }
+      #steps {
+        display: grid;
+        gap: 4px;
+        margin: 0 -10px;
+      }
+      #steps li {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        padding: 13px 12px;
+        border: 1px solid transparent;
+        border-radius: 14px;
+      }
+      #steps li.now {
+        border-color: #f3ca8666;
+        background: #f3ca8617;
+      }
+      #steps li.now.free {
+        border-color: #7fe0b466;
+        background: #7fe0b414;
+      }
+      #steps .pic {
+        position: relative;
+        flex: none;
+      }
+      #steps .slot {
+        width: 62px;
+        height: 48px;
+        aspect-ratio: auto;
+        border-radius: 9px;
+        color: var(--gold);
+      }
+      #steps .pic i {
+        position: absolute;
+        z-index: 2;
+        left: -7px;
+        top: -7px;
+        display: grid;
+        place-items: center;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #33404c;
+        color: #fff;
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 800;
+      }
+      #steps .now .pic i {
+        background: var(--gold);
+        color: #291f10;
+      }
+      #steps .done .pic i {
+        background: var(--mint);
+        color: #0d231a;
+      }
+      #steps .pic i svg {
+        width: 15px;
+        stroke-width: 3;
+      }
+      #steps .done :is(b, small, .group) {
+        color: var(--sub);
+      }
+      #steps .done .slot img {
+        opacity: 0.5;
+      }
+      #steps .text {
+        flex: 1;
+        min-width: 0;
+      }
+      #steps b {
+        display: block;
+        font-size: 18px;
+        font-weight: 800;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+      }
+      #steps .now b {
+        font-size: 20px;
+      }
+      #steps small {
+        display: block;
+        margin-top: 2px;
+        color: #c9d2da;
+        font-size: 14px;
+      }
+      #steps .effect {
+        color: var(--gold);
+        font-weight: 600;
+      }
+      #steps .into {
+        color: var(--mint);
+        font-weight: 600;
+      }
+      #steps .group {
+        flex: none;
+        gap: 5px;
+        color: var(--gold);
+        font-size: 18px;
+        font-weight: 800;
+      }
+      #steps .group svg {
+        width: 15px;
+        height: 15px;
+      }
+      #steps .free :is(.slot, .group) {
+        color: var(--mint);
+      }
+      #steps .free .slot {
+        border: 0;
+        background: #7fe0b41f;
+      }
+      #left {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 10px;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        font-weight: 650;
+      }
+      #left b {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: var(--gold);
+        font-size: 19px;
+        font-weight: 800;
+      }
+      .planned #source,
+      .planned .heading {
+        margin: 0;
+      }
+      .planned .line {
+        align-items: center;
+        margin-bottom: 12px;
+      }
+      .planned h1 {
+        font-size: 19px;
+        line-height: 1.25;
+        letter-spacing: -0.015em;
+      }
+      #home {
+        display: grid;
+        gap: 12px;
+        padding-top: 14px;
+      }
+      #home section {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--surface);
+      }
+      #home .next {
+        overflow: hidden;
+        border-color: #f3ca8640;
+      }
+      #home .face {
+        position: relative;
+      }
+      #home .face .slot {
+        width: 100%;
+        height: 176px;
+        aspect-ratio: auto;
+        border: 0;
+        border-radius: 0;
+      }
+      #home .face img {
+        object-position: 50% 25%;
+      }
+      #home .large .slot {
+        height: 270px;
+        background: radial-gradient(#4a3a6b, transparent 68%);
+      }
+      #home .large .slot svg {
+        display: none;
+      }
+      #home .large img {
+        object-fit: contain;
+        object-position: 50% 0;
+      }
+      #home .face:after {
+        content: "";
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        background: linear-gradient(#141c2500 30%, var(--surface));
+      }
+      #home .face div {
+        position: absolute;
+        z-index: 2;
+        left: 18px;
+        right: 18px;
+        bottom: 6px;
+      }
+      #home .face p {
+        color: var(--gold);
+        font-weight: 750;
+        text-shadow: 0 1px 6px #000;
+      }
+      #home h1 {
+        font-size: 36px;
+        font-weight: 800;
+        line-height: 1.1;
+      }
+      #home .about {
+        padding: 4px 18px 18px;
+      }
+      #home h2 {
+        margin: 14px 0 12px;
+        font-size: 15px;
+        font-weight: 750;
+      }
+      #home ul {
+        display: grid;
+        gap: 14px;
+        padding: 0;
+        list-style: none;
+      }
+      #home li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 15px;
+        font-weight: 650;
+      }
+      #home li .slot {
+        flex: none;
+        width: 40px;
+        aspect-ratio: 1;
+        border: 0;
+        border-radius: 50%;
+      }
+      #home li span:nth-child(2) {
+        flex: 1;
+      }
+      #home li:first-child b {
+        color: var(--gold);
+      }
+      #home .courier {
+        padding: 10px 18px 16px;
+        border-color: #a873ff66;
+        background: linear-gradient(110deg, #141c25 30%, #2e1b4d);
+      }
+      #home .courier p {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-weight: 700;
+      }
+      #home .courier p b {
+        font-size: 32px;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+      }
+      #home .courier img {
+        width: 82px;
+        margin-left: auto;
+        -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent);
+        mask-image: radial-gradient(closest-side, #000 55%, transparent);
+      }
+      #home progress {
+        display: block;
+        appearance: none;
+        -webkit-appearance: none;
+        width: 100%;
+        height: 10px;
+        margin-top: 4px;
+        border: 0;
+        border-radius: 10px;
+        overflow: hidden;
+        background: #ffffff1f;
+      }
+      #home progress::-webkit-progress-bar {
+        background: #ffffff1f;
+      }
+      #home progress::-webkit-progress-value {
+        border-radius: 10px;
+        background: linear-gradient(90deg, #7c4dff, #d65cff 70%, #ffb347);
+      }
+      #home .last {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 18px;
+      }
+      #home .last .slot {
+        width: 72px;
+        height: 48px;
+        aspect-ratio: auto;
+      }
+      #home .last div {
+        flex: 1;
+        font-size: 17px;
+        font-weight: 700;
+      }
+      #home .last small {
+        display: block;
+        color: var(--sub);
+        font-size: 13px;
+        font-weight: 500;
+      }
+      #home .badge {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        padding: 5px 12px;
+        border-radius: 20px;
+        background: #ffffff14;
+        font-size: 14px;
+        font-weight: 750;
+      }
+      #home .badge.Win {
+        background: #7fe0b41f;
+        color: var(--mint);
+      }
+      #home .badge svg {
+        width: 15px;
+        height: 15px;
+      }
+      #home > p {
+        margin-top: 4px;
+        text-align: center;
+        color: #cfd7de;
+        font-weight: 650;
+      }
+      #remind:not(:empty) {
+        margin-top: 12px;
+        padding: 4px 18px;
+        border: 1px solid #f3ca864d;
+        border-radius: 16px;
+        background: #1d1b17;
+      }
+      #remind > div {
+        display: flex;
+        gap: 12px;
+        padding: 12px 0;
+        font-size: 14.5px;
+      }
+      #remind > div + div {
+        border-top: 1px solid var(--line);
+      }
+      #remind svg {
+        width: 20px;
+        height: 20px;
+        color: var(--gold);
+      }
+      #remind b {
+        display: block;
+        font-size: 16px;
+      }
+      #remind span {
+        color: #d3dae1;
+      }
+      .callout {
+        display: flex;
+        gap: 11px;
+        margin: 0 0 13px;
+        padding: 12px 13px;
+        border: 1px solid #f0b04f66;
+        border-radius: 12px;
+        background: #f0b04f17;
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      .callout > svg {
+        width: 20px;
+        height: 20px;
+        margin-top: 1px;
+        color: #f6bd66;
+      }
+      .callout b,
+      .callout span {
+        display: block;
+      }
+      .callout span {
+        color: #dbe1e7;
+      }
+      #reroll.callout {
+        margin: 14px 0 0;
+        border-color: #7ee1bf66;
+        background: #7ee1bf14;
+      }
+      #reroll.callout > svg {
+        color: var(--mint);
+      }
+      #goal {
+        display: grid;
+        grid-template-columns: 68px minmax(0, 1fr);
+        align-items: center;
+        gap: 14px;
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+      }
+      #goal .slot {
+        width: 68px;
+      }
+      #goal p {
+        display: flex;
+        justify-content: space-between;
+        font-weight: 660;
+      }
+      #goal p b {
+        color: var(--gold);
+      }
+      #goal small {
+        color: var(--sub);
+        font-size: 14px;
+      }
+      #goal progress {
+        display: block;
+        appearance: none;
+        -webkit-appearance: none;
+        width: 100%;
+        height: 10px;
+        margin: 7px 0;
+        border: 0;
+        border-radius: 9px;
+        overflow: hidden;
+        background: #ffffff1c;
+      }
+      #goal progress::-webkit-progress-bar {
+        background: #ffffff1c;
+      }
+      #goal progress::-webkit-progress-value {
+        background: var(--gold);
+        border-radius: 9px;
+      }
+      #bank {
+        color: #e6ebf0;
+        font-size: 15px;
+        margin-top: 10px;
+      }
+      #extra section {
+        margin-top: 12px;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface);
+      }
+      #extra h2 {
+        font-size: 15px;
+        font-weight: 680;
+      }
+      #extra ul {
+        margin-top: 5px;
+        padding-left: 19px;
+        color: #d1d8df;
+        font-size: 14px;
+      }
+      #extra ul:has(> :only-child) {
+        list-style: none;
+        padding-left: 0;
+      }
+      #extra li + li {
+        margin-top: 5px;
+      }
+      .note {
+        align-items: flex-start;
+        margin-top: 12px;
+        font-size: 14px;
+        color: #e1e6eb;
+        padding: 4px 1px;
+        gap: 10px;
+      }
+      .note svg {
+        color: var(--gold);
+        margin-top: 2px;
+      }
+      #loadout {
+        margin-top: 22px;
+      }
+      #loadout h2 {
+        font-size: 16px;
+        font-weight: 640;
+        letter-spacing: -0.01em;
+      }
+      #loadout summary {
+        list-style: none;
+        min-height: 44px;
+        margin-top: -6px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary > svg {
+        color: var(--sub);
+      }
+      details[open] summary > svg {
+        transform: rotate(180deg);
+      }
+      #loadout h2 svg {
+        color: var(--gold);
+      }
+      #names,
+      #full p {
+        color: var(--sub);
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 0 0 10px;
+      }
+      .slots {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 6px;
+      }
+      .slots .slot {
+        aspect-ratio: 1.1;
+      }
+      .slot.empty {
+        border-style: dashed;
+        border-color: #ffffff24;
+        color: #506174;
+        background: #0e151c;
+      }
+      #stats {
+        margin-top: 10px;
+        color: #d5e0ed;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      #souvenirs {
+        margin-top: 14px;
+        flex-wrap: wrap;
+      }
+      #souvenirs .group {
+        gap: 6px;
+        font-size: 13px;
+        color: #d5e0ed;
+        margin-right: 6px;
+      }
+      #souvenirs .slot {
+        width: 32px;
+        aspect-ratio: 1;
+        border-radius: 50%;
+      }
+      #full {
+        border-top: 1px solid var(--line);
+        margin-top: 18px;
+      }
+      #full summary {
+        color: #cdd6e0;
+        font-weight: 570;
+        font-size: 14px;
+        min-height: 50px;
+        list-style: none;
+      }
+      footer {
+        margin-top: 12px;
+        color: #92a0af;
+        font-size: 12px;
+        gap: 10px;
+      }
+      footer svg {
+        width: 14px;
+        height: 14px;
+      }
+      #state {
+        padding: clamp(50px, 16vh, 160px) 4px 70px;
+      }
+      #state svg {
+        color: var(--gold);
+        width: 38px;
+        height: 38px;
+        margin-bottom: 18px;
+      }
+      #state p {
+        margin-top: 12px;
+      }
+      @media (max-width: 365px) {
+        main {
+          padding-inline: 12px;
+        }
+        #card {
+          padding: 12px 14px 16px;
+        }
+        .purse {
+          gap: 9px;
+        }
+        .purse dd {
+          font-size: 16px;
+        }
+        #heroArt .slot {
+          width: 52px;
+        }
+        #steps li {
+          padding-inline: 9px;
+        }
+        #primary .slot {
+          width: 53px;
+        }
+        .heading {
+          gap: 9px;
+        }
+        .slots {
+          gap: 4px;
+        }
+      }
+      @media (min-width: 670px) and (orientation: landscape) {
+        main {
+          max-width: 1030px;
+        }
+        header {
+          height: 50px;
+        }
+        #live {
+          display: grid;
+          grid-template-columns: minmax(210px, 36%) 1fr;
+          gap: 10px 20px;
+          align-items: start;
+          margin-top: 14px;
+        }
+        #player {
+          grid-column: 1;
+          grid-row: 1;
+        }
+        .nameplate {
+          padding: 0 0 10px;
+        }
+        #heroArt .slot {
+          width: 62px;
+        }
+        #player .nameplate {
+          flex-wrap: wrap;
+        }
+        #home {
+          grid-template-columns: 1fr 1fr;
+        }
+        #home .next {
+          grid-row: span 3;
+        }
+        #advice {
+          grid-column: 2;
+          grid-row: 1/4;
+        }
+        #loadout {
+          grid-column: 1;
+          grid-row: 2;
+          margin-top: 0;
+        }
+        h1 {
+          font-size: 26px;
+        }
+        .heading {
+          margin-top: 10px;
+        }
+        #primary .slot {
+          width: 56px;
+        }
+        #full {
+          margin-top: 10px;
+        }
+        #state {
+          padding: 36px 0;
+        }
+      }
+      #player {
+        position: relative;
+        isolation: isolate;
+      }
+      #player .wash {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        overflow: hidden;
+        mask-image: linear-gradient(transparent, #000 35%, transparent 95%);
+        pointer-events: none;
+      }
+      #player .wash img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: blur(20px);
+        opacity: 0.23;
+        transform: scale(1.2);
+      }
+      .nameplate h2 {
+        text-shadow: 0 2px 8px #0004;
+      }
+      #options {
+        border-top: 1px solid var(--line);
+        margin-top: 17px;
+        padding-top: 14px;
+      }
+      #options h2 {
+        font-size: 14px;
+        font-weight: 650;
+        color: var(--sub);
+      }
+      #options li:first-child {
+        padding-top: 0;
+        border-top: 0;
+      }
+      #options small {
+        line-height: 1.35;
+        font-size: 13px;
+        margin-top: 2px;
+      }
+      #options .slot {
+        width: 38px;
+        aspect-ratio: 1;
+      }
+      #options .group {
+        flex: none;
+      }
+      #now {
+        color: var(--gold);
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin: 9px 0;
+      }
+      #now svg {
+        width: 15px;
+      }
+      .slot.empty:before {
+        content: "";
+        width: 4px;
+        height: 4px;
+        background: #54606f;
+        border-radius: 50%;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        @keyframes appear {
+          from {
+            opacity: 0.65;
+            transform: translateY(3px);
+          }
+        }
+        .fresh .heading {
+          animation: appear 0.23s ease-out;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg aria-hidden="true" style="position: absolute; width: 0; height: 0">
+      <!-- prettier-ignore-start -->
+      <!-- glyphs -->
+      <symbol id="brand" viewBox="0 0 128 128">
+        <path
+          fill="#ebc583"
+          fill-rule="evenodd"
+          d="M64 8 115 34 105 83 64 119 23 83 13 34ZM64 20 26 40 34 77 64 104 94 77 102 40ZM64 30 88 80 64 68 40 80Z"
+        />
+      </symbol>
+      <symbol id="i-Wifi" viewBox="0 0 24 24">
+        <path d="M12 20h.01"></path>
+        <path d="M2 8.82a15 15 0 0 1 20 0"></path>
+        <path d="M5 12.859a10 10 0 0 1 14 0"></path>
+        <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+      </symbol>
+      <symbol id="i-WifiOff" viewBox="0 0 24 24">
+        <path d="M12 20h.01"></path>
+        <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+        <path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path>
+        <path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path>
+        <path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path>
+        <path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path>
+        <path d="m2 2 20 20"></path>
+      </symbol>
+      <symbol id="i-Volume2" viewBox="0 0 24 24">
+        <path
+          d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+        ></path>
+        <path d="M16 9a5 5 0 0 1 0 6"></path>
+        <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
+      </symbol>
+      <symbol id="i-Square" viewBox="0 0 24 24">
+        <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+      </symbol>
+      <symbol id="i-Coins" viewBox="0 0 24 24">
+        <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48"></path>
+        <path d="M15 6h1v4"></path>
+        <path d="m6.134 14.768.866-.5 2 3.464"></path>
+        <circle cx="16" cy="8" r="6"></circle>
+      </symbol>
+      <symbol id="i-Heart" viewBox="0 0 24 24">
+        <path
+          d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+        ></path>
+      </symbol>
+      <symbol id="i-ShoppingBag" viewBox="0 0 24 24">
+        <path d="M16 10a4 4 0 0 1-8 0"></path>
+        <path d="M3.103 6.034h17.794"></path>
+        <path
+          d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"
+        ></path>
+      </symbol>
+      <symbol id="i-Gem" viewBox="0 0 24 24">
+        <path d="M10.5 3 8 9l4 13 4-13-2.5-6"></path>
+        <path
+          d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z"
+        ></path>
+        <path d="M2 9h20"></path>
+      </symbol>
+      <symbol id="i-Gift" viewBox="0 0 24 24">
+        <path d="M12 7v14"></path>
+        <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"></path>
+        <path
+          d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"
+        ></path>
+        <rect x="3" y="7" width="18" height="4" rx="1"></rect>
+      </symbol>
+      <symbol id="i-ScanLine" viewBox="0 0 24 24">
+        <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+        <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+        <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+        <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+        <path d="M7 12h10"></path>
+      </symbol>
+      <symbol id="i-PiggyBank" viewBox="0 0 24 24">
+        <path
+          d="M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z"
+        ></path>
+        <path d="M16 10h.01"></path>
+        <path d="M2 8v1a2 2 0 0 0 2 2h1"></path>
+      </symbol>
+      <symbol id="i-Layers" viewBox="0 0 24 24">
+        <path
+          d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+        ></path>
+        <path
+          d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+        ></path>
+        <path
+          d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+        ></path>
+      </symbol>
+      <symbol id="i-Sparkles" viewBox="0 0 24 24">
+        <path
+          d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+        ></path>
+        <path d="M20 2v4"></path>
+        <path d="M22 4h-4"></path>
+        <circle cx="4" cy="20" r="2"></circle>
+      </symbol>
+      <symbol id="i-Shield" viewBox="0 0 24 24">
+        <path
+          d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+        ></path>
+      </symbol>
+      <symbol id="i-ChevronDown" viewBox="0 0 24 24">
+        <path d="m6 9 6 6 6-6"></path>
+      </symbol>
+      <symbol id="i-Pin" viewBox="0 0 24 24">
+        <path d="M12 17v5"></path>
+        <path
+          d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"
+        ></path>
+      </symbol>
+      <symbol id="i-Flag" viewBox="0 0 24 24">
+        <path
+          d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528"
+        ></path>
+      </symbol>
+      <symbol id="i-CircleAlert" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="12" x2="12" y1="8" y2="12"></line>
+        <line x1="12" x2="12.01" y1="16" y2="16"></line>
+      </symbol>
+      <symbol id="i-Smartphone" viewBox="0 0 24 24">
+        <rect x="6" y="2" width="12" height="20" rx="2" ry="2"></rect>
+        <path d="M12 18h.01"></path>
+      </symbol>
+      <symbol id="i-QrCode" viewBox="0 0 24 24">
+        <rect width="5" height="5" x="3" y="3" rx="1"></rect>
+        <rect width="5" height="5" x="16" y="3" rx="1"></rect>
+        <rect width="5" height="5" x="3" y="16" rx="1"></rect>
+        <path d="M21 16h-3a2 2 0 0 0-2 2v3"></path>
+        <path d="M21 21v.01"></path>
+        <path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
+        <path d="M3 12h.01"></path>
+        <path d="M12 3h.01"></path>
+        <path d="M12 16v.01"></path>
+        <path d="M16 12h1"></path>
+        <path d="M21 12v.01"></path>
+        <path d="M12 21v-1"></path>
+      </symbol>
+      <symbol id="i-ArrowRight" viewBox="0 0 24 24">
+        <path d="M5 12h14"></path>
+        <path d="m12 5 7 7-7 7"></path>
+      </symbol>
+      <symbol id="i-BadgeCheck" viewBox="0 0 24 24">
+        <path
+          d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"
+        ></path>
+        <path d="m16 9-5.5 5.5L8 12"></path>
+      </symbol>
+      <symbol id="i-Swords" viewBox="0 0 24 24">
+        <path d="m13 19 6-6"></path>
+        <path
+          d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5"
+        ></path>
+        <path
+          d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586"
+        ></path>
+        <path d="m16 16 4 4"></path>
+        <path d="m19 21 2-2"></path>
+        <path d="m5 14 4 4"></path>
+        <path d="m5 21-2-2"></path>
+        <path d="M7.5 16.5 4 20"></path>
+      </symbol>
+      <symbol id="i-Plus" viewBox="0 0 24 24">
+        <path d="M5 12h14"></path>
+        <path d="M12 5v14"></path>
+      </symbol>
+      <symbol id="i-Egg" viewBox="0 0 24 24">
+        <path d="M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12"></path>
+      </symbol>
+      <symbol id="i-WandSparkles" viewBox="0 0 24 24">
+        <path
+          d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"
+        ></path>
+        <path d="m14 7 3 3"></path>
+        <path d="M5 6v4"></path>
+        <path d="M19 14v4"></path>
+        <path d="M10 2v2"></path>
+        <path d="M7 8H3"></path>
+        <path d="M21 16h-4"></path>
+        <path d="M11 3H9"></path>
+      </symbol>
+      <symbol id="i-Hourglass" viewBox="0 0 24 24">
+        <path d="M5 22h14"></path>
+        <path d="M5 2h14"></path>
+        <path
+          d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"
+        ></path>
+        <path
+          d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"
+        ></path>
+      </symbol>
+      <symbol id="i-Dices" viewBox="0 0 24 24">
+        <rect width="12" height="12" x="2" y="10" rx="2" ry="2"></rect>
+        <path
+          d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6"
+        ></path>
+        <path d="M6 18h.01"></path>
+        <path d="M10 14h.01"></path>
+        <path d="M15 6h.01"></path>
+        <path d="M18 9h.01"></path>
+      </symbol>
+      <symbol id="i-ArrowUpFromLine" viewBox="0 0 24 24">
+        <path d="m18 9-6-6-6 6"></path>
+        <path d="M12 3v14"></path>
+        <path d="M5 21h14"></path>
+      </symbol>
+      <symbol id="i-ArrowDownToLine" viewBox="0 0 24 24">
+        <path d="M12 17V3"></path>
+        <path d="m6 11 6 6 6-6"></path>
+        <path d="M19 21H5"></path>
+      </symbol>
+      <symbol id="i-LockKeyhole" viewBox="0 0 24 24">
+        <circle cx="12" cy="16" r="1"></circle>
+        <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+        <path d="M7 10V7a5 5 0 0 1 10 0v3"></path>
+      </symbol>
+      <symbol id="i-Pause" viewBox="0 0 24 24">
+        <rect x="14" y="3" width="5" height="18" rx="1"></rect>
+        <rect x="5" y="3" width="5" height="18" rx="1"></rect>
+      </symbol>
+      <symbol id="i-Eye" viewBox="0 0 24 24">
+        <path
+          d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+        ></path>
+        <circle cx="12" cy="12" r="3"></circle>
+      </symbol>
+      <symbol id="i-Check" viewBox="0 0 24 24">
+        <path d="M20 6 9 17l-5-5"></path>
+      </symbol>
+      <symbol id="i-Trophy" viewBox="0 0 24 24">
+        <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path>
+        <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path>
+        <path
+          d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"
+        ></path>
+        <path d="M4 22h16"></path>
+        <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path>
+        <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path>
+      </symbol>
+      <symbol id="i-X" viewBox="0 0 24 24">
+        <path d="M18 6 6 18"></path>
+        <path d="m6 6 12 12"></path>
+      </symbol>
+      <!-- end glyphs -->
+      <!-- prettier-ignore-end -->
+    </svg>
+    <main>
+      <header>
+        <div class="logo">
+          <svg aria-hidden="true"><use href="#brand" /></svg>AEGIS
+        </div>
+        <div id="link" role="status">Connecting</div>
+      </header>
+      <section id="state" aria-live="polite">
+        <svg aria-hidden="true"><use href="#i-Smartphone" /></svg>
+        <h1>Connecting to your PC</h1>
+        <p>Keep Aegis open on your desktop.</p>
+      </section>
+      <div id="home" hidden></div>
+      <div id="warning" role="status" hidden></div>
+      <div id="live" hidden>
+        <section id="player" aria-labelledby="hero">
+          <div class="wash" aria-hidden="true"></div>
+          <div class="nameplate">
+            <div id="heroArt"></div>
+            <div class="who">
+              <h2 id="hero"></h2>
+              <div id="mode"></div>
+            </div>
+            <dl class="purse">
+              <div>
+                <dt>Extra lives</dt>
+                <dd class="lives">
+                  <svg aria-hidden="true"><use href="#i-Heart" /></svg
+                  ><span id="lives"></span>
+                </dd>
+              </div>
+              <div>
+                <dt>Gold</dt>
+                <dd class="coin">
+                  <svg aria-hidden="true"><use href="#i-Coins" /></svg
+                  ><span id="gold"></span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+        <div id="advice">
+          <article id="card" aria-labelledby="title">
+            <div class="line">
+              <div class="label" id="source"></div>
+              <button
+                type="button"
+                id="speak"
+                aria-label="Read advice aloud"
+                aria-pressed="false"
+                hidden
+              ></button>
+            </div>
+            <div aria-live="polite" aria-atomic="true">
+              <div class="heading">
+                <div id="primary"></div>
+                <h1 id="title"></h1>
+              </div>
+              <div id="now"></div>
+              <div id="unread" class="callout" hidden></div>
+              <p id="effect"></p>
+              <p id="reason"></p>
+              <ol id="steps" aria-label="Shop plan" hidden></ol>
+              <div id="goal" hidden></div>
+            </div>
+            <ol id="later" class="later" start="2" aria-label="Then buy"></ol>
+            <div class="price" id="price">
+              <span
+                ><svg aria-hidden="true"><use href="#i-Coins" /></svg
+                ><b id="cost"></b><span id="costLabel"></span
+              ></span>
+              <span class="balance"
+                ><b id="remaining"></b><span id="after">gold left</span></span
+              >
+            </div>
+            <div id="left" hidden></div>
+            <p id="bank" hidden></p>
+            <div id="reroll" class="callout" hidden></div>
+          </article>
+          <div id="remind" aria-label="Don’t miss" role="group"></div>
+          <ul id="notes" aria-label="Considerations"></ul>
+          <div id="extra" hidden></div>
+          <section id="options" aria-labelledby="choices">
+            <h2 id="choices">Other choices</h2>
+            <ul class="later"></ul>
+          </section>
+          <details id="full">
+            <summary>
+              <span class="group"
+                ><svg aria-hidden="true"><use href="#i-Swords" /></svg>Full
+                advice</span
+              ><svg aria-hidden="true"><use href="#i-ChevronDown" /></svg>
+            </summary>
+            <p></p>
+          </details>
+        </div>
+        <section id="loadout" aria-labelledby="equipment">
+          <details>
+            <summary>
+              <h2 id="equipment" class="group">
+                <svg aria-hidden="true"><use href="#i-Layers" /></svg>Your build
+              </h2>
+              <svg aria-hidden="true"><use href="#i-ChevronDown" /></svg>
+            </summary>
+            <p id="names"></p>
+          </details>
+          <div class="slots" id="gear"></div>
+          <p id="stats" hidden></p>
+          <div class="group" id="souvenirs"></div>
+        </section>
+      </div>
+      <footer>
+        <span>Midway of Madness</span
+        ><span class="group"
+          ><svg aria-hidden="true"><use href="#i-LockKeyhole" /></svg>Read
+          only</span
+        >
+      </footer>
+    </main>
+    <script>
+      "use strict";
+      const el = (id) => document.getElementById(id),
+        link = el("link"),
+        button = el("speak");
+      const token = location.hash.slice(1);
+      const headers = { Authorization: "Bearer " + token };
+      const opts = {
+        cache: "no-store",
+        credentials: "omit",
+        redirect: "error",
+        mode: "same-origin",
+      };
+      const money = (n) => Number(n).toLocaleString("en-US");
+      let timer,
+        active,
+        revision,
+        previous = "",
+        speech = "",
+        playing;
+      const pictures = new Map();
+      function icon(name) {
+        const svg = document.createElementNS(
+          "http://www.w3.org/2000/svg",
+          "svg",
+        );
+        const use = document.createElementNS(svg.namespaceURI, "use");
+        svg.setAttribute("aria-hidden", "true");
+        use.setAttribute("href", "#i-" + name);
+        svg.append(use);
+        return svg;
+      }
+      function tag(name, cls, text) {
+        const n = document.createElement(name);
+        if (cls) n.className = cls;
+        if (text != null) n.textContent = text;
+        return n;
+      }
+      // Only retain the tiny set of images on screen. No bearer tokens in URLs.
+      function picture(path) {
+        if (!pictures.has(path)) {
+          const controller = new AbortController();
+          const limit = setTimeout(() => controller.abort(), 5000);
+          const request = fetch("/art?path=" + encodeURIComponent(path), {
+            ...opts,
+            headers,
+            signal: controller.signal,
+          })
+            .then((r) => (r.ok ? r.blob() : null))
+            .then((blob) => blob && URL.createObjectURL(blob))
+            .catch(() => null)
+            .finally(() => clearTimeout(limit));
+          pictures.set(path, { request, controller });
+          request.then((url) => {
+            if (!url && pictures.get(path)?.controller === controller)
+              pictures.delete(path);
+          });
+        }
+        return pictures.get(path).request;
+      }
+      function release(unused = new Set()) {
+        for (const [path, pic] of pictures) {
+          if (unused.has(path)) continue;
+          pic.controller.abort();
+          pic.request.then((url) => {
+            if (url) URL.revokeObjectURL(url);
+          });
+          pictures.delete(path);
+        }
+      }
+      function art(item, fallback) {
+        const cell = tag("span", "slot");
+        cell.append(icon(fallback));
+        if (item?.name) cell.title = item.name;
+        if (item?.path) {
+          const img = new Image();
+          img.alt = item.name || "";
+          img.hidden = true;
+          img.onload = () => {
+            img.hidden = false;
+          };
+          img.onerror = () => img.remove();
+          cell.append(img);
+          picture(item.path).then((url) => {
+            if (url && img.isConnected) img.src = url;
+          });
+        }
+        return cell;
+      }
+      function status(connected, label) {
+        link.className = connected ? "on" : "";
+        link.replaceChildren(icon(connected ? "Wifi" : "WifiOff"), label);
+      }
+      function audioUI(on) {
+        button.setAttribute("aria-pressed", String(on));
+        button.setAttribute(
+          "aria-label",
+          on ? "Stop reading" : "Read advice aloud",
+        );
+        button.replaceChildren(icon(on ? "Square" : "Volume2"));
+      }
+      function stop() {
+        if (playing) {
+          playing = undefined;
+          window.speechSynthesis?.cancel();
+        }
+        audioUI(false);
+      }
+      button.onclick = () => {
+        if (playing) return stop();
+        const msg = new SpeechSynthesisUtterance(speech);
+        msg.lang = "en-US";
+        playing = msg;
+        msg.onend = msg.onerror = () => {
+          if (playing === msg) {
+            playing = undefined;
+            audioUI(false);
+          }
+        };
+        audioUI(true);
+        speechSynthesis.speak(msg);
+      };
+      function state(connected, title, copy, symbol) {
+        stop();
+        speech = "";
+        previous = "";
+        release();
+        status(connected, connected ? "Connected" : "Offline");
+        el("warning").hidden = true;
+        el("live").hidden = true;
+        el("home").hidden = true;
+        el("state").hidden = false;
+        el("state").replaceChildren(
+          icon(symbol),
+          tag("h1", "", title),
+          tag("p", "", copy),
+        );
+      }
+      const types = {
+        shop: "ShoppingBag",
+        souvenir: "Gem",
+        event: "Gift",
+        socket: "WandSparkles",
+        wait: "ScanLine",
+        paused: "Pause",
+        save: "PiggyBank",
+      };
+      const stepIcons = {
+        pin: "Pin",
+        buy: "ShoppingBag",
+        life: "Heart",
+        reroll: "Dices",
+      };
+      function planStep(step, number, now) {
+        const symbol = stepIcons[step.kind] || "ShoppingBag",
+          free = step.kind === "reroll" && step.cost == null,
+          row = tag(
+            "li",
+            [step.done && "done", now && "now", free && "free"]
+              .filter(Boolean)
+              .join(" "),
+          ),
+          pic = tag("span", "pic"),
+          badge = tag("i", "", step.done ? null : number),
+          text = tag("div", "text");
+        if (step.done) badge.append(icon("Check"));
+        pic.append(art(step, symbol), badge);
+        text.append(tag("b", "", step.name));
+        if (step.done) text.append(tag("small", "", "Bought"));
+        if (step.effect) text.append(tag("small", "effect", step.effect));
+        if (step.socket)
+          text.append(tag("small", "into", "Put it in " + step.socket));
+        if (step.note) text.append(tag("small", "", step.note));
+        row.append(pic, text);
+        if (step.cost != null || free)
+          row.append(tag("span", "group", free ? "Free" : money(step.cost)));
+        return row;
+      }
+      const percent = (n) => Math.round(n * 100) + "%";
+      function home(h) {
+        const node = el("home"),
+          next = tag("section", "next"),
+          face = tag("div", "face"),
+          name = tag("div"),
+          about = tag("div", "about");
+        name.append(
+          tag(
+            "p",
+            "",
+            h.done < h.total
+              ? "Next hero for Baby Roshan"
+              : "A strong hero for your next run",
+          ),
+          tag("h1", "", h.hero.name),
+        );
+        const large = h.hero.render;
+        face.className = large ? "face large" : "face";
+        face.append(
+          art({ name: h.hero.name, path: large || h.hero.path }, "Shield"),
+          name,
+        );
+        about.append(tag("p", "", h.why));
+        if (h.souvenirs.length) {
+          const list = tag("ul");
+          list.append(
+            ...h.souvenirs.map((s) => {
+              const row = tag("li");
+              row.append(
+                art(s, "Gem"),
+                tag("span", "", s.name),
+                tag("b", "", percent(s.rate)),
+              );
+              return row;
+            }),
+          );
+          about.append(
+            tag("h2", "", "First souvenir to look for, by runs won"),
+            list,
+          );
+        }
+        next.append(face, about);
+        const courier = tag("section", "courier"),
+          count = tag("p"),
+          rosh = new Image(),
+          bar = tag("progress");
+        courier.setAttribute("aria-label", "Baby Roshan courier");
+        rosh.hidden = true;
+        picture("midway/baby-roshan.png").then((url) => {
+          if (url) rosh.src = url;
+          rosh.hidden = !url;
+        });
+        rosh.alt = "Baby Roshan courier";
+        bar.max = h.total;
+        bar.value = h.done;
+        bar.setAttribute("aria-label", "Heroes completed");
+        count.append(
+          tag("b", "", h.done + "/" + h.total),
+          h.done < h.total ? "heroes completed" : "It’s yours!",
+          rosh,
+        );
+        courier.append(count, bar);
+        node.replaceChildren(next, courier);
+        if (h.last) {
+          const last = tag("section", "last"),
+            who = tag("div"),
+            result = tag("span", "badge " + h.last.outcome);
+          who.append(tag("small", "", "Last run"), h.last.hero.name);
+          if (h.last.outcome === "Win") result.append(icon("Trophy"));
+          if (h.last.outcome === "Loss") result.append(icon("X"));
+          result.append(h.last.outcome);
+          last.append(art(h.last.hero, "Swords"), who, result);
+          node.append(last);
+        }
+        node.append(tag("p", "", h.note));
+        release(
+          new Set([
+            large,
+            "midway/baby-roshan.png",
+            ...[h.hero, ...h.souvenirs, h.last?.hero].map((p) => p?.path),
+          ]),
+        );
+      }
+      function callout(symbol, heading, lines) {
+        const text = tag("div");
+        text.append(
+          tag("b", "", heading),
+          ...lines.map((line) => tag("span", "", line)),
+        );
+        return [icon(symbol), text];
+      }
+      function block(heading, lines) {
+        const part = tag("section"),
+          list = tag("ul");
+        list.append(...lines.map((line) => tag("li", "", line)));
+        part.append(tag("h2", "", heading), list);
+        return part;
+      }
+      // The plan repeats loose augments. Leave them to the standing reminder.
+      function withoutLoose(missed, reminders) {
+        return reminders.length
+          ? missed.filter((line) => !/^(?:\d+ unused|Unused) /.test(line))
+          : missed;
+      }
+      function readout(plan, reminders, title) {
+        const say = (t) => (/[.!?]$/.test(t) ? t : t + ".");
+        return [
+          title,
+          ...(plan.unread?.length
+            ? ["Some cards were not readable", ...plan.unread]
+            : [plan.doubt]),
+          ...plan.steps.map(
+            (s, i) =>
+              i +
+              1 +
+              ". " +
+              s.name +
+              (s.cost != null ? ", " + s.cost + " gold" : "") +
+              (s.socket ? ", socket into " + s.socket : ""),
+          ),
+          money(plan.remaining) + " gold left",
+          plan.bank,
+          ...withoutLoose(plan.missed, reminders),
+          ...reminders.map((r) => r.name + ". " + r.text),
+        ]
+          .filter(Boolean)
+          .map(say)
+          .join(" ");
+      }
+      function show(cue) {
+        if (!cue)
+          return state(
+            true,
+            "Ready for your next pick",
+            "Start a Midway run. The plan shows up here by itself.",
+            "ScanLine",
+          );
+        if (!cue.view) {
+          const alert = /unavailable|paused|waiting for live data/i.test(
+            cue.title,
+          );
+          state(true, cue.title, cue.detail, alert ? "CircleAlert" : "Swords");
+          status(true, "PC connected");
+          return;
+        }
+        const key = JSON.stringify(cue);
+        if (previous === key) return;
+        if (cue.view.home) {
+          stop();
+          speech = "";
+          previous = key;
+          el("live").hidden = el("state").hidden = true;
+          el("warning").hidden = true;
+          el("home").hidden = false;
+          home(cue.view.home);
+          return status(true, "Connected");
+        }
+        if (!el("home").hidden) previous = "";
+        el("home").hidden = true;
+        const v = cue.view || {},
+          picks = v.picks || [],
+          gear = v.gear || [],
+          souvenirs = v.souvenirs || [];
+        const first = picks[0],
+          file = types[v.kind] || "Swords",
+          idle = v.kind === "paused" || v.kind === "wait";
+        const plan = v.plan,
+          steps = plan?.steps || [],
+          bought = v.bought || [],
+          title = plan ? (v.summary?.title ?? plan.headline) : cue.title;
+        const changed = el("title").textContent !== title || !previous;
+        status(true, v.mode === "Live" ? "Live" : "PC connected");
+        el("warning").hidden = !v.warning;
+        el("warning").textContent = v.warning
+          ? "Game feed unavailable. " + v.warning
+          : "";
+        el("live").hidden = false;
+        el("state").hidden = true;
+        const heroNode = el("heroArt");
+        const wash = document.querySelector("#player .wash");
+        if (heroNode.dataset.path !== (v.hero?.path ?? "") || !previous) {
+          heroNode.dataset.path = v.hero?.path ?? "";
+          heroNode.replaceChildren(...(v.hero ? [art(v.hero, "Shield")] : []));
+          const image = heroNode.querySelector("img");
+          wash.replaceChildren();
+          if (image)
+            picture(v.hero.path).then((url) => {
+              if (!url || !image.isConnected) return;
+              const backdrop = new Image();
+              backdrop.alt = "";
+              backdrop.src = url;
+              wash.replaceChildren(backdrop);
+            });
+        }
+        el("hero").textContent = v.hero?.name || "Midway of Madness";
+        const mode =
+          v.mode === "Finished"
+            ? "Run complete"
+            : v.kind === "paused"
+              ? "Live updates paused"
+              : v.mode
+                ? v.mode + " coach"
+                : "Coach";
+        el("mode").textContent =
+          v.mode === "Live" && v.kind !== "paused"
+            ? v.stage
+              ? "Next fight: " + v.stage
+              : ""
+            : mode;
+        el("gold").textContent = v.hasGold === false ? "?" : money(cue.gold);
+        el("lives").textContent = v.lives ?? "?";
+        el("source").replaceChildren(icon(file), v.source || "Coach’s call");
+        el("source").hidden = !!plan;
+        el("card").classList.toggle("idle", idle);
+        // The title shares its line with the listen button.
+        el("card").classList.toggle("planned", !!plan);
+        el("card")
+          .querySelector(".line")
+          .prepend(...(plan ? [el("title")] : [el("source")]));
+        if (!plan) document.querySelector(".heading").append(el("title"));
+        el("primary").hidden = !first || !!steps.length;
+        const primaryKey = JSON.stringify([
+          first?.name,
+          first?.path,
+          first?.icon,
+          file,
+        ]);
+        if (
+          !previous ||
+          el("primary").dataset.key !== primaryKey ||
+          (first?.path && !pictures.has(first.path))
+        ) {
+          el("primary").dataset.key = primaryKey;
+          el("primary").replaceChildren(
+            ...(first ? [art(first, first.icon || file)] : []),
+          );
+        }
+        if (changed) el("title").textContent = title;
+        el("effect").hidden = !first?.effect || !!steps.length;
+        el("reason").hidden = !!steps.length || !!plan?.bank;
+        el("later").hidden = !!steps.length;
+        el("steps").hidden = !(steps.length || bought.length);
+        el("steps").replaceChildren(
+          ...bought.map((s) => planStep({ ...s, done: true })),
+          ...steps.map((s, i) => planStep(s, bought.length + i + 1, !i)),
+        );
+        const reminders = v.reminders || [],
+          unread = plan?.unread?.length
+            ? plan.unread
+            : plan?.doubt
+              ? [plan.doubt]
+              : [];
+        el("unread").hidden = !unread.length;
+        el("unread").replaceChildren(
+          ...(unread.length
+            ? callout(
+                "CircleAlert",
+                !plan.unread?.length
+                  ? "Not every card was readable"
+                  : unread.length === 1
+                    ? "I couldn’t read one card"
+                    : "I couldn’t read " + unread.length + " cards",
+                unread,
+              )
+            : []),
+        );
+        // A free reroll that is part of the plan already stands out as a step.
+        const reroll =
+          plan?.reroll?.free && !plan.reroll.use ? plan.reroll : undefined;
+        el("reroll").hidden = !reroll;
+        el("reroll").replaceChildren(
+          ...(reroll
+            ? callout("Dices", "Don’t reroll yet", [reroll.text])
+            : []),
+        );
+        const bank = reroll
+          ? (v.summary?.bank ?? plan.bank ?? "").replace(reroll.text, "").trim()
+          : (v.summary?.bank ?? plan?.bank ?? "");
+        el("bank").hidden = !bank;
+        el("bank").textContent = bank;
+        el("remind").replaceChildren(
+          ...[
+            ...reminders.map((r) => ["Gem", r.name, r.text]),
+            ...(v.dontMiss || []).map((m) => ["Eye", m.title, m.text]),
+          ].map(([symbol, heading, text]) => {
+            const row = tag("div");
+            row.append(...callout(symbol, heading, text ? [text] : []));
+            return row;
+          }),
+        );
+        const goal = v.goal,
+          short = goal ? goal.cost - cue.gold : 0;
+        el("goal").hidden = !goal;
+        el("goal").replaceChildren();
+        if (goal) {
+          const body = tag("div"),
+            line = tag("p"),
+            bar = tag("progress");
+          bar.max = goal.cost;
+          bar.value = Math.min(cue.gold, goal.cost);
+          bar.setAttribute("aria-label", "Gold saved for " + goal.name);
+          line.append(
+            tag("span", "", money(cue.gold) + " saved"),
+            tag("b", "", money(goal.cost)),
+          );
+          body.append(
+            line,
+            bar,
+            tag(
+              "small",
+              "",
+              short > 0
+                ? money(short) + " to go at the last price shown"
+                : "Enough at the last price shown",
+            ),
+          );
+          el("goal").append(art(goal, "PiggyBank"), body);
+        }
+        const missed = v.dontMiss
+          ? []
+          : withoutLoose(plan?.missed || [], reminders);
+        const extra = [
+          v.counts?.length &&
+            block(
+              "Final counts",
+              v.counts.map((c) => c.label + " " + c.value),
+            ),
+          first?.facts?.length &&
+            block("Rank " + first.rank + " · " + first.name, first.facts),
+          v.direction &&
+            block("Build around " + v.direction.name, [v.direction.text]),
+          missed.length && block("Don’t miss", missed),
+          plan?.hunt?.length && block("Look for next", plan.hunt),
+        ].filter(Boolean);
+        el("stats").hidden = !plan?.build?.length;
+        el("stats").textContent = plan?.build?.join(" · ") || "";
+        el("extra").hidden = !extra.length;
+        el("extra").replaceChildren(...extra);
+        if (el("effect").textContent !== (first?.effect || ""))
+          el("effect").textContent = first?.effect || "";
+        if (el("reason").textContent !== (v.reason ?? cue.detail))
+          el("reason").textContent = v.reason ?? cue.detail;
+        el("now").hidden =
+          !!steps.length || picks.length < 2 || first?.cost == null;
+        el("now").replaceChildren(
+          icon("Coins"),
+          "First purchase · " + money(first?.cost ?? 0) + " gold",
+        );
+        el("later").replaceChildren(
+          ...picks.slice(1).map((p, i) => {
+            const line = tag("li"),
+              text = tag("div", "", i + 2 + ". " + p.name);
+            if (p.effect) text.append(tag("small", "", p.effect));
+            line.append(art(p, file), text);
+            if (p.cost != null) {
+              const price = tag("span", "group", money(p.cost));
+              price.prepend(icon("Coins"));
+              line.append(price);
+            }
+            return line;
+          }),
+        );
+        const priced = first?.cost != null;
+        el("price").hidden = !priced;
+        el("cost").textContent = priced
+          ? money(picks.reduce((total, p) => total + (p.cost ?? 0), 0))
+          : "";
+        el("costLabel").textContent =
+          picks.length > 1 ? "total" : v.kind === "save" ? "price" : "cost";
+        const saving = priced && v.kind === "save" && v.hasGold !== false;
+        el("price").querySelector(".balance").hidden =
+          v.remaining == null && !saving;
+        el("after").textContent = saving ? "gold short" : "gold left";
+        el("remaining").textContent = saving
+          ? money(Math.max(0, first.cost - cue.gold))
+          : v.remaining == null
+            ? ""
+            : money(v.remaining);
+        el("price").firstElementChild.hidden = false;
+        el("left").hidden = !plan;
+        if (plan) {
+          el("price").hidden = true;
+          const rest = tag("b", "", money(plan.remaining));
+          rest.prepend(icon("Coins"));
+          el("left").replaceChildren(
+            tag("span", "", v.summary?.left ?? "Gold left"),
+            rest,
+          );
+        }
+        el("notes").replaceChildren(
+          ...(v.dontMiss ? [] : v.notes || []).map((note) => {
+            const row = tag("li", "note");
+            row.append(
+              icon(note.startsWith("Pin ") ? "Pin" : "CircleAlert"),
+              tag("span", "", note),
+            );
+            return row;
+          }),
+        );
+        const choices = v.options || [];
+        el("options").hidden = !choices.length;
+        el("choices").textContent = first
+          ? "Other choices"
+          : "Available choices";
+        el("options")
+          .querySelector("ul")
+          .replaceChildren(
+            ...choices.map((p) => {
+              const row = tag("li"),
+                entry = tag("div", "", (p.rank ? p.rank + ". " : "") + p.name);
+              if (p.effect) entry.append(tag("small", "", p.effect));
+              for (const line of p.facts || [])
+                entry.append(tag("small", "", line));
+              row.append(art(p, p.icon || file), entry);
+              if (p.cost != null) {
+                const price = tag("span", "group", money(p.cost));
+                price.prepend(icon("Coins"));
+                row.append(price);
+              }
+              return row;
+            }),
+          );
+        el("full").hidden =
+          !!plan ||
+          !v.reason ||
+          cue.detail === v.reason ||
+          (v.kind === "event" &&
+            first?.effect &&
+            cue.detail === first.effect + ". " + v.reason);
+        el("full").querySelector("p").textContent = cue.detail;
+        el("loadout").hidden = !v.hero || v.kind === "paused";
+        const loadoutKey = JSON.stringify([gear, souvenirs]);
+        if (
+          !previous ||
+          el("loadout").dataset.key !== loadoutKey ||
+          [...gear, ...souvenirs].some((a) => a?.path && !pictures.has(a.path))
+        ) {
+          el("loadout").dataset.key = loadoutKey;
+          el("names").textContent =
+            gear
+              .filter(Boolean)
+              .map((a) => a.name)
+              .join(" · ") || "No active items reported.";
+          el("gear").replaceChildren(
+            ...Array.from({ length: 6 }, (_, i) => {
+              if (gear[i]) return art(gear[i], "Swords");
+              const empty = tag("span", "slot empty");
+              empty.setAttribute("aria-hidden", "true");
+              return empty;
+            }),
+          );
+          el("souvenirs").hidden = !souvenirs.length;
+          el("souvenirs").replaceChildren(
+            ...souvenirs.map((item) => {
+              const label = tag("span", "group");
+              label.append(art(item, "Gem"), item.name);
+              return label;
+            }),
+          );
+        }
+        release(
+          new Set(
+            [
+              v.hero,
+              ...gear,
+              ...souvenirs,
+              ...picks,
+              ...choices,
+              ...steps,
+              ...bought,
+              goal,
+            ].map((p) => p?.path),
+          ),
+        );
+        const words = plan
+          ? readout(plan, reminders, plan.headline)
+          : cue.title + ". " + cue.detail;
+        if (speech !== words) stop();
+        speech = words;
+        button.hidden =
+          !window.speechSynthesis || !window.SpeechSynthesisUtterance;
+        if (changed) {
+          el("full").open = false;
+          el("card").classList.remove("fresh");
+          requestAnimationFrame(() => el("card").classList.add("fresh"));
+          if (previous && window.scrollY > el("card").offsetTop)
+            window.scrollTo(0, 0);
+        }
+        previous = key;
+      }
+      function expired() {
+        state(
+          false,
+          "Scan a new code",
+          "In Aegis on your PC, open Setup and choose Pair phone. Start sharing and scan the QR code with your camera.",
+          "QrCode",
+        );
+      }
+      async function poll() {
+        if (document.hidden || active) return;
+        if (!/^[0-9a-f]{32}$/.test(token)) return expired();
+        clearTimeout(timer);
+        const ctrl = new AbortController(),
+          timeout = setTimeout(() => ctrl.abort(), 4500);
+        active = ctrl;
+        let delay = 40;
+        try {
+          const requestHeaders = { ...headers };
+          if (revision) requestHeaders["x-aegis-revision"] = revision;
+          const r = await fetch("/cue", {
+            ...opts,
+            headers: requestHeaders,
+            signal: ctrl.signal,
+          });
+          if (active !== ctrl) return;
+          if (r.status === 401 || r.status === 403) {
+            delay = 0;
+            return expired();
+          }
+          if (!r.ok) throw Error();
+          const cue = await r.json();
+          if (active !== ctrl) return;
+          const next = r.headers.get("x-aegis-revision");
+          if (!next || next !== revision) show(cue);
+          revision = next;
+          if (!revision) delay = 1200;
+        } catch {
+          if (active !== ctrl) return;
+          revision = undefined;
+          delay = 1200;
+          state(
+            false,
+            "Connection lost",
+            "Reconnecting to your PC. Check Wi-Fi and sharing. If you restarted sharing, scan the new code.",
+            "WifiOff",
+          );
+        } finally {
+          clearTimeout(timeout);
+          if (active === ctrl) {
+            active = undefined;
+            if (delay && !document.hidden) timer = setTimeout(poll, delay);
+          }
+        }
+      }
+      function reset() {
+        clearTimeout(timer);
+        active?.abort();
+        active = undefined;
+        revision = undefined;
+        state(
+          false,
+          "Checking connection",
+          "Waiting for the latest advice from your PC.",
+          "Smartphone",
+        );
+        if (!document.hidden) poll();
+      }
+      document.addEventListener("visibilitychange", reset);
+      window.addEventListener("pageshow", (e) => {
+        if (e.persisted) reset();
+      });
+      poll();
+    </script>
+  </body>
+</html>

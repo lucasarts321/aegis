@@ -1,0 +1,31 @@
+# A version tag builds the setup file and drafts a release. Nobody gets it until
+# a maintainer publishes the draft.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check that the tag matches the version
+        shell: bash
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: cargo test --release --manifest-path src-tauri/Cargo.toml
+      - run: node scripts/installer.mjs
+      - run: node scripts/installer.mjs --publish
+      - name: Draft the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" release/updates/* --draft --title "Aegis ${GITHUB_REF_NAME#v}" --notes "See CHANGELOG.md."

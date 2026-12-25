@@ -1,0 +1,16 @@
+.hero-render {
+  position: absolute;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+.hero-render > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* The still is the clip's first frame, so the swap doesn't show. */
+.hero-render[data-moving="true"] > img {
+  visibility: hidden;
+}

@@ -1,0 +1,5570 @@
+[
+  {
+    "kind": "hero",
+    "key": "antimage",
+    "name": "Anti-Mage",
+    "category": "Agility",
+    "path": "dota/heroes/antimage.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png"
+  },
+  {
+    "kind": "hero",
+    "key": "axe",
+    "name": "Axe",
+    "category": "Strength",
+    "path": "dota/heroes/axe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/axe.png"
+  },
+  {
+    "kind": "hero",
+    "key": "bane",
+    "name": "Bane",
+    "category": "Universal",
+    "path": "dota/heroes/bane.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/bane.png"
+  },
+  {
+    "kind": "hero",
+    "key": "bloodseeker",
+    "name": "Bloodseeker",
+    "category": "Agility",
+    "path": "dota/heroes/bloodseeker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/bloodseeker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "crystal_maiden",
+    "name": "Crystal Maiden",
+    "category": "Intelligence",
+    "path": "dota/heroes/crystal_maiden.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png"
+  },
+  {
+    "kind": "hero",
+    "key": "drow_ranger",
+    "name": "Drow Ranger",
+    "category": "Agility",
+    "path": "dota/heroes/drow_ranger.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/drow_ranger.png"
+  },
+  {
+    "kind": "hero",
+    "key": "earthshaker",
+    "name": "Earthshaker",
+    "category": "Strength",
+    "path": "dota/heroes/earthshaker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/earthshaker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "juggernaut",
+    "name": "Juggernaut",
+    "category": "Agility",
+    "path": "dota/heroes/juggernaut.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png"
+  },
+  {
+    "kind": "hero",
+    "key": "mirana",
+    "name": "Mirana",
+    "category": "Agility",
+    "path": "dota/heroes/mirana.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png"
+  },
+  {
+    "kind": "hero",
+    "key": "nevermore",
+    "name": "Shadow Fiend",
+    "category": "Agility",
+    "path": "dota/heroes/nevermore.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png"
+  },
+  {
+    "kind": "hero",
+    "key": "morphling",
+    "name": "Morphling",
+    "category": "Agility",
+    "path": "dota/heroes/morphling.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/morphling.png"
+  },
+  {
+    "kind": "hero",
+    "key": "phantom_lancer",
+    "name": "Phantom Lancer",
+    "category": "Agility",
+    "path": "dota/heroes/phantom_lancer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_lancer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "puck",
+    "name": "Puck",
+    "category": "Intelligence",
+    "path": "dota/heroes/puck.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/puck.png"
+  },
+  {
+    "kind": "hero",
+    "key": "pudge",
+    "name": "Pudge",
+    "category": "Strength",
+    "path": "dota/heroes/pudge.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/pudge.png"
+  },
+  {
+    "kind": "hero",
+    "key": "razor",
+    "name": "Razor",
+    "category": "Agility",
+    "path": "dota/heroes/razor.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/razor.png"
+  },
+  {
+    "kind": "hero",
+    "key": "sand_king",
+    "name": "Sand King",
+    "category": "Universal",
+    "path": "dota/heroes/sand_king.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/sand_king.png"
+  },
+  {
+    "kind": "hero",
+    "key": "storm_spirit",
+    "name": "Storm Spirit",
+    "category": "Intelligence",
+    "path": "dota/heroes/storm_spirit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/storm_spirit.png"
+  },
+  {
+    "kind": "hero",
+    "key": "sven",
+    "name": "Sven",
+    "category": "Strength",
+    "path": "dota/heroes/sven.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/sven.png"
+  },
+  {
+    "kind": "hero",
+    "key": "tiny",
+    "name": "Tiny",
+    "category": "Strength",
+    "path": "dota/heroes/tiny.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/tiny.png"
+  },
+  {
+    "kind": "hero",
+    "key": "vengefulspirit",
+    "name": "Vengeful Spirit",
+    "category": "Agility",
+    "path": "dota/heroes/vengefulspirit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/vengefulspirit.png"
+  },
+  {
+    "kind": "hero",
+    "key": "windrunner",
+    "name": "Windranger",
+    "category": "Universal",
+    "path": "dota/heroes/windrunner.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png"
+  },
+  {
+    "kind": "hero",
+    "key": "zuus",
+    "name": "Zeus",
+    "category": "Intelligence",
+    "path": "dota/heroes/zuus.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/zuus.png"
+  },
+  {
+    "kind": "hero",
+    "key": "kunkka",
+    "name": "Kunkka",
+    "category": "Strength",
+    "path": "dota/heroes/kunkka.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png"
+  },
+  {
+    "kind": "hero",
+    "key": "lina",
+    "name": "Lina",
+    "category": "Intelligence",
+    "path": "dota/heroes/lina.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png"
+  },
+  {
+    "kind": "hero",
+    "key": "lich",
+    "name": "Lich",
+    "category": "Intelligence",
+    "path": "dota/heroes/lich.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/lich.png"
+  },
+  {
+    "kind": "hero",
+    "key": "lion",
+    "name": "Lion",
+    "category": "Intelligence",
+    "path": "dota/heroes/lion.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/lion.png"
+  },
+  {
+    "kind": "hero",
+    "key": "shadow_shaman",
+    "name": "Shadow Shaman",
+    "category": "Intelligence",
+    "path": "dota/heroes/shadow_shaman.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/shadow_shaman.png"
+  },
+  {
+    "kind": "hero",
+    "key": "slardar",
+    "name": "Slardar",
+    "category": "Strength",
+    "path": "dota/heroes/slardar.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/slardar.png"
+  },
+  {
+    "kind": "hero",
+    "key": "tidehunter",
+    "name": "Tidehunter",
+    "category": "Strength",
+    "path": "dota/heroes/tidehunter.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/tidehunter.png"
+  },
+  {
+    "kind": "hero",
+    "key": "witch_doctor",
+    "name": "Witch Doctor",
+    "category": "Intelligence",
+    "path": "dota/heroes/witch_doctor.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/witch_doctor.png"
+  },
+  {
+    "kind": "hero",
+    "key": "riki",
+    "name": "Riki",
+    "category": "Agility",
+    "path": "dota/heroes/riki.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/riki.png"
+  },
+  {
+    "kind": "hero",
+    "key": "enigma",
+    "name": "Enigma",
+    "category": "Universal",
+    "path": "dota/heroes/enigma.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/enigma.png"
+  },
+  {
+    "kind": "hero",
+    "key": "tinker",
+    "name": "Tinker",
+    "category": "Intelligence",
+    "path": "dota/heroes/tinker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/tinker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "sniper",
+    "name": "Sniper",
+    "category": "Agility",
+    "path": "dota/heroes/sniper.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png"
+  },
+  {
+    "kind": "hero",
+    "key": "necrolyte",
+    "name": "Necrophos",
+    "category": "Intelligence",
+    "path": "dota/heroes/necrolyte.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/necrolyte.png"
+  },
+  {
+    "kind": "hero",
+    "key": "warlock",
+    "name": "Warlock",
+    "category": "Intelligence",
+    "path": "dota/heroes/warlock.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/warlock.png"
+  },
+  {
+    "kind": "hero",
+    "key": "beastmaster",
+    "name": "Beastmaster",
+    "category": "Universal",
+    "path": "dota/heroes/beastmaster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/beastmaster.png"
+  },
+  {
+    "kind": "hero",
+    "key": "queenofpain",
+    "name": "Queen of Pain",
+    "category": "Intelligence",
+    "path": "dota/heroes/queenofpain.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/queenofpain.png"
+  },
+  {
+    "kind": "hero",
+    "key": "venomancer",
+    "name": "Venomancer",
+    "category": "Universal",
+    "path": "dota/heroes/venomancer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "faceless_void",
+    "name": "Faceless Void",
+    "category": "Agility",
+    "path": "dota/heroes/faceless_void.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/faceless_void.png"
+  },
+  {
+    "kind": "hero",
+    "key": "skeleton_king",
+    "name": "Wraith King",
+    "category": "Strength",
+    "path": "dota/heroes/skeleton_king.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/skeleton_king.png"
+  },
+  {
+    "kind": "hero",
+    "key": "death_prophet",
+    "name": "Death Prophet",
+    "category": "Universal",
+    "path": "dota/heroes/death_prophet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/death_prophet.png"
+  },
+  {
+    "kind": "hero",
+    "key": "phantom_assassin",
+    "name": "Phantom Assassin",
+    "category": "Agility",
+    "path": "dota/heroes/phantom_assassin.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png"
+  },
+  {
+    "kind": "hero",
+    "key": "pugna",
+    "name": "Pugna",
+    "category": "Intelligence",
+    "path": "dota/heroes/pugna.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/pugna.png"
+  },
+  {
+    "kind": "hero",
+    "key": "templar_assassin",
+    "name": "Templar Assassin",
+    "category": "Agility",
+    "path": "dota/heroes/templar_assassin.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/templar_assassin.png"
+  },
+  {
+    "kind": "hero",
+    "key": "viper",
+    "name": "Viper",
+    "category": "Agility",
+    "path": "dota/heroes/viper.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/viper.png"
+  },
+  {
+    "kind": "hero",
+    "key": "luna",
+    "name": "Luna",
+    "category": "Agility",
+    "path": "dota/heroes/luna.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/luna.png"
+  },
+  {
+    "kind": "hero",
+    "key": "dragon_knight",
+    "name": "Dragon Knight",
+    "category": "Strength",
+    "path": "dota/heroes/dragon_knight.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dragon_knight.png"
+  },
+  {
+    "kind": "hero",
+    "key": "dazzle",
+    "name": "Dazzle",
+    "category": "Universal",
+    "path": "dota/heroes/dazzle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png"
+  },
+  {
+    "kind": "hero",
+    "key": "rattletrap",
+    "name": "Clockwerk",
+    "category": "Strength",
+    "path": "dota/heroes/rattletrap.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/rattletrap.png"
+  },
+  {
+    "kind": "hero",
+    "key": "leshrac",
+    "name": "Leshrac",
+    "category": "Intelligence",
+    "path": "dota/heroes/leshrac.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/leshrac.png"
+  },
+  {
+    "kind": "hero",
+    "key": "furion",
+    "name": "Nature's Prophet",
+    "category": "Universal",
+    "path": "dota/heroes/furion.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/furion.png"
+  },
+  {
+    "kind": "hero",
+    "key": "life_stealer",
+    "name": "Lifestealer",
+    "category": "Strength",
+    "path": "dota/heroes/life_stealer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/life_stealer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "dark_seer",
+    "name": "Dark Seer",
+    "category": "Intelligence",
+    "path": "dota/heroes/dark_seer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_seer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "clinkz",
+    "name": "Clinkz",
+    "category": "Agility",
+    "path": "dota/heroes/clinkz.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/clinkz.png"
+  },
+  {
+    "kind": "hero",
+    "key": "omniknight",
+    "name": "Omniknight",
+    "category": "Strength",
+    "path": "dota/heroes/omniknight.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/omniknight.png"
+  },
+  {
+    "kind": "hero",
+    "key": "enchantress",
+    "name": "Enchantress",
+    "category": "Intelligence",
+    "path": "dota/heroes/enchantress.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/enchantress.png"
+  },
+  {
+    "kind": "hero",
+    "key": "huskar",
+    "name": "Huskar",
+    "category": "Strength",
+    "path": "dota/heroes/huskar.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/huskar.png"
+  },
+  {
+    "kind": "hero",
+    "key": "night_stalker",
+    "name": "Night Stalker",
+    "category": "Strength",
+    "path": "dota/heroes/night_stalker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/night_stalker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "broodmother",
+    "name": "Broodmother",
+    "category": "Agility",
+    "path": "dota/heroes/broodmother.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/broodmother.png"
+  },
+  {
+    "kind": "hero",
+    "key": "bounty_hunter",
+    "name": "Bounty Hunter",
+    "category": "Agility",
+    "path": "dota/heroes/bounty_hunter.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/bounty_hunter.png"
+  },
+  {
+    "kind": "hero",
+    "key": "weaver",
+    "name": "Weaver",
+    "category": "Agility",
+    "path": "dota/heroes/weaver.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/weaver.png"
+  },
+  {
+    "kind": "hero",
+    "key": "jakiro",
+    "name": "Jakiro",
+    "category": "Intelligence",
+    "path": "dota/heroes/jakiro.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/jakiro.png"
+  },
+  {
+    "kind": "hero",
+    "key": "batrider",
+    "name": "Batrider",
+    "category": "Universal",
+    "path": "dota/heroes/batrider.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/batrider.png"
+  },
+  {
+    "kind": "hero",
+    "key": "chen",
+    "name": "Chen",
+    "category": "Intelligence",
+    "path": "dota/heroes/chen.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/chen.png"
+  },
+  {
+    "kind": "hero",
+    "key": "spectre",
+    "name": "Spectre",
+    "category": "Agility",
+    "path": "dota/heroes/spectre.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/spectre.png"
+  },
+  {
+    "kind": "hero",
+    "key": "doom_bringer",
+    "name": "Doom",
+    "category": "Strength",
+    "path": "dota/heroes/doom_bringer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/doom_bringer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "ancient_apparition",
+    "name": "Ancient Apparition",
+    "category": "Intelligence",
+    "path": "dota/heroes/ancient_apparition.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/ancient_apparition.png"
+  },
+  {
+    "kind": "hero",
+    "key": "ursa",
+    "name": "Ursa",
+    "category": "Agility",
+    "path": "dota/heroes/ursa.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png"
+  },
+  {
+    "kind": "hero",
+    "key": "spirit_breaker",
+    "name": "Spirit Breaker",
+    "category": "Strength",
+    "path": "dota/heroes/spirit_breaker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "gyrocopter",
+    "name": "Gyrocopter",
+    "category": "Agility",
+    "path": "dota/heroes/gyrocopter.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png"
+  },
+  {
+    "kind": "hero",
+    "key": "alchemist",
+    "name": "Alchemist",
+    "category": "Strength",
+    "path": "dota/heroes/alchemist.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/alchemist.png"
+  },
+  {
+    "kind": "hero",
+    "key": "invoker",
+    "name": "Invoker",
+    "category": "Intelligence",
+    "path": "dota/heroes/invoker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "silencer",
+    "name": "Silencer",
+    "category": "Intelligence",
+    "path": "dota/heroes/silencer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/silencer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "obsidian_destroyer",
+    "name": "Outworld Destroyer",
+    "category": "Intelligence",
+    "path": "dota/heroes/obsidian_destroyer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/obsidian_destroyer.png"
+  },
+  {
+    "kind": "hero",
+    "key": "lycan",
+    "name": "Lycan",
+    "category": "Strength",
+    "path": "dota/heroes/lycan.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/lycan.png"
+  },
+  {
+    "kind": "hero",
+    "key": "brewmaster",
+    "name": "Brewmaster",
+    "category": "Universal",
+    "path": "dota/heroes/brewmaster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/brewmaster.png"
+  },
+  {
+    "kind": "hero",
+    "key": "shadow_demon",
+    "name": "Shadow Demon",
+    "category": "Intelligence",
+    "path": "dota/heroes/shadow_demon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/shadow_demon.png"
+  },
+  {
+    "kind": "hero",
+    "key": "lone_druid",
+    "name": "Lone Druid",
+    "category": "Agility",
+    "path": "dota/heroes/lone_druid.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/lone_druid.png"
+  },
+  {
+    "kind": "hero",
+    "key": "chaos_knight",
+    "name": "Chaos Knight",
+    "category": "Strength",
+    "path": "dota/heroes/chaos_knight.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/chaos_knight.png"
+  },
+  {
+    "kind": "hero",
+    "key": "meepo",
+    "name": "Meepo",
+    "category": "Universal",
+    "path": "dota/heroes/meepo.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/meepo.png"
+  },
+  {
+    "kind": "hero",
+    "key": "treant",
+    "name": "Treant Protector",
+    "category": "Strength",
+    "path": "dota/heroes/treant.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/treant.png"
+  },
+  {
+    "kind": "hero",
+    "key": "ogre_magi",
+    "name": "Ogre Magi",
+    "category": "Strength",
+    "path": "dota/heroes/ogre_magi.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/ogre_magi.png"
+  },
+  {
+    "kind": "hero",
+    "key": "undying",
+    "name": "Undying",
+    "category": "Strength",
+    "path": "dota/heroes/undying.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/undying.png"
+  },
+  {
+    "kind": "hero",
+    "key": "rubick",
+    "name": "Rubick",
+    "category": "Intelligence",
+    "path": "dota/heroes/rubick.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/rubick.png"
+  },
+  {
+    "kind": "hero",
+    "key": "disruptor",
+    "name": "Disruptor",
+    "category": "Intelligence",
+    "path": "dota/heroes/disruptor.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/disruptor.png"
+  },
+  {
+    "kind": "hero",
+    "key": "nyx_assassin",
+    "name": "Nyx Assassin",
+    "category": "Universal",
+    "path": "dota/heroes/nyx_assassin.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/nyx_assassin.png"
+  },
+  {
+    "kind": "hero",
+    "key": "naga_siren",
+    "name": "Naga Siren",
+    "category": "Agility",
+    "path": "dota/heroes/naga_siren.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/naga_siren.png"
+  },
+  {
+    "kind": "hero",
+    "key": "keeper_of_the_light",
+    "name": "Keeper of the Light",
+    "category": "Intelligence",
+    "path": "dota/heroes/keeper_of_the_light.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/keeper_of_the_light.png"
+  },
+  {
+    "kind": "hero",
+    "key": "wisp",
+    "name": "Io",
+    "category": "Universal",
+    "path": "dota/heroes/wisp.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/wisp.png"
+  },
+  {
+    "kind": "hero",
+    "key": "visage",
+    "name": "Visage",
+    "category": "Universal",
+    "path": "dota/heroes/visage.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/visage.png"
+  },
+  {
+    "kind": "hero",
+    "key": "slark",
+    "name": "Slark",
+    "category": "Agility",
+    "path": "dota/heroes/slark.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/slark.png"
+  },
+  {
+    "kind": "hero",
+    "key": "medusa",
+    "name": "Medusa",
+    "category": "Agility",
+    "path": "dota/heroes/medusa.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/medusa.png"
+  },
+  {
+    "kind": "hero",
+    "key": "troll_warlord",
+    "name": "Troll Warlord",
+    "category": "Agility",
+    "path": "dota/heroes/troll_warlord.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png"
+  },
+  {
+    "kind": "hero",
+    "key": "centaur",
+    "name": "Centaur Warrunner",
+    "category": "Strength",
+    "path": "dota/heroes/centaur.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/centaur.png"
+  },
+  {
+    "kind": "hero",
+    "key": "magnataur",
+    "name": "Magnus",
+    "category": "Universal",
+    "path": "dota/heroes/magnataur.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/magnataur.png"
+  },
+  {
+    "kind": "hero",
+    "key": "shredder",
+    "name": "Timbersaw",
+    "category": "Strength",
+    "path": "dota/heroes/shredder.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png"
+  },
+  {
+    "kind": "hero",
+    "key": "bristleback",
+    "name": "Bristleback",
+    "category": "Strength",
+    "path": "dota/heroes/bristleback.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/bristleback.png"
+  },
+  {
+    "kind": "hero",
+    "key": "tusk",
+    "name": "Tusk",
+    "category": "Strength",
+    "path": "dota/heroes/tusk.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/tusk.png"
+  },
+  {
+    "kind": "hero",
+    "key": "skywrath_mage",
+    "name": "Skywrath Mage",
+    "category": "Intelligence",
+    "path": "dota/heroes/skywrath_mage.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/skywrath_mage.png"
+  },
+  {
+    "kind": "hero",
+    "key": "abaddon",
+    "name": "Abaddon",
+    "category": "Universal",
+    "path": "dota/heroes/abaddon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/abaddon.png"
+  },
+  {
+    "kind": "hero",
+    "key": "elder_titan",
+    "name": "Elder Titan",
+    "category": "Strength",
+    "path": "dota/heroes/elder_titan.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/elder_titan.png"
+  },
+  {
+    "kind": "hero",
+    "key": "legion_commander",
+    "name": "Legion Commander",
+    "category": "Strength",
+    "path": "dota/heroes/legion_commander.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png"
+  },
+  {
+    "kind": "hero",
+    "key": "ember_spirit",
+    "name": "Ember Spirit",
+    "category": "Agility",
+    "path": "dota/heroes/ember_spirit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/ember_spirit.png"
+  },
+  {
+    "kind": "hero",
+    "key": "earth_spirit",
+    "name": "Earth Spirit",
+    "category": "Strength",
+    "path": "dota/heroes/earth_spirit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/earth_spirit.png"
+  },
+  {
+    "kind": "hero",
+    "key": "terrorblade",
+    "name": "Terrorblade",
+    "category": "Agility",
+    "path": "dota/heroes/terrorblade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/terrorblade.png"
+  },
+  {
+    "kind": "hero",
+    "key": "phoenix",
+    "name": "Phoenix",
+    "category": "Strength",
+    "path": "dota/heroes/phoenix.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/phoenix.png"
+  },
+  {
+    "kind": "hero",
+    "key": "oracle",
+    "name": "Oracle",
+    "category": "Intelligence",
+    "path": "dota/heroes/oracle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/oracle.png"
+  },
+  {
+    "kind": "hero",
+    "key": "techies",
+    "name": "Techies",
+    "category": "Universal",
+    "path": "dota/heroes/techies.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/techies.png"
+  },
+  {
+    "kind": "hero",
+    "key": "winter_wyvern",
+    "name": "Winter Wyvern",
+    "category": "Intelligence",
+    "path": "dota/heroes/winter_wyvern.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/winter_wyvern.png"
+  },
+  {
+    "kind": "hero",
+    "key": "arc_warden",
+    "name": "Arc Warden",
+    "category": "Universal",
+    "path": "dota/heroes/arc_warden.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/arc_warden.png"
+  },
+  {
+    "kind": "hero",
+    "key": "abyssal_underlord",
+    "name": "Underlord",
+    "category": "Strength",
+    "path": "dota/heroes/abyssal_underlord.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/abyssal_underlord.png"
+  },
+  {
+    "kind": "hero",
+    "key": "monkey_king",
+    "name": "Monkey King",
+    "category": "Agility",
+    "path": "dota/heroes/monkey_king.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/monkey_king.png"
+  },
+  {
+    "kind": "hero",
+    "key": "pangolier",
+    "name": "Pangolier",
+    "category": "Universal",
+    "path": "dota/heroes/pangolier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/pangolier.png"
+  },
+  {
+    "kind": "hero",
+    "key": "dark_willow",
+    "name": "Dark Willow",
+    "category": "Intelligence",
+    "path": "dota/heroes/dark_willow.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_willow.png"
+  },
+  {
+    "kind": "hero",
+    "key": "grimstroke",
+    "name": "Grimstroke",
+    "category": "Intelligence",
+    "path": "dota/heroes/grimstroke.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/grimstroke.png"
+  },
+  {
+    "kind": "hero",
+    "key": "mars",
+    "name": "Mars",
+    "category": "Strength",
+    "path": "dota/heroes/mars.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/mars.png"
+  },
+  {
+    "kind": "hero",
+    "key": "void_spirit",
+    "name": "Void Spirit",
+    "category": "Universal",
+    "path": "dota/heroes/void_spirit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/void_spirit.png"
+  },
+  {
+    "kind": "hero",
+    "key": "snapfire",
+    "name": "Snapfire",
+    "category": "Universal",
+    "path": "dota/heroes/snapfire.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png"
+  },
+  {
+    "kind": "hero",
+    "key": "hoodwink",
+    "name": "Hoodwink",
+    "category": "Agility",
+    "path": "dota/heroes/hoodwink.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png"
+  },
+  {
+    "kind": "hero",
+    "key": "dawnbreaker",
+    "name": "Dawnbreaker",
+    "category": "Strength",
+    "path": "dota/heroes/dawnbreaker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dawnbreaker.png"
+  },
+  {
+    "kind": "hero",
+    "key": "marci",
+    "name": "Marci",
+    "category": "Universal",
+    "path": "dota/heroes/marci.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/marci.png"
+  },
+  {
+    "kind": "hero",
+    "key": "primal_beast",
+    "name": "Primal Beast",
+    "category": "Strength",
+    "path": "dota/heroes/primal_beast.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/primal_beast.png"
+  },
+  {
+    "kind": "hero",
+    "key": "muerta",
+    "name": "Muerta",
+    "category": "Intelligence",
+    "path": "dota/heroes/muerta.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/muerta.png"
+  },
+  {
+    "kind": "hero",
+    "key": "ringmaster",
+    "name": "Ringmaster",
+    "category": "Intelligence",
+    "path": "dota/heroes/ringmaster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/ringmaster.png"
+  },
+  {
+    "kind": "hero",
+    "key": "kez",
+    "name": "Kez",
+    "category": "Agility",
+    "path": "dota/heroes/kez.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png"
+  },
+  {
+    "kind": "hero",
+    "key": "largo",
+    "name": "Largo",
+    "category": "Strength",
+    "path": "dota/heroes/largo.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/largo.png"
+  },
+  {
+    "kind": "hero",
+    "key": "bex",
+    "name": "Bex & Bogg",
+    "category": "Intelligence",
+    "path": "dota/heroes/bex.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/bex.png"
+  },
+  {
+    "kind": "item",
+    "key": "blink",
+    "name": "Blink Dagger",
+    "category": "Item",
+    "path": "dota/items/blink.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blink.png"
+  },
+  {
+    "kind": "item",
+    "key": "overwhelming_blink",
+    "name": "Overwhelming Blink",
+    "category": "Item",
+    "path": "dota/items/overwhelming_blink.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/overwhelming_blink.png"
+  },
+  {
+    "kind": "item",
+    "key": "swift_blink",
+    "name": "Swift Blink",
+    "category": "Item",
+    "path": "dota/items/swift_blink.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/swift_blink.png"
+  },
+  {
+    "kind": "item",
+    "key": "arcane_blink",
+    "name": "Arcane Blink",
+    "category": "Item",
+    "path": "dota/items/arcane_blink.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/arcane_blink.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_arcane_blink",
+    "name": "Arcane Blink Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_swift_blink",
+    "name": "Swift Blink Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_overwhelming_blink",
+    "name": "Overwhelming Blink Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "blades_of_attack",
+    "name": "Blades of Attack",
+    "category": "Item",
+    "path": "dota/items/blades_of_attack.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blades_of_attack.png"
+  },
+  {
+    "kind": "item",
+    "key": "broadsword",
+    "name": "Broadsword",
+    "category": "Item",
+    "path": "dota/items/broadsword.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/broadsword.png"
+  },
+  {
+    "kind": "item",
+    "key": "chainmail",
+    "name": "Chainmail",
+    "category": "Item",
+    "path": "dota/items/chainmail.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/chainmail.png"
+  },
+  {
+    "kind": "item",
+    "key": "splintmail",
+    "name": "Splintmail",
+    "category": "Item",
+    "path": "dota/items/splintmail.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/splintmail.png"
+  },
+  {
+    "kind": "item",
+    "key": "claymore",
+    "name": "Claymore",
+    "category": "Item",
+    "path": "dota/items/claymore.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/claymore.png"
+  },
+  {
+    "kind": "item",
+    "key": "helm_of_iron_will",
+    "name": "Helm of Iron Will",
+    "category": "Item",
+    "path": "dota/items/helm_of_iron_will.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_iron_will.png"
+  },
+  {
+    "kind": "item",
+    "key": "javelin",
+    "name": "Javelin",
+    "category": "Item",
+    "path": "dota/items/javelin.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/javelin.png"
+  },
+  {
+    "kind": "item",
+    "key": "mithril_hammer",
+    "name": "Mithril Hammer",
+    "category": "Item",
+    "path": "dota/items/mithril_hammer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mithril_hammer.png"
+  },
+  {
+    "kind": "item",
+    "key": "platemail",
+    "name": "Platemail",
+    "category": "Item",
+    "path": "dota/items/platemail.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/platemail.png"
+  },
+  {
+    "kind": "item",
+    "key": "quarterstaff",
+    "name": "Quarterstaff",
+    "category": "Item",
+    "path": "dota/items/quarterstaff.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/quarterstaff.png"
+  },
+  {
+    "kind": "item",
+    "key": "quelling_blade",
+    "name": "Quelling Blade",
+    "category": "Item",
+    "path": "dota/items/quelling_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/quelling_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "faerie_fire",
+    "name": "Faerie Fire",
+    "category": "Item",
+    "path": "dota/items/faerie_fire.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/faerie_fire.png"
+  },
+  {
+    "kind": "item",
+    "key": "infused_raindrop",
+    "name": "Infused Raindrops",
+    "category": "Item",
+    "path": "dota/items/infused_raindrop.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/infused_raindrop.png"
+  },
+  {
+    "kind": "item",
+    "key": "wind_lace",
+    "name": "Wind Lace",
+    "category": "Item",
+    "path": "dota/items/wind_lace.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/wind_lace.png"
+  },
+  {
+    "kind": "item",
+    "key": "ring_of_protection",
+    "name": "Ring of Protection",
+    "category": "Item",
+    "path": "dota/items/ring_of_protection.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ring_of_protection.png"
+  },
+  {
+    "kind": "item",
+    "key": "stout_shield",
+    "name": "Stout Shield",
+    "category": "Item",
+    "path": "dota/items/stout_shield.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/stout_shield.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_moon_shard",
+    "name": "Moon Shard Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "moon_shard",
+    "name": "Moon Shard",
+    "category": "Item",
+    "path": "dota/items/moon_shard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/moon_shard.png"
+  },
+  {
+    "kind": "item",
+    "key": "gauntlets",
+    "name": "Gauntlets of Strength",
+    "category": "Item",
+    "path": "dota/items/gauntlets.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gauntlets.png"
+  },
+  {
+    "kind": "item",
+    "key": "slippers",
+    "name": "Slippers of Agility",
+    "category": "Item",
+    "path": "dota/items/slippers.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/slippers.png"
+  },
+  {
+    "kind": "item",
+    "key": "mantle",
+    "name": "Mantle of Intelligence",
+    "category": "Item",
+    "path": "dota/items/mantle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mantle.png"
+  },
+  {
+    "kind": "item",
+    "key": "branches",
+    "name": "Iron Branch",
+    "category": "Item",
+    "path": "dota/items/branches.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/branches.png"
+  },
+  {
+    "kind": "item",
+    "key": "belt_of_strength",
+    "name": "Belt of Strength",
+    "category": "Item",
+    "path": "dota/items/belt_of_strength.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/belt_of_strength.png"
+  },
+  {
+    "kind": "item",
+    "key": "boots_of_elves",
+    "name": "Band of Elvenskin",
+    "category": "Item",
+    "path": "dota/items/boots_of_elves.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/boots_of_elves.png"
+  },
+  {
+    "kind": "item",
+    "key": "robe",
+    "name": "Robe of the Magi",
+    "category": "Item",
+    "path": "dota/items/robe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/robe.png"
+  },
+  {
+    "kind": "item",
+    "key": "circlet",
+    "name": "Circlet",
+    "category": "Item",
+    "path": "dota/items/circlet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/circlet.png"
+  },
+  {
+    "kind": "item",
+    "key": "crown",
+    "name": "Crown",
+    "category": "Item",
+    "path": "dota/items/crown.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/crown.png"
+  },
+  {
+    "kind": "item",
+    "key": "diadem",
+    "name": "Diadem",
+    "category": "Item",
+    "path": "dota/items/diadem.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/diadem.png"
+  },
+  {
+    "kind": "item",
+    "key": "ogre_axe",
+    "name": "Ogre Axe",
+    "category": "Item",
+    "path": "dota/items/ogre_axe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ogre_axe.png"
+  },
+  {
+    "kind": "item",
+    "key": "blade_of_alacrity",
+    "name": "Blade of Alacrity",
+    "category": "Item",
+    "path": "dota/items/blade_of_alacrity.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blade_of_alacrity.png"
+  },
+  {
+    "kind": "item",
+    "key": "staff_of_wizardry",
+    "name": "Staff of Wizardry",
+    "category": "Item",
+    "path": "dota/items/staff_of_wizardry.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/staff_of_wizardry.png"
+  },
+  {
+    "kind": "item",
+    "key": "ultimate_orb",
+    "name": "Ultimate Orb",
+    "category": "Item",
+    "path": "dota/items/ultimate_orb.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_orb.png"
+  },
+  {
+    "kind": "item",
+    "key": "gloves",
+    "name": "Gloves of Haste",
+    "category": "Item",
+    "path": "dota/items/gloves.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gloves.png"
+  },
+  {
+    "kind": "item",
+    "key": "blitz_knuckles",
+    "name": "Blitz Knuckles",
+    "category": "Item",
+    "path": "dota/items/blitz_knuckles.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blitz_knuckles.png"
+  },
+  {
+    "kind": "item",
+    "key": "lifesteal",
+    "name": "Morbid Mask",
+    "category": "Item",
+    "path": "dota/items/lifesteal.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/lifesteal.png"
+  },
+  {
+    "kind": "item",
+    "key": "voodoo_mask",
+    "name": "Voodoo Mask",
+    "category": "Item",
+    "path": "dota/items/voodoo_mask.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/voodoo_mask.png"
+  },
+  {
+    "kind": "item",
+    "key": "ring_of_regen",
+    "name": "Ring of Regen",
+    "category": "Item",
+    "path": "dota/items/ring_of_regen.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ring_of_regen.png"
+  },
+  {
+    "kind": "item",
+    "key": "sobi_mask",
+    "name": "Sage's Mask",
+    "category": "Item",
+    "path": "dota/items/sobi_mask.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/sobi_mask.png"
+  },
+  {
+    "kind": "item",
+    "key": "boots",
+    "name": "Boots of Speed",
+    "category": "Item",
+    "path": "dota/items/boots.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/boots.png"
+  },
+  {
+    "kind": "item",
+    "key": "gem",
+    "name": "Gem of True Sight",
+    "category": "Item",
+    "path": "dota/items/gem.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gem.png"
+  },
+  {
+    "kind": "item",
+    "key": "shawl",
+    "name": "Shawl",
+    "category": "Item",
+    "path": "dota/items/shawl.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/shawl.png"
+  },
+  {
+    "kind": "item",
+    "key": "cloak",
+    "name": "Cloak",
+    "category": "Item",
+    "path": "dota/items/cloak.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/cloak.png"
+  },
+  {
+    "kind": "item",
+    "key": "talisman_of_evasion",
+    "name": "Talisman of Evasion",
+    "category": "Item",
+    "path": "dota/items/talisman_of_evasion.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/talisman_of_evasion.png"
+  },
+  {
+    "kind": "item",
+    "key": "cheese",
+    "name": "Cheese",
+    "category": "Item",
+    "path": "dota/items/cheese.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/cheese.png"
+  },
+  {
+    "kind": "item",
+    "key": "magic_stick",
+    "name": "Magic Stick",
+    "category": "Item",
+    "path": "dota/items/magic_stick.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/magic_stick.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_magic_wand",
+    "name": "Magic Wand Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "magic_wand",
+    "name": "Magic Wand",
+    "category": "Item",
+    "path": "dota/items/magic_wand.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/magic_wand.png"
+  },
+  {
+    "kind": "item",
+    "key": "ghost",
+    "name": "Ghost Scepter",
+    "category": "Item",
+    "path": "dota/items/ghost.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ghost.png"
+  },
+  {
+    "kind": "item",
+    "key": "clarity",
+    "name": "Clarity",
+    "category": "Item",
+    "path": "dota/items/clarity.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/clarity.png"
+  },
+  {
+    "kind": "item",
+    "key": "enchanted_mango",
+    "name": "Enchanted Mango",
+    "category": "Item",
+    "path": "dota/items/enchanted_mango.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_mango.png"
+  },
+  {
+    "kind": "item",
+    "key": "famango",
+    "name": "Healing Lotus",
+    "category": "Item",
+    "path": "dota/items/famango.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/famango.png"
+  },
+  {
+    "kind": "item",
+    "key": "great_famango",
+    "name": "Great Healing Lotus",
+    "category": "Item",
+    "path": "dota/items/great_famango.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/great_famango.png"
+  },
+  {
+    "kind": "item",
+    "key": "greater_famango",
+    "name": "Greater Healing Lotus",
+    "category": "Item",
+    "path": "dota/items/greater_famango.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/greater_famango.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_great_famango",
+    "name": "Great Healing Lotus Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_greater_famango",
+    "name": "Greater Healing Lotus Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "blood_grenade",
+    "name": "Blood Grenade",
+    "category": "Item",
+    "path": "dota/items/blood_grenade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blood_grenade.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_bloodslinger",
+    "name": "Bloodslinger Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "bloodslinger",
+    "name": "Bloodslinger",
+    "category": "Item",
+    "path": "dota/items/bloodslinger.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bloodslinger.png"
+  },
+  {
+    "kind": "item",
+    "key": "royale_with_cheese",
+    "name": "Block of Cheese",
+    "category": "Item",
+    "path": "dota/items/royale_with_cheese.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/royale_with_cheese.png"
+  },
+  {
+    "kind": "item",
+    "key": "flask",
+    "name": "Healing Salve",
+    "category": "Item",
+    "path": "dota/items/flask.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/flask.png"
+  },
+  {
+    "kind": "item",
+    "key": "dust",
+    "name": "Dust of Appearance",
+    "category": "Item",
+    "path": "dota/items/dust.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dust.png"
+  },
+  {
+    "kind": "item",
+    "key": "bottle",
+    "name": "Bottle",
+    "category": "Item",
+    "path": "dota/items/bottle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bottle.png"
+  },
+  {
+    "kind": "item",
+    "key": "ward_observer",
+    "name": "Observer Ward",
+    "category": "Item",
+    "path": "dota/items/ward_observer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ward_observer.png"
+  },
+  {
+    "kind": "item",
+    "key": "ward_sentry",
+    "name": "Sentry Ward",
+    "category": "Item",
+    "path": "dota/items/ward_sentry.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ward_sentry.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ward_dispenser",
+    "name": "Observer and Sentry Wards Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ward_dispenser",
+    "name": "Observer and Sentry Wards",
+    "category": "Item",
+    "path": "dota/items/ward_dispenser.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ward_dispenser.png"
+  },
+  {
+    "kind": "item",
+    "key": "tango",
+    "name": "Tango",
+    "category": "Item",
+    "path": "dota/items/tango.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tango.png"
+  },
+  {
+    "kind": "item",
+    "key": "tango_single",
+    "name": "Tango (Shared)",
+    "category": "Item",
+    "path": "dota/items/tango_single.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tango_single.png"
+  },
+  {
+    "kind": "item",
+    "key": "courier",
+    "name": "Animal Courier",
+    "category": "Item",
+    "path": "dota/items/courier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/courier.png"
+  },
+  {
+    "kind": "item",
+    "key": "flying_courier",
+    "name": "Flying Courier",
+    "category": "Item",
+    "path": "dota/items/flying_courier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/flying_courier.png"
+  },
+  {
+    "kind": "item",
+    "key": "tpscroll",
+    "name": "Town Portal Scroll",
+    "category": "Item",
+    "path": "dota/items/tpscroll.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tpscroll.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_travel_boots",
+    "name": "Boots of Travel Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_travel_boots_2",
+    "name": "Boots of Travel 2 Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "travel_boots",
+    "name": "Boots of Travel",
+    "category": "Item",
+    "path": "dota/items/travel_boots.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots.png"
+  },
+  {
+    "kind": "item",
+    "key": "travel_boots_2",
+    "name": "Boots of Travel 2",
+    "category": "Item",
+    "path": "dota/items/travel_boots_2.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/travel_boots_2.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_phase_boots",
+    "name": "Phase Boots Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "phase_boots",
+    "name": "Phase Boots",
+    "category": "Item",
+    "path": "dota/items/phase_boots.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/phase_boots.png"
+  },
+  {
+    "kind": "item",
+    "key": "demon_edge",
+    "name": "Demon Edge",
+    "category": "Item",
+    "path": "dota/items/demon_edge.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/demon_edge.png"
+  },
+  {
+    "kind": "item",
+    "key": "eagle",
+    "name": "Eaglesong",
+    "category": "Item",
+    "path": "dota/items/eagle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/eagle.png"
+  },
+  {
+    "kind": "item",
+    "key": "reaver",
+    "name": "Reaver",
+    "category": "Item",
+    "path": "dota/items/reaver.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/reaver.png"
+  },
+  {
+    "kind": "item",
+    "key": "relic",
+    "name": "Sacred Relic",
+    "category": "Item",
+    "path": "dota/items/relic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/relic.png"
+  },
+  {
+    "kind": "item",
+    "key": "hyperstone",
+    "name": "Hyperstone",
+    "category": "Item",
+    "path": "dota/items/hyperstone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/hyperstone.png"
+  },
+  {
+    "kind": "item",
+    "key": "ring_of_health",
+    "name": "Ring of Health",
+    "category": "Item",
+    "path": "dota/items/ring_of_health.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ring_of_health.png"
+  },
+  {
+    "kind": "item",
+    "key": "ring_of_tarrasque",
+    "name": "Ring of Tarrasque",
+    "category": "Item",
+    "path": "dota/items/ring_of_tarrasque.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ring_of_tarrasque.png"
+  },
+  {
+    "kind": "item",
+    "key": "void_stone",
+    "name": "Void Stone",
+    "category": "Item",
+    "path": "dota/items/void_stone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/void_stone.png"
+  },
+  {
+    "kind": "item",
+    "key": "tiara_of_selemene",
+    "name": "Tiara of Selemene",
+    "category": "Item",
+    "path": "dota/items/tiara_of_selemene.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tiara_of_selemene.png"
+  },
+  {
+    "kind": "item",
+    "key": "mystic_staff",
+    "name": "Mystic Staff",
+    "category": "Item",
+    "path": "dota/items/mystic_staff.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mystic_staff.png"
+  },
+  {
+    "kind": "item",
+    "key": "energy_booster",
+    "name": "Energy Booster",
+    "category": "Item",
+    "path": "dota/items/energy_booster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/energy_booster.png"
+  },
+  {
+    "kind": "item",
+    "key": "point_booster",
+    "name": "Point Booster",
+    "category": "Item",
+    "path": "dota/items/point_booster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/point_booster.png"
+  },
+  {
+    "kind": "item",
+    "key": "vitality_booster",
+    "name": "Vitality Booster",
+    "category": "Item",
+    "path": "dota/items/vitality_booster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vitality_booster.png"
+  },
+  {
+    "kind": "item",
+    "key": "fluffy_hat",
+    "name": "Fluffy Hat",
+    "category": "Item",
+    "path": "dota/items/fluffy_hat.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/fluffy_hat.png"
+  },
+  {
+    "kind": "item",
+    "key": "wizard_hat",
+    "name": "Wizard Hat",
+    "category": "Item",
+    "path": "dota/items/wizard_hat.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/wizard_hat.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_power_treads",
+    "name": "Power Treads Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "power_treads",
+    "name": "Power Treads",
+    "category": "Item",
+    "path": "dota/items/power_treads.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/power_treads.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_phylactery",
+    "name": "Phylactery Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "phylactery",
+    "name": "Phylactery",
+    "category": "Item",
+    "path": "dota/items/phylactery.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/phylactery.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_angels_demise",
+    "name": "Khanda Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "angels_demise",
+    "name": "Khanda",
+    "category": "Item",
+    "path": "dota/items/angels_demise.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/angels_demise.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_caduceus",
+    "name": "Caduceus Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "caduceus",
+    "name": "Caduceus",
+    "category": "Item",
+    "path": "dota/items/caduceus.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/caduceus.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_hand_of_midas",
+    "name": "Hand of Midas Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "hand_of_midas",
+    "name": "Hand of Midas",
+    "category": "Item",
+    "path": "dota/items/hand_of_midas.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/hand_of_midas.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_oblivion_staff",
+    "name": "Oblivion Staff Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "oblivion_staff",
+    "name": "Oblivion Staff",
+    "category": "Item",
+    "path": "dota/items/oblivion_staff.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/oblivion_staff.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_witch_blade",
+    "name": "Witch Blade Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "witch_blade",
+    "name": "Witch Blade",
+    "category": "Item",
+    "path": "dota/items/witch_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/witch_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_pers",
+    "name": "Perseverance Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "pers",
+    "name": "Perseverance",
+    "category": "Item",
+    "path": "dota/items/pers.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pers.png"
+  },
+  {
+    "kind": "item",
+    "key": "cornucopia",
+    "name": "Cornucopia",
+    "category": "Item",
+    "path": "dota/items/cornucopia.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/cornucopia.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_poor_mans_shield",
+    "name": "Poor Man's Shield Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "poor_mans_shield",
+    "name": "Poor Man's Shield",
+    "category": "Item",
+    "path": "dota/items/poor_mans_shield.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/poor_mans_shield.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_bracer",
+    "name": "Bracer Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "bracer",
+    "name": "Bracer",
+    "category": "Item",
+    "path": "dota/items/bracer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bracer.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_wraith_band",
+    "name": "Wraith Band Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "wraith_band",
+    "name": "Wraith Band",
+    "category": "Item",
+    "path": "dota/items/wraith_band.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/wraith_band.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_null_talisman",
+    "name": "Null Talisman Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "null_talisman",
+    "name": "Null Talisman",
+    "category": "Item",
+    "path": "dota/items/null_talisman.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/null_talisman.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_mekansm",
+    "name": "Mekansm Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "mekansm",
+    "name": "Mekansm",
+    "category": "Item",
+    "path": "dota/items/mekansm.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mekansm.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_vladmir",
+    "name": "Vladmir's Offering Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "vladmir",
+    "name": "Vladmir's Offering",
+    "category": "Item",
+    "path": "dota/items/vladmir.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vladmir.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ristuls_devotion",
+    "name": "Ristul's Devotion Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ristuls_devotion",
+    "name": "Ristul's Devotion",
+    "category": "Item",
+    "path": "dota/items/ristuls_devotion.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ristuls_devotion.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_wraith_pact",
+    "name": "Wraith Pact Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "wraith_pact",
+    "name": "Wraith Pact",
+    "category": "Item",
+    "path": "dota/items/wraith_pact.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/wraith_pact.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_buckler",
+    "name": "Buckler Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "buckler",
+    "name": "Buckler",
+    "category": "Item",
+    "path": "dota/items/buckler.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/buckler.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ring_of_basilius",
+    "name": "Ring of Basilius Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ring_of_basilius",
+    "name": "Ring of Basilius",
+    "category": "Item",
+    "path": "dota/items/ring_of_basilius.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ring_of_basilius.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_holy_locket",
+    "name": "Holy Locket Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "holy_locket",
+    "name": "Holy Locket",
+    "category": "Item",
+    "path": "dota/items/holy_locket.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/holy_locket.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_pipe",
+    "name": "Pipe of Insight Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "pipe",
+    "name": "Pipe of Insight",
+    "category": "Item",
+    "path": "dota/items/pipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_urn_of_shadows",
+    "name": "Urn of Shadows Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "urn_of_shadows",
+    "name": "Urn of Shadows",
+    "category": "Item",
+    "path": "dota/items/urn_of_shadows.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/urn_of_shadows.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_headdress",
+    "name": "Headdress Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "headdress",
+    "name": "Headdress",
+    "category": "Item",
+    "path": "dota/items/headdress.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/headdress.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_sheepstick",
+    "name": "Scythe of Vyse Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "sheepstick",
+    "name": "Scythe of Vyse",
+    "category": "Item",
+    "path": "dota/items/sheepstick.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png"
+  },
+  {
+    "kind": "item",
+    "key": "caster_rapier",
+    "name": "Caster Rapier",
+    "category": "Item",
+    "path": "dota/items/caster_rapier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/caster_rapier.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_orchid",
+    "name": "Orchid Malevolence Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "orchid",
+    "name": "Orchid Malevolence",
+    "category": "Item",
+    "path": "dota/items/orchid.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/orchid.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_bloodthorn",
+    "name": "Bloodthorn Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "bloodthorn",
+    "name": "Bloodthorn",
+    "category": "Item",
+    "path": "dota/items/bloodthorn.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bloodthorn.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_echo_sabre",
+    "name": "Echo Sabre Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "echo_sabre",
+    "name": "Echo Sabre",
+    "category": "Item",
+    "path": "dota/items/echo_sabre.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/echo_sabre.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_cyclone",
+    "name": "Eul's Scepter Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "cyclone",
+    "name": "Eul's Scepter of Divinity",
+    "category": "Item",
+    "path": "dota/items/cyclone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/cyclone.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_wind_waker",
+    "name": "Wind Waker Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "wind_waker",
+    "name": "Wind Waker",
+    "category": "Item",
+    "path": "dota/items/wind_waker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/wind_waker.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_aether_lens",
+    "name": "Aether Lens Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "aether_lens",
+    "name": "Aether Lens",
+    "category": "Item",
+    "path": "dota/items/aether_lens.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/aether_lens.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_force_staff",
+    "name": "Force Staff Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "force_staff",
+    "name": "Force Staff",
+    "category": "Item",
+    "path": "dota/items/force_staff.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/force_staff.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_hurricane_pike",
+    "name": "Hurricane Pike Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "hurricane_pike",
+    "name": "Hurricane Pike",
+    "category": "Item",
+    "path": "dota/items/hurricane_pike.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/hurricane_pike.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_dagon",
+    "name": "Dagon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_dagon_2",
+    "name": "Dagon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_dagon_3",
+    "name": "Dagon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_dagon_4",
+    "name": "Dagon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_dagon_5",
+    "name": "Dagon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "dagon",
+    "name": "Dagon",
+    "category": "Item",
+    "path": "dota/items/dagon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dagon.png"
+  },
+  {
+    "kind": "item",
+    "key": "dagon_2",
+    "name": "Dagon",
+    "category": "Item",
+    "path": "dota/items/dagon_2.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dagon_2.png"
+  },
+  {
+    "kind": "item",
+    "key": "dagon_3",
+    "name": "Dagon",
+    "category": "Item",
+    "path": "dota/items/dagon_3.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dagon_3.png"
+  },
+  {
+    "kind": "item",
+    "key": "dagon_4",
+    "name": "Dagon",
+    "category": "Item",
+    "path": "dota/items/dagon_4.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dagon_4.png"
+  },
+  {
+    "kind": "item",
+    "key": "dagon_5",
+    "name": "Dagon",
+    "category": "Item",
+    "path": "dota/items/dagon_5.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dagon_5.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_necronomicon",
+    "name": "Necronomicon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_necronomicon_2",
+    "name": "Necronomicon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_necronomicon_3",
+    "name": "Necronomicon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "necronomicon",
+    "name": "Necronomicon",
+    "category": "Item",
+    "path": "dota/items/necronomicon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/necronomicon.png"
+  },
+  {
+    "kind": "item",
+    "key": "necronomicon_2",
+    "name": "Necronomicon",
+    "category": "Item",
+    "path": "dota/items/necronomicon_2.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/necronomicon_2.png"
+  },
+  {
+    "kind": "item",
+    "key": "necronomicon_3",
+    "name": "Necronomicon",
+    "category": "Item",
+    "path": "dota/items/necronomicon_3.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/necronomicon_3.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ultimate_scepter",
+    "name": "Aghanim's Scepter Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ultimate_scepter",
+    "name": "Aghanim's Scepter",
+    "category": "Item",
+    "path": "dota/items/ultimate_scepter.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ultimate_scepter_2",
+    "name": "Aghanim's Blessing Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ultimate_scepter_2",
+    "name": "Aghanim's Blessing",
+    "category": "Item",
+    "path": "dota/items/ultimate_scepter_2.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter_2.png"
+  },
+  {
+    "kind": "item",
+    "key": "ultimate_scepter_roshan",
+    "name": "Aghanim's Blessing - Roshan",
+    "category": "Item",
+    "path": "dota/items/ultimate_scepter_roshan.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ultimate_scepter_roshan.png"
+  },
+  {
+    "kind": "item",
+    "key": "aghanims_shard",
+    "name": "Aghanim's Shard",
+    "category": "Item",
+    "path": "dota/items/aghanims_shard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard.png"
+  },
+  {
+    "kind": "item",
+    "key": "aghanims_shard_roshan",
+    "name": "Aghanim's Shard - Consumable",
+    "category": "Item",
+    "path": "dota/items/aghanims_shard_roshan.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/aghanims_shard_roshan.png"
+  },
+  {
+    "kind": "item",
+    "key": "eldwurms_edda",
+    "name": "Eldwurm's Edda",
+    "category": "Item",
+    "path": "dota/items/eldwurms_edda.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/eldwurms_edda.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_refresher",
+    "name": "Refresher Orb Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "refresher",
+    "name": "Refresher Orb",
+    "category": "Item",
+    "path": "dota/items/refresher.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/refresher.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_assault",
+    "name": "Assault Cuirass Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "assault",
+    "name": "Assault Cuirass",
+    "category": "Item",
+    "path": "dota/items/assault.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/assault.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_heart",
+    "name": "Heart of Tarrasque Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "heart",
+    "name": "Heart of Tarrasque",
+    "category": "Item",
+    "path": "dota/items/heart.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/heart.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_black_king_bar",
+    "name": "Black King Bar Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "black_king_bar",
+    "name": "Black King Bar",
+    "category": "Item",
+    "path": "dota/items/black_king_bar.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png"
+  },
+  {
+    "kind": "item",
+    "key": "aegis",
+    "name": "Aegis of the Immortal",
+    "category": "Item",
+    "path": "dota/items/aegis.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/aegis.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_shivas_guard",
+    "name": "Shiva's Guard Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "shivas_guard",
+    "name": "Shiva's Guard",
+    "category": "Item",
+    "path": "dota/items/shivas_guard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/shivas_guard.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_bloodstone",
+    "name": "Bloodstone Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "bloodstone",
+    "name": "Bloodstone",
+    "category": "Item",
+    "path": "dota/items/bloodstone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bloodstone.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_sphere",
+    "name": "Linken's Sphere Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "sphere",
+    "name": "Linken's Sphere",
+    "category": "Item",
+    "path": "dota/items/sphere.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/sphere.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_lotus_orb",
+    "name": "Lotus Orb Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "lotus_orb",
+    "name": "Lotus Orb",
+    "category": "Item",
+    "path": "dota/items/lotus_orb.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/lotus_orb.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_meteor_hammer",
+    "name": "Meteor Hammer Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "meteor_hammer",
+    "name": "Meteor Hammer",
+    "category": "Item",
+    "path": "dota/items/meteor_hammer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/meteor_hammer.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_starforge",
+    "name": "Starforge Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "starforge",
+    "name": "Starforge",
+    "category": "Item",
+    "path": "dota/items/starforge.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/starforge.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_nullifier",
+    "name": "Nullifier Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "nullifier",
+    "name": "Nullifier",
+    "category": "Item",
+    "path": "dota/items/nullifier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/nullifier.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_aeon_disk",
+    "name": "Aeon Disk Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "aeon_disk",
+    "name": "Aeon Disk",
+    "category": "Item",
+    "path": "dota/items/aeon_disk.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/aeon_disk.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_kaya",
+    "name": "Kaya Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "kaya",
+    "name": "Kaya",
+    "category": "Item",
+    "path": "dota/items/kaya.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/kaya.png"
+  },
+  {
+    "kind": "item",
+    "key": "trident",
+    "name": "Trident",
+    "category": "Item",
+    "path": "dota/items/trident.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/trident.png"
+  },
+  {
+    "kind": "item",
+    "key": "refresher_shard",
+    "name": "Refresher Shard",
+    "category": "Item",
+    "path": "dota/items/refresher_shard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/refresher_shard.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_spirit_vessel",
+    "name": "Spirit Vessel Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "spirit_vessel",
+    "name": "Spirit Vessel",
+    "category": "Item",
+    "path": "dota/items/spirit_vessel.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/spirit_vessel.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_essence_distiller",
+    "name": "Essence Distiller Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "essence_distiller",
+    "name": "Essence Distiller",
+    "category": "Item",
+    "path": "dota/items/essence_distiller.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/essence_distiller.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_vanguard",
+    "name": "Vanguard Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "vanguard",
+    "name": "Vanguard",
+    "category": "Item",
+    "path": "dota/items/vanguard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vanguard.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_crimson_guard",
+    "name": "Crimson Guard Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "crimson_guard",
+    "name": "Crimson Guard",
+    "category": "Item",
+    "path": "dota/items/crimson_guard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/crimson_guard.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_blade_mail",
+    "name": "Blade Mail Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "blade_mail",
+    "name": "Blade Mail",
+    "category": "Item",
+    "path": "dota/items/blade_mail.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blade_mail.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_soul_booster",
+    "name": "Soul Booster Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "soul_booster",
+    "name": "Soul Booster",
+    "category": "Item",
+    "path": "dota/items/soul_booster.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/soul_booster.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_hood_of_defiance",
+    "name": "Hood of Defiance Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "hood_of_defiance",
+    "name": "Hood of Defiance",
+    "category": "Item",
+    "path": "dota/items/hood_of_defiance.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/hood_of_defiance.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_eternal_shroud",
+    "name": "Eternal Shroud Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "eternal_shroud",
+    "name": "Eternal Shroud",
+    "category": "Item",
+    "path": "dota/items/eternal_shroud.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/eternal_shroud.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_consecrated_wraps",
+    "name": "Consecrated Wraps Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "consecrated_wraps",
+    "name": "Consecrated Wraps",
+    "category": "Item",
+    "path": "dota/items/consecrated_wraps.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/consecrated_wraps.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_crellas_crozier",
+    "name": "Crella's Crozier Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "crellas_crozier",
+    "name": "Crella's Crozier",
+    "category": "Item",
+    "path": "dota/items/crellas_crozier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/crellas_crozier.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_rapier",
+    "name": "Divine Rapier Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "rapier",
+    "name": "Divine Rapier",
+    "category": "Item",
+    "path": "dota/items/rapier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/rapier.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_monkey_king_bar",
+    "name": "Monkey King Bar Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "monkey_king_bar",
+    "name": "Monkey King Bar",
+    "category": "Item",
+    "path": "dota/items/monkey_king_bar.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/monkey_king_bar.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_radiance",
+    "name": "Radiance Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "radiance",
+    "name": "Radiance",
+    "category": "Item",
+    "path": "dota/items/radiance.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/radiance.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_butterfly",
+    "name": "Butterfly Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "butterfly",
+    "name": "Butterfly",
+    "category": "Item",
+    "path": "dota/items/butterfly.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/butterfly.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_greater_crit",
+    "name": "Daedalus Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "greater_crit",
+    "name": "Daedalus",
+    "category": "Item",
+    "path": "dota/items/greater_crit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/greater_crit.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_basher",
+    "name": "Skull Basher Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "basher",
+    "name": "Skull Basher",
+    "category": "Item",
+    "path": "dota/items/basher.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/basher.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_bfury",
+    "name": "Battle Fury Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "bfury",
+    "name": "Battle Fury",
+    "category": "Item",
+    "path": "dota/items/bfury.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bfury.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_manta",
+    "name": "Manta Style Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "manta",
+    "name": "Manta Style",
+    "category": "Item",
+    "path": "dota/items/manta.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/manta.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_lesser_crit",
+    "name": "Crystalys Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "lesser_crit",
+    "name": "Crystalys",
+    "category": "Item",
+    "path": "dota/items/lesser_crit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/lesser_crit.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_dragon_lance",
+    "name": "Dragon Lance Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "dragon_lance",
+    "name": "Dragon Lance",
+    "category": "Item",
+    "path": "dota/items/dragon_lance.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dragon_lance.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_armlet",
+    "name": "Armlet of Mordiggian Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "armlet",
+    "name": "Armlet of Mordiggian",
+    "category": "Item",
+    "path": "dota/items/armlet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/armlet.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_invis_sword",
+    "name": "Shadow Blade Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "invis_sword",
+    "name": "Shadow Blade",
+    "category": "Item",
+    "path": "dota/items/invis_sword.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/invis_sword.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_silver_edge",
+    "name": "Silver Edge Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "silver_edge",
+    "name": "Silver Edge",
+    "category": "Item",
+    "path": "dota/items/silver_edge.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/silver_edge.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_sange_and_yasha",
+    "name": "Sange and Yasha Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "sange_and_yasha",
+    "name": "Sange and Yasha",
+    "category": "Item",
+    "path": "dota/items/sange_and_yasha.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/sange_and_yasha.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_kaya_and_sange",
+    "name": "Kaya and Sange Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "kaya_and_sange",
+    "name": "Kaya and Sange",
+    "category": "Item",
+    "path": "dota/items/kaya_and_sange.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/kaya_and_sange.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_yasha_and_kaya",
+    "name": "Yasha and Kaya Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "yasha_and_kaya",
+    "name": "Yasha and Kaya",
+    "category": "Item",
+    "path": "dota/items/yasha_and_kaya.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/yasha_and_kaya.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_satanic",
+    "name": "Satanic Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "satanic",
+    "name": "Satanic",
+    "category": "Item",
+    "path": "dota/items/satanic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/satanic.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_mjollnir",
+    "name": "Mjollnir Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "mjollnir",
+    "name": "Mjollnir",
+    "category": "Item",
+    "path": "dota/items/mjollnir.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mjollnir.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_skadi",
+    "name": "Eye of Skadi Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "skadi",
+    "name": "Eye of Skadi",
+    "category": "Item",
+    "path": "dota/items/skadi.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/skadi.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_sange",
+    "name": "Sange Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "sange",
+    "name": "Sange",
+    "category": "Item",
+    "path": "dota/items/sange.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/sange.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_helm_of_the_dominator",
+    "name": "Helm of the Dominator Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "helm_of_the_dominator",
+    "name": "Helm of the Dominator",
+    "category": "Item",
+    "path": "dota/items/helm_of_the_dominator.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_the_dominator.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_helm_of_the_overlord",
+    "name": "Helm of the Overlord Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "helm_of_the_overlord",
+    "name": "Helm of the Overlord",
+    "category": "Item",
+    "path": "dota/items/helm_of_the_overlord.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_the_overlord.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_maelstrom",
+    "name": "Maelstrom Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "maelstrom",
+    "name": "Maelstrom",
+    "category": "Item",
+    "path": "dota/items/maelstrom.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/maelstrom.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_gungir",
+    "name": "Gleipnir Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "gungir",
+    "name": "Gleipnir",
+    "category": "Item",
+    "path": "dota/items/gungir.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gungir.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_desolator",
+    "name": "Desolator Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "desolator",
+    "name": "Desolator",
+    "category": "Item",
+    "path": "dota/items/desolator.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/desolator.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_yasha",
+    "name": "Yasha Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "yasha",
+    "name": "Yasha",
+    "category": "Item",
+    "path": "dota/items/yasha.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/yasha.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_mask_of_madness",
+    "name": "Mask of Madness Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "mask_of_madness",
+    "name": "Mask of Madness",
+    "category": "Item",
+    "path": "dota/items/mask_of_madness.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mask_of_madness.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_diffusal_blade",
+    "name": "Diffusal Blade Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "diffusal_blade",
+    "name": "Diffusal Blade",
+    "category": "Item",
+    "path": "dota/items/diffusal_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/diffusal_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_disperser",
+    "name": "Disperser Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "disperser",
+    "name": "Disperser",
+    "category": "Item",
+    "path": "dota/items/disperser.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/disperser.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ethereal_blade",
+    "name": "Ethereal Blade Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ethereal_blade",
+    "name": "Ethereal Blade",
+    "category": "Item",
+    "path": "dota/items/ethereal_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ethereal_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_soul_ring",
+    "name": "Soul Ring Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "soul_ring",
+    "name": "Soul Ring",
+    "category": "Item",
+    "path": "dota/items/soul_ring.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/soul_ring.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_arcane_boots",
+    "name": "Arcane Boots Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "arcane_boots",
+    "name": "Arcane Boots",
+    "category": "Item",
+    "path": "dota/items/arcane_boots.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/arcane_boots.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_octarine_core",
+    "name": "Octarine Core Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "octarine_core",
+    "name": "Octarine Core",
+    "category": "Item",
+    "path": "dota/items/octarine_core.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/octarine_core.png"
+  },
+  {
+    "kind": "item",
+    "key": "orb_of_venom",
+    "name": "Orb of Venom",
+    "category": "Item",
+    "path": "dota/items/orb_of_venom.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/orb_of_venom.png"
+  },
+  {
+    "kind": "item",
+    "key": "blight_stone",
+    "name": "Orb of Blight",
+    "category": "Item",
+    "path": "dota/items/blight_stone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/blight_stone.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_orb_of_corrosion",
+    "name": "Orb of Corrosion Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "orb_of_corrosion",
+    "name": "Orb of Corrosion",
+    "category": "Item",
+    "path": "dota/items/orb_of_corrosion.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/orb_of_corrosion.png"
+  },
+  {
+    "kind": "item",
+    "key": "orb_of_frost",
+    "name": "Orb of Frost",
+    "category": "Item",
+    "path": "dota/items/orb_of_frost.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/orb_of_frost.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_falcon_blade",
+    "name": "Falcon Blade Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "falcon_blade",
+    "name": "Falcon Blade",
+    "category": "Item",
+    "path": "dota/items/falcon_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/falcon_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_mage_slayer",
+    "name": "Mage Slayer Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "mage_slayer",
+    "name": "Mage Slayer",
+    "category": "Item",
+    "path": "dota/items/mage_slayer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mage_slayer.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ancient_janggo",
+    "name": "Drum of Endurance Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ancient_janggo",
+    "name": "Drum of Endurance",
+    "category": "Item",
+    "path": "dota/items/ancient_janggo.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ancient_janggo.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_boots_of_bearing",
+    "name": "Boots of Bearing Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "boots_of_bearing",
+    "name": "Boots of Bearing",
+    "category": "Item",
+    "path": "dota/items/boots_of_bearing.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/boots_of_bearing.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_medallion_of_courage",
+    "name": "Medallion of Courage Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "medallion_of_courage",
+    "name": "Medallion of Courage",
+    "category": "Item",
+    "path": "dota/items/medallion_of_courage.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/medallion_of_courage.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_solar_crest",
+    "name": "Solar Crest Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "solar_crest",
+    "name": "Solar Crest",
+    "category": "Item",
+    "path": "dota/items/solar_crest.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/solar_crest.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_pavise",
+    "name": "Pavise Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "pavise",
+    "name": "Pavise",
+    "category": "Item",
+    "path": "dota/items/pavise.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pavise.png"
+  },
+  {
+    "kind": "item",
+    "key": "smoke_of_deceit",
+    "name": "Smoke of Deceit",
+    "category": "Item",
+    "path": "dota/items/smoke_of_deceit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/smoke_of_deceit.png"
+  },
+  {
+    "kind": "item",
+    "key": "tome_of_knowledge",
+    "name": "Tome of Knowledge",
+    "category": "Item",
+    "path": "dota/items/tome_of_knowledge.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tome_of_knowledge.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_veil_of_discord",
+    "name": "Veil of Discord Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "veil_of_discord",
+    "name": "Veil of Discord",
+    "category": "Item",
+    "path": "dota/items/veil_of_discord.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/veil_of_discord.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_devastator",
+    "name": "Parasma Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "devastator",
+    "name": "Parasma",
+    "category": "Item",
+    "path": "dota/items/devastator.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/devastator.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_guardian_greaves",
+    "name": "Guardian Greaves Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "guardian_greaves",
+    "name": "Guardian Greaves",
+    "category": "Item",
+    "path": "dota/items/guardian_greaves.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/guardian_greaves.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_rod_of_atos",
+    "name": "Rod of Atos Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "rod_of_atos",
+    "name": "Rod of Atos",
+    "category": "Item",
+    "path": "dota/items/rod_of_atos.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/rod_of_atos.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_iron_talon",
+    "name": "Iron Talon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "iron_talon",
+    "name": "Iron Talon",
+    "category": "Item",
+    "path": "dota/items/iron_talon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/iron_talon.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_abyssal_blade",
+    "name": "Abyssal Blade Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "abyssal_blade",
+    "name": "Abyssal Blade",
+    "category": "Item",
+    "path": "dota/items/abyssal_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/abyssal_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_heavens_halberd",
+    "name": "Heaven's Halberd Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "heavens_halberd",
+    "name": "Heaven's Halberd",
+    "category": "Item",
+    "path": "dota/items/heavens_halberd.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/heavens_halberd.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_skypiercer",
+    "name": "Skypiercer Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "skypiercer",
+    "name": "Skypiercer",
+    "category": "Item",
+    "path": "dota/items/skypiercer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/skypiercer.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_ring_of_aquila",
+    "name": "Ring of Aquila Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "ring_of_aquila",
+    "name": "Ring of Aquila",
+    "category": "Item",
+    "path": "dota/items/ring_of_aquila.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ring_of_aquila.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_tranquil_boots",
+    "name": "Tranquil Boots Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "tranquil_boots",
+    "name": "Tranquil Boots",
+    "category": "Item",
+    "path": "dota/items/tranquil_boots.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tranquil_boots.png"
+  },
+  {
+    "kind": "item",
+    "key": "shadow_amulet",
+    "name": "Shadow Amulet",
+    "category": "Item",
+    "path": "dota/items/shadow_amulet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/shadow_amulet.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_glimmer_cape",
+    "name": "Glimmer Cape Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "glimmer_cape",
+    "name": "Glimmer Cape",
+    "category": "Item",
+    "path": "dota/items/glimmer_cape.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/glimmer_cape.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter",
+    "name": "River Vial: Chrome",
+    "category": "Item",
+    "path": "dota/items/river_painter.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter2",
+    "name": "River Vial: Dry",
+    "category": "Item",
+    "path": "dota/items/river_painter2.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter2.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter3",
+    "name": "River Vial: Slime",
+    "category": "Item",
+    "path": "dota/items/river_painter3.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter3.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter4",
+    "name": "River Vial: Oil",
+    "category": "Item",
+    "path": "dota/items/river_painter4.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter4.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter5",
+    "name": "River Vial: Electrified",
+    "category": "Item",
+    "path": "dota/items/river_painter5.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter5.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter6",
+    "name": "River Vial: Potion",
+    "category": "Item",
+    "path": "dota/items/river_painter6.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter6.png"
+  },
+  {
+    "kind": "item",
+    "key": "river_painter7",
+    "name": "River Vial: Blood",
+    "category": "Item",
+    "path": "dota/items/river_painter7.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/river_painter7.png"
+  },
+  {
+    "kind": "item",
+    "key": "mutation_tombstone",
+    "name": "Tombstone",
+    "category": "Item",
+    "path": "dota/items/mutation_tombstone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mutation_tombstone.png"
+  },
+  {
+    "kind": "item",
+    "key": "super_blink",
+    "name": "Super Blink",
+    "category": "Item",
+    "path": "dota/items/super_blink.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/super_blink.png"
+  },
+  {
+    "kind": "item",
+    "key": "pocket_tower",
+    "name": "Pocket Tower",
+    "category": "Item",
+    "path": "dota/items/pocket_tower.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pocket_tower.png"
+  },
+  {
+    "kind": "item",
+    "key": "pocket_roshan",
+    "name": "Pocket Roshan",
+    "category": "Item",
+    "path": "dota/items/pocket_roshan.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pocket_roshan.png"
+  },
+  {
+    "kind": "item",
+    "key": "keen_optic",
+    "name": "Keen Optic",
+    "category": "Item",
+    "path": "dota/items/keen_optic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/keen_optic.png"
+  },
+  {
+    "kind": "item",
+    "key": "grove_bow",
+    "name": "Grove Bow",
+    "category": "Item",
+    "path": "dota/items/grove_bow.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/grove_bow.png"
+  },
+  {
+    "kind": "item",
+    "key": "quickening_charm",
+    "name": "Quickening Charm",
+    "category": "Item",
+    "path": "dota/items/quickening_charm.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/quickening_charm.png"
+  },
+  {
+    "kind": "item",
+    "key": "philosophers_stone",
+    "name": "Philosopher's Stone",
+    "category": "Item",
+    "path": "dota/items/philosophers_stone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/philosophers_stone.png"
+  },
+  {
+    "kind": "item",
+    "key": "force_boots",
+    "name": "Force Boots",
+    "category": "Item",
+    "path": "dota/items/force_boots.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/force_boots.png"
+  },
+  {
+    "kind": "item",
+    "key": "stygian_desolator",
+    "name": "Stygian Desolator",
+    "category": "Item",
+    "path": "dota/items/stygian_desolator.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/stygian_desolator.png"
+  },
+  {
+    "kind": "item",
+    "key": "phoenix_ash",
+    "name": "Phoenix Ash",
+    "category": "Item",
+    "path": "dota/items/phoenix_ash.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/phoenix_ash.png"
+  },
+  {
+    "kind": "item",
+    "key": "seer_stone",
+    "name": "Seer Stone",
+    "category": "Item",
+    "path": "dota/items/seer_stone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/seer_stone.png"
+  },
+  {
+    "kind": "item",
+    "key": "greater_mango",
+    "name": "Greater Mango",
+    "category": "Item",
+    "path": "dota/items/greater_mango.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/greater_mango.png"
+  },
+  {
+    "kind": "item",
+    "key": "elixer",
+    "name": "Elixir",
+    "category": "Item",
+    "path": "dota/items/elixer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/elixer.png"
+  },
+  {
+    "kind": "item",
+    "key": "vampire_fangs",
+    "name": "Vampire Fangs",
+    "category": "Item",
+    "path": "dota/items/vampire_fangs.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vampire_fangs.png"
+  },
+  {
+    "kind": "item",
+    "key": "force_field",
+    "name": "Arcanist's Armor",
+    "category": "Item",
+    "path": "dota/items/force_field.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/force_field.png"
+  },
+  {
+    "kind": "item",
+    "key": "black_powder_bag",
+    "name": "Blast Rig",
+    "category": "Item",
+    "path": "dota/items/black_powder_bag.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/black_powder_bag.png"
+  },
+  {
+    "kind": "item",
+    "key": "mechanical_arm",
+    "name": "Mechanical Arm",
+    "category": "Item",
+    "path": "dota/items/mechanical_arm.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mechanical_arm.png"
+  },
+  {
+    "kind": "item",
+    "key": "craggy_coat",
+    "name": "Craggy Coat",
+    "category": "Item",
+    "path": "dota/items/craggy_coat.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/craggy_coat.png"
+  },
+  {
+    "kind": "item",
+    "key": "greater_faerie_fire",
+    "name": "Greater Faerie Fire",
+    "category": "Item",
+    "path": "dota/items/greater_faerie_fire.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/greater_faerie_fire.png"
+  },
+  {
+    "kind": "item",
+    "key": "timeless_relic",
+    "name": "Timeless Relic",
+    "category": "Item",
+    "path": "dota/items/timeless_relic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/timeless_relic.png"
+  },
+  {
+    "kind": "item",
+    "key": "mirror_shield",
+    "name": "Mirror Shield",
+    "category": "Item",
+    "path": "dota/items/mirror_shield.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mirror_shield.png"
+  },
+  {
+    "kind": "item",
+    "key": "ironwood_tree",
+    "name": "Ironwood Tree",
+    "category": "Item",
+    "path": "dota/items/ironwood_tree.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ironwood_tree.png"
+  },
+  {
+    "kind": "item",
+    "key": "mango_tree",
+    "name": "Mango Tree",
+    "category": "Item",
+    "path": "dota/items/mango_tree.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mango_tree.png"
+  },
+  {
+    "kind": "item",
+    "key": "royal_jelly",
+    "name": "Royal Jelly",
+    "category": "Item",
+    "path": "dota/items/royal_jelly.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/royal_jelly.png"
+  },
+  {
+    "kind": "item",
+    "key": "pupils_gift",
+    "name": "Pupil's Gift",
+    "category": "Item",
+    "path": "dota/items/pupils_gift.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pupils_gift.png"
+  },
+  {
+    "kind": "item",
+    "key": "tome_of_aghanim",
+    "name": "Tome of Aghanim",
+    "category": "Item",
+    "path": "dota/items/tome_of_aghanim.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tome_of_aghanim.png"
+  },
+  {
+    "kind": "item",
+    "key": "repair_kit",
+    "name": "Repair Kit",
+    "category": "Item",
+    "path": "dota/items/repair_kit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/repair_kit.png"
+  },
+  {
+    "kind": "item",
+    "key": "mind_breaker",
+    "name": "Mind Breaker",
+    "category": "Neutral tier 4",
+    "path": "dota/items/mind_breaker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mind_breaker.png"
+  },
+  {
+    "kind": "item",
+    "key": "third_eye",
+    "name": "Third Eye",
+    "category": "Item",
+    "path": "dota/items/third_eye.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/third_eye.png"
+  },
+  {
+    "kind": "item",
+    "key": "spell_prism",
+    "name": "Spell Prism",
+    "category": "Item",
+    "path": "dota/items/spell_prism.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/spell_prism.png"
+  },
+  {
+    "kind": "item",
+    "key": "princes_knife",
+    "name": "Prince's Knife",
+    "category": "Item",
+    "path": "dota/items/princes_knife.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/princes_knife.png"
+  },
+  {
+    "kind": "item",
+    "key": "witless_shako",
+    "name": "Witless Shako",
+    "category": "Item",
+    "path": "dota/items/witless_shako.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/witless_shako.png"
+  },
+  {
+    "kind": "item",
+    "key": "imp_claw",
+    "name": "Imp Claw",
+    "category": "Neutral tier 2",
+    "path": "dota/items/imp_claw.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/imp_claw.png"
+  },
+  {
+    "kind": "item",
+    "key": "flicker",
+    "name": "Flicker",
+    "category": "Neutral tier 4",
+    "path": "dota/items/flicker.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/flicker.png"
+  },
+  {
+    "kind": "item",
+    "key": "spy_gadget",
+    "name": "Telescope",
+    "category": "Item",
+    "path": "dota/items/spy_gadget.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/spy_gadget.png"
+  },
+  {
+    "kind": "item",
+    "key": "spider_legs",
+    "name": "Spider Legs",
+    "category": "Item",
+    "path": "dota/items/spider_legs.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/spider_legs.png"
+  },
+  {
+    "kind": "item",
+    "key": "helm_of_the_undying",
+    "name": "Helm of the Undying",
+    "category": "Item",
+    "path": "dota/items/helm_of_the_undying.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_the_undying.png"
+  },
+  {
+    "kind": "item",
+    "key": "vambrace",
+    "name": "Vambrace",
+    "category": "Item",
+    "path": "dota/items/vambrace.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vambrace.png"
+  },
+  {
+    "kind": "item",
+    "key": "horizon",
+    "name": "Horizon",
+    "category": "Item",
+    "path": "dota/items/horizon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/horizon.png"
+  },
+  {
+    "kind": "item",
+    "key": "fusion_rune",
+    "name": "Fusion Rune",
+    "category": "Item",
+    "path": "dota/items/fusion_rune.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/fusion_rune.png"
+  },
+  {
+    "kind": "item",
+    "key": "ocean_heart",
+    "name": "Ocean Heart",
+    "category": "Item",
+    "path": "dota/items/ocean_heart.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ocean_heart.png"
+  },
+  {
+    "kind": "item",
+    "key": "spark_of_courage",
+    "name": "Spark of Courage",
+    "category": "Item",
+    "path": "dota/items/spark_of_courage.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/spark_of_courage.png"
+  },
+  {
+    "kind": "item",
+    "key": "broom_handle",
+    "name": "Broom Handle",
+    "category": "Item",
+    "path": "dota/items/broom_handle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/broom_handle.png"
+  },
+  {
+    "kind": "item",
+    "key": "trusty_shovel",
+    "name": "Trusty Shovel",
+    "category": "Item",
+    "path": "dota/items/trusty_shovel.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/trusty_shovel.png"
+  },
+  {
+    "kind": "item",
+    "key": "nether_shawl",
+    "name": "Nether Shawl",
+    "category": "Item",
+    "path": "dota/items/nether_shawl.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/nether_shawl.png"
+  },
+  {
+    "kind": "item",
+    "key": "dragon_scale",
+    "name": "Dragon Scale",
+    "category": "Item",
+    "path": "dota/items/dragon_scale.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dragon_scale.png"
+  },
+  {
+    "kind": "item",
+    "key": "essence_ring",
+    "name": "Essence Ring",
+    "category": "Item",
+    "path": "dota/items/essence_ring.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/essence_ring.png"
+  },
+  {
+    "kind": "item",
+    "key": "clumsy_net",
+    "name": "Clumsy Net",
+    "category": "Item",
+    "path": "dota/items/clumsy_net.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/clumsy_net.png"
+  },
+  {
+    "kind": "item",
+    "key": "enchanted_quiver",
+    "name": "Enchanted Quiver",
+    "category": "Item",
+    "path": "dota/items/enchanted_quiver.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enchanted_quiver.png"
+  },
+  {
+    "kind": "item",
+    "key": "ninja_gear",
+    "name": "Ninja Gear",
+    "category": "Item",
+    "path": "dota/items/ninja_gear.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ninja_gear.png"
+  },
+  {
+    "kind": "item",
+    "key": "illusionsts_cape",
+    "name": "Illusionist's Cape",
+    "category": "Item",
+    "path": "dota/items/illusionsts_cape.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/illusionsts_cape.png"
+  },
+  {
+    "kind": "item",
+    "key": "havoc_hammer",
+    "name": "Havoc Hammer",
+    "category": "Item",
+    "path": "dota/items/havoc_hammer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/havoc_hammer.png"
+  },
+  {
+    "kind": "item",
+    "key": "panic_button",
+    "name": "Magic Lamp",
+    "category": "Item",
+    "path": "dota/items/panic_button.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/panic_button.png"
+  },
+  {
+    "kind": "item",
+    "key": "apex",
+    "name": "Apex",
+    "category": "Item",
+    "path": "dota/items/apex.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/apex.png"
+  },
+  {
+    "kind": "item",
+    "key": "ballista",
+    "name": "Ballista",
+    "category": "Item",
+    "path": "dota/items/ballista.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ballista.png"
+  },
+  {
+    "kind": "item",
+    "key": "woodland_striders",
+    "name": "Woodland Striders",
+    "category": "Item",
+    "path": "dota/items/woodland_striders.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/woodland_striders.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_trident",
+    "name": "Trident Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "demonicon",
+    "name": "Book of the Dead",
+    "category": "Neutral tier 4",
+    "path": "dota/items/demonicon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/demonicon.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_fallen_sky",
+    "name": "Recipe: Fallen Sky",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "fallen_sky",
+    "name": "Fallen Sky",
+    "category": "Neutral tier 4",
+    "path": "dota/items/fallen_sky.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/fallen_sky.png"
+  },
+  {
+    "kind": "item",
+    "key": "pirate_hat",
+    "name": "Pirate Hat",
+    "category": "Item",
+    "path": "dota/items/pirate_hat.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pirate_hat.png"
+  },
+  {
+    "kind": "item",
+    "key": "ex_machina",
+    "name": "Ex Machina",
+    "category": "Item",
+    "path": "dota/items/ex_machina.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ex_machina.png"
+  },
+  {
+    "kind": "item",
+    "key": "faded_broach",
+    "name": "Faded Broach",
+    "category": "Item",
+    "path": "dota/items/faded_broach.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/faded_broach.png"
+  },
+  {
+    "kind": "item",
+    "key": "paladin_sword",
+    "name": "Paladin Sword",
+    "category": "Item",
+    "path": "dota/items/paladin_sword.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/paladin_sword.png"
+  },
+  {
+    "kind": "item",
+    "key": "minotaur_horn",
+    "name": "Minotaur Horn",
+    "category": "Neutral tier 4",
+    "path": "dota/items/minotaur_horn.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/minotaur_horn.png"
+  },
+  {
+    "kind": "item",
+    "key": "orb_of_destruction",
+    "name": "Orb of Destruction",
+    "category": "Item",
+    "path": "dota/items/orb_of_destruction.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/orb_of_destruction.png"
+  },
+  {
+    "kind": "item",
+    "key": "the_leveller",
+    "name": "The Leveller",
+    "category": "Item",
+    "path": "dota/items/the_leveller.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/the_leveller.png"
+  },
+  {
+    "kind": "item",
+    "key": "arcane_ring",
+    "name": "Arcane Ring",
+    "category": "Item",
+    "path": "dota/items/arcane_ring.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/arcane_ring.png"
+  },
+  {
+    "kind": "item",
+    "key": "titan_sliver",
+    "name": "Titan Sliver",
+    "category": "Item",
+    "path": "dota/items/titan_sliver.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/titan_sliver.png"
+  },
+  {
+    "kind": "item",
+    "key": "chipped_vest",
+    "name": "Chipped Vest",
+    "category": "Neutral tier 1",
+    "path": "dota/items/chipped_vest.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/chipped_vest.png"
+  },
+  {
+    "kind": "item",
+    "key": "elven_tunic",
+    "name": "Elven Tunic",
+    "category": "Item",
+    "path": "dota/items/elven_tunic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/elven_tunic.png"
+  },
+  {
+    "kind": "item",
+    "key": "cloak_of_flames",
+    "name": "Cloak of Flames",
+    "category": "Item",
+    "path": "dota/items/cloak_of_flames.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/cloak_of_flames.png"
+  },
+  {
+    "kind": "item",
+    "key": "trickster_cloak",
+    "name": "Trickster Cloak",
+    "category": "Item",
+    "path": "dota/items/trickster_cloak.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/trickster_cloak.png"
+  },
+  {
+    "kind": "item",
+    "key": "possessed_mask",
+    "name": "Possessed Mask",
+    "category": "Neutral tier 1",
+    "path": "dota/items/possessed_mask.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/possessed_mask.png"
+  },
+  {
+    "kind": "item",
+    "key": "penta_edged_sword",
+    "name": "Penta-Edged Sword",
+    "category": "Item",
+    "path": "dota/items/penta_edged_sword.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/penta_edged_sword.png"
+  },
+  {
+    "kind": "item",
+    "key": "bullwhip",
+    "name": "Bullwhip",
+    "category": "Item",
+    "path": "dota/items/bullwhip.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bullwhip.png"
+  },
+  {
+    "kind": "item",
+    "key": "psychic_headband",
+    "name": "Psychic Headband",
+    "category": "Neutral tier 2",
+    "path": "dota/items/psychic_headband.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/psychic_headband.png"
+  },
+  {
+    "kind": "item",
+    "key": "ceremonial_robe",
+    "name": "Ceremonial Robe",
+    "category": "Neutral tier 3",
+    "path": "dota/items/ceremonial_robe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ceremonial_robe.png"
+  },
+  {
+    "kind": "item",
+    "key": "quicksilver_amulet",
+    "name": "Quicksilver Amulet",
+    "category": "Item",
+    "path": "dota/items/quicksilver_amulet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/quicksilver_amulet.png"
+  },
+  {
+    "kind": "item",
+    "key": "book_of_shadows",
+    "name": "Book of Shadows",
+    "category": "Item",
+    "path": "dota/items/book_of_shadows.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/book_of_shadows.png"
+  },
+  {
+    "kind": "item",
+    "key": "giants_ring",
+    "name": "Giant's Ring",
+    "category": "Neutral tier 4",
+    "path": "dota/items/giants_ring.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/giants_ring.png"
+  },
+  {
+    "kind": "item",
+    "key": "stormcrafter",
+    "name": "Stormcrafter",
+    "category": "Neutral tier 3",
+    "path": "dota/items/stormcrafter.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/stormcrafter.png"
+  },
+  {
+    "kind": "item",
+    "key": "mysterious_hat",
+    "name": "Fairy's Trinket",
+    "category": "Item",
+    "path": "dota/items/mysterious_hat.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mysterious_hat.png"
+  },
+  {
+    "kind": "item",
+    "key": "ascetic_cap",
+    "name": "Ascetic's Cap",
+    "category": "Item",
+    "path": "dota/items/ascetic_cap.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ascetic_cap.png"
+  },
+  {
+    "kind": "item",
+    "key": "misericorde",
+    "name": "Brigand's Blade",
+    "category": "Item",
+    "path": "dota/items/misericorde.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/misericorde.png"
+  },
+  {
+    "kind": "item",
+    "key": "heavy_blade",
+    "name": "Witchbane",
+    "category": "Neutral tier 4",
+    "path": "dota/items/heavy_blade.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/heavy_blade.png"
+  },
+  {
+    "kind": "item",
+    "key": "unstable_wand",
+    "name": "Pig Pole",
+    "category": "Item",
+    "path": "dota/items/unstable_wand.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/unstable_wand.png"
+  },
+  {
+    "kind": "item",
+    "key": "pogo_stick",
+    "name": "Tumbler's Toy",
+    "category": "Neutral tier 1",
+    "path": "dota/items/pogo_stick.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pogo_stick.png"
+  },
+  {
+    "kind": "item",
+    "key": "paintball",
+    "name": "Fae Grenade",
+    "category": "Item",
+    "path": "dota/items/paintball.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/paintball.png"
+  },
+  {
+    "kind": "item",
+    "key": "seeds_of_serenity",
+    "name": "Seeds of Serenity",
+    "category": "Neutral tier 1",
+    "path": "dota/items/seeds_of_serenity.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/seeds_of_serenity.png"
+  },
+  {
+    "kind": "item",
+    "key": "lance_of_pursuit",
+    "name": "Lance of Pursuit",
+    "category": "Item",
+    "path": "dota/items/lance_of_pursuit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/lance_of_pursuit.png"
+  },
+  {
+    "kind": "item",
+    "key": "occult_bracelet",
+    "name": "Occult Bracelet",
+    "category": "Item",
+    "path": "dota/items/occult_bracelet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/occult_bracelet.png"
+  },
+  {
+    "kind": "item",
+    "key": "ogre_seal_totem",
+    "name": "Ogre Seal Totem",
+    "category": "Item",
+    "path": "dota/items/ogre_seal_totem.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ogre_seal_totem.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_harpoon",
+    "name": "Harpoon Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "harpoon",
+    "name": "Harpoon",
+    "category": "Item",
+    "path": "dota/items/harpoon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/harpoon.png"
+  },
+  {
+    "kind": "item",
+    "key": "defiant_shell",
+    "name": "Defiant Shell",
+    "category": "Neutral tier 2",
+    "path": "dota/items/defiant_shell.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/defiant_shell.png"
+  },
+  {
+    "kind": "item",
+    "key": "eye_of_the_vizier",
+    "name": "Eye of the Vizier",
+    "category": "Item",
+    "path": "dota/items/eye_of_the_vizier.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/eye_of_the_vizier.png"
+  },
+  {
+    "kind": "item",
+    "key": "bottomless_chalice",
+    "name": "Bottomless Chalice",
+    "category": "Item",
+    "path": "dota/items/bottomless_chalice.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/bottomless_chalice.png"
+  },
+  {
+    "kind": "item",
+    "key": "dagger_of_ristul",
+    "name": "Dagger of Ristul",
+    "category": "Item",
+    "path": "dota/items/dagger_of_ristul.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dagger_of_ristul.png"
+  },
+  {
+    "kind": "item",
+    "key": "ofrenda",
+    "name": "Beloved Memory",
+    "category": "Item",
+    "path": "dota/items/ofrenda.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ofrenda.png"
+  },
+  {
+    "kind": "item",
+    "key": "ofrenda_shovel",
+    "name": "Scrying Shovel",
+    "category": "Item",
+    "path": "dota/items/ofrenda_shovel.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ofrenda_shovel.png"
+  },
+  {
+    "kind": "item",
+    "key": "ofrenda_pledge",
+    "name": "Forebearer's Fortune",
+    "category": "Item",
+    "path": "dota/items/ofrenda_pledge.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ofrenda_pledge.png"
+  },
+  {
+    "kind": "item",
+    "key": "muertas_gun",
+    "name": "Mercy & Grace",
+    "category": "Item",
+    "path": "dota/items/muertas_gun.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/muertas_gun.png"
+  },
+  {
+    "kind": "item",
+    "key": "tier1_token",
+    "name": "Tier 1 Token",
+    "category": "Item",
+    "path": "dota/items/tier1_token.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tier1_token.png"
+  },
+  {
+    "kind": "item",
+    "key": "tier2_token",
+    "name": "Tier 2 Token",
+    "category": "Item",
+    "path": "dota/items/tier2_token.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tier2_token.png"
+  },
+  {
+    "kind": "item",
+    "key": "tier3_token",
+    "name": "Tier 3 Token",
+    "category": "Item",
+    "path": "dota/items/tier3_token.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tier3_token.png"
+  },
+  {
+    "kind": "item",
+    "key": "tier4_token",
+    "name": "Tier 4 Token",
+    "category": "Item",
+    "path": "dota/items/tier4_token.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tier4_token.png"
+  },
+  {
+    "kind": "item",
+    "key": "tier5_token",
+    "name": "Tier 5 Token",
+    "category": "Item",
+    "path": "dota/items/tier5_token.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tier5_token.png"
+  },
+  {
+    "kind": "item",
+    "key": "vindicators_axe",
+    "name": "Vindicator's Axe",
+    "category": "Item",
+    "path": "dota/items/vindicators_axe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vindicators_axe.png"
+  },
+  {
+    "kind": "item",
+    "key": "revenants_brooch",
+    "name": "Revenant's Brooch",
+    "category": "Neutral tier 3",
+    "path": "dota/items/revenants_brooch.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/revenants_brooch.png"
+  },
+  {
+    "kind": "item",
+    "key": "duelist_gloves",
+    "name": "Duelist Gloves",
+    "category": "Item",
+    "path": "dota/items/duelist_gloves.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/duelist_gloves.png"
+  },
+  {
+    "kind": "item",
+    "key": "ancient_guardian",
+    "name": "Ancient Guardian",
+    "category": "Item",
+    "path": "dota/items/ancient_guardian.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ancient_guardian.png"
+  },
+  {
+    "kind": "item",
+    "key": "safety_bubble",
+    "name": "Safety Bubble",
+    "category": "Neutral tier 2",
+    "path": "dota/items/safety_bubble.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/safety_bubble.png"
+  },
+  {
+    "kind": "item",
+    "key": "whisper_of_the_dread",
+    "name": "Whisper of the Dread",
+    "category": "Item",
+    "path": "dota/items/whisper_of_the_dread.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/whisper_of_the_dread.png"
+  },
+  {
+    "kind": "item",
+    "key": "nemesis_curse",
+    "name": "Nemesis Curse",
+    "category": "Item",
+    "path": "dota/items/nemesis_curse.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/nemesis_curse.png"
+  },
+  {
+    "kind": "item",
+    "key": "avianas_feather",
+    "name": "Aviana's Feather",
+    "category": "Item",
+    "path": "dota/items/avianas_feather.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/avianas_feather.png"
+  },
+  {
+    "kind": "item",
+    "key": "unwavering_condition",
+    "name": "Unwavering Condition",
+    "category": "Item",
+    "path": "dota/items/unwavering_condition.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/unwavering_condition.png"
+  },
+  {
+    "kind": "item",
+    "key": "dandelion_amulet",
+    "name": "Dandelion Amulet",
+    "category": "Neutral tier 3",
+    "path": "dota/items/dandelion_amulet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dandelion_amulet.png"
+  },
+  {
+    "kind": "item",
+    "key": "martyrs_plate",
+    "name": "Martyr's Plate",
+    "category": "Item",
+    "path": "dota/items/martyrs_plate.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/martyrs_plate.png"
+  },
+  {
+    "kind": "item",
+    "key": "gossamer_cape",
+    "name": "Gossamer Cape",
+    "category": "Item",
+    "path": "dota/items/gossamer_cape.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gossamer_cape.png"
+  },
+  {
+    "kind": "item",
+    "key": "light_collector",
+    "name": "Light Collector",
+    "category": "Item",
+    "path": "dota/items/light_collector.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/light_collector.png"
+  },
+  {
+    "kind": "item",
+    "key": "rattlecage",
+    "name": "Rattlecage",
+    "category": "Neutral tier 3",
+    "path": "dota/items/rattlecage.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/rattlecage.png"
+  },
+  {
+    "kind": "item",
+    "key": "doubloon",
+    "name": "Doubloon",
+    "category": "Item",
+    "path": "dota/items/doubloon.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/doubloon.png"
+  },
+  {
+    "kind": "item",
+    "key": "roshans_banner",
+    "name": "Roshan's Banner",
+    "category": "Item",
+    "path": "dota/items/roshans_banner.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/roshans_banner.png"
+  },
+  {
+    "kind": "item",
+    "key": "stone_of_recall",
+    "name": "Stone of Recall",
+    "category": "Item",
+    "path": "dota/items/stone_of_recall.png",
+    "source": "vpk://dota/panorama/images/items/stone_of_recall_png.vtex_c"
+  },
+  {
+    "kind": "item",
+    "key": "horn_of_battle",
+    "name": "Horn of Battle",
+    "category": "Item",
+    "path": "dota/items/horn_of_battle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/horn_of_battle.png"
+  },
+  {
+    "kind": "item",
+    "key": "horn_of_battle_greater",
+    "name": "Greater Horn of Battle",
+    "category": "Item",
+    "path": "dota/items/horn_of_battle_greater.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/horn_of_battle_greater.png"
+  },
+  {
+    "kind": "item",
+    "key": "black_grimoire",
+    "name": "Black Grimoire\n(Warlock)",
+    "category": "Item",
+    "path": "dota/items/black_grimoire.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/black_grimoire.png"
+  },
+  {
+    "kind": "item",
+    "key": "grisgris",
+    "name": "Gris-Gris",
+    "category": "Item",
+    "path": "dota/items/grisgris.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/grisgris.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_vast",
+    "name": "Vast",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_vast.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_vast.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_quickened",
+    "name": "Quickened",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_quickened.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_quickened.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_audacious",
+    "name": "Audacious",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_audacious.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_audacious.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_mystical",
+    "name": "Mystical",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_mystical.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_mystical.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_alert",
+    "name": "Alert",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_alert.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_alert.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_brawny",
+    "name": "Brawny",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_brawny.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_brawny.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_tough",
+    "name": "Tough",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_tough.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_tough.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_feverish",
+    "name": "Feverish",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_feverish.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_feverish.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_fleetfooted",
+    "name": "Fleetfooted",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_fleetfooted.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_fleetfooted.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_crude",
+    "name": "Crude",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_crude.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_crude.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_boundless",
+    "name": "Boundless",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_boundless.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_boundless.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_wise",
+    "name": "Wise",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_wise.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_wise.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_timeless",
+    "name": "Timeless",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_timeless.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_timeless.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_greedy",
+    "name": "Greedy",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_greedy.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_greedy.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_vampiric",
+    "name": "Vampiric",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_vampiric.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_vampiric.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_keen_eyed",
+    "name": "Keen-eyed",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_keen_eyed.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_keen_eyed.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_evolved",
+    "name": "Evolved",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_evolved.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_evolved.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_titanic",
+    "name": "Titanic",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_titanic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_titanic.png"
+  },
+  {
+    "kind": "item",
+    "key": "unrelenting_eye",
+    "name": "Unrelenting Eye",
+    "category": "Item",
+    "path": "dota/items/unrelenting_eye.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/unrelenting_eye.png"
+  },
+  {
+    "kind": "item",
+    "key": "mana_draught",
+    "name": "Mana Draught",
+    "category": "Neutral tier 2",
+    "path": "dota/items/mana_draught.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/mana_draught.png"
+  },
+  {
+    "kind": "item",
+    "key": "rippers_lash",
+    "name": "Ripper's Lash",
+    "category": "Item",
+    "path": "dota/items/rippers_lash.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/rippers_lash.png"
+  },
+  {
+    "kind": "item",
+    "key": "crippling_crossbow",
+    "name": "Crippling Crossbow",
+    "category": "Neutral tier 2",
+    "path": "dota/items/crippling_crossbow.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/crippling_crossbow.png"
+  },
+  {
+    "kind": "item",
+    "key": "gale_guard",
+    "name": "Gale Guard",
+    "category": "Item",
+    "path": "dota/items/gale_guard.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gale_guard.png"
+  },
+  {
+    "kind": "item",
+    "key": "gunpowder_gauntlets",
+    "name": "Gunpowder Gauntlet",
+    "category": "Neutral tier 2",
+    "path": "dota/items/gunpowder_gauntlets.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/gunpowder_gauntlets.png"
+  },
+  {
+    "kind": "item",
+    "key": "searing_signet",
+    "name": "Searing Signet",
+    "category": "Item",
+    "path": "dota/items/searing_signet.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/searing_signet.png"
+  },
+  {
+    "kind": "item",
+    "key": "serrated_shiv",
+    "name": "Serrated Shiv",
+    "category": "Neutral tier 3",
+    "path": "dota/items/serrated_shiv.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/serrated_shiv.png"
+  },
+  {
+    "kind": "item",
+    "key": "polliwog_charm",
+    "name": "Pollywog Charm",
+    "category": "Neutral tier 1",
+    "path": "dota/items/polliwog_charm.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/polliwog_charm.png"
+  },
+  {
+    "kind": "item",
+    "key": "magnifying_monocle",
+    "name": "Magnifying Monocle",
+    "category": "Item",
+    "path": "dota/items/magnifying_monocle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/magnifying_monocle.png"
+  },
+  {
+    "kind": "item",
+    "key": "pyrrhic_cloak",
+    "name": "Pyrrhic Cloak",
+    "category": "Item",
+    "path": "dota/items/pyrrhic_cloak.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/pyrrhic_cloak.png"
+  },
+  {
+    "kind": "item",
+    "key": "madstone_bundle",
+    "name": "Madstone Bundle",
+    "category": "Item",
+    "path": "dota/items/madstone_bundle.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/madstone_bundle.png"
+  },
+  {
+    "kind": "item",
+    "key": "miniboss_minion_summoner",
+    "name": "Miniboss Minion Summoner",
+    "category": "Item",
+    "path": "dota/items/miniboss_minion_summoner.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/miniboss_minion_summoner.png"
+  },
+  {
+    "kind": "item",
+    "key": "kobold_cup",
+    "name": "Kobold Cup",
+    "category": "Neutral tier 1",
+    "path": "dota/items/kobold_cup.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/kobold_cup.png"
+  },
+  {
+    "kind": "item",
+    "key": "dormant_curio",
+    "name": "Dormant Curio",
+    "category": "Neutral tier 1",
+    "path": "dota/items/dormant_curio.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dormant_curio.png"
+  },
+  {
+    "kind": "item",
+    "key": "sisters_shroud",
+    "name": "Sister's Shroud",
+    "category": "Item",
+    "path": "dota/items/sisters_shroud.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/sisters_shroud.png"
+  },
+  {
+    "kind": "item",
+    "key": "jidi_pollen_bag",
+    "name": "Jidi Pollen Bag",
+    "category": "Neutral tier 2",
+    "path": "dota/items/jidi_pollen_bag.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/jidi_pollen_bag.png"
+  },
+  {
+    "kind": "item",
+    "key": "outworld_staff",
+    "name": "Outworld Staff",
+    "category": "Item",
+    "path": "dota/items/outworld_staff.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/outworld_staff.png"
+  },
+  {
+    "kind": "item",
+    "key": "dezun_bloodrite",
+    "name": "Dezun Bloodrite",
+    "category": "Neutral tier 4",
+    "path": "dota/items/dezun_bloodrite.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/dezun_bloodrite.png"
+  },
+  {
+    "kind": "item",
+    "key": "giant_maul",
+    "name": "Giant's Maul",
+    "category": "Item",
+    "path": "dota/items/giant_maul.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/giant_maul.png"
+  },
+  {
+    "kind": "item",
+    "key": "divine_regalia",
+    "name": "Divine Regalia",
+    "category": "Neutral tier 4",
+    "path": "dota/items/divine_regalia.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/divine_regalia.png"
+  },
+  {
+    "kind": "item",
+    "key": "divine_regalia_broken",
+    "name": "Disgraced Regalia",
+    "category": "Item",
+    "path": "dota/items/divine_regalia_broken.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/divine_regalia_broken.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_fierce",
+    "name": "Fierce",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_fierce.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_fierce.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_dominant",
+    "name": "Dominant",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_dominant.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_dominant.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_restorative",
+    "name": "Restorative",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_restorative.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_restorative.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_thick",
+    "name": "Thick",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_thick.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_thick.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_curious",
+    "name": "Unleashed",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_curious.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_curious.png"
+  },
+  {
+    "kind": "item",
+    "key": "furion_gold_bag",
+    "name": "Bag of Gold",
+    "category": "Item",
+    "path": "dota/items/furion_gold_bag.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/furion_gold_bag.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_specialists_array",
+    "name": "Specialist's Array Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "specialists_array",
+    "name": "Specialist's Array",
+    "category": "Item",
+    "path": "dota/items/specialists_array.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/specialists_array.png"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_hydras_breath",
+    "name": "Hydra's Breath Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "hydras_breath",
+    "name": "Hydra's Breath",
+    "category": "Item",
+    "path": "dota/items/hydras_breath.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/hydras_breath.png"
+  },
+  {
+    "kind": "item",
+    "key": "weighted_dice",
+    "name": "Weighted Dice",
+    "category": "Neutral tier 1",
+    "path": "dota/items/weighted_dice.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/weighted_dice.png"
+  },
+  {
+    "kind": "item",
+    "key": "ash_legion_shield",
+    "name": "Ash Legion Shield",
+    "category": "Neutral tier 1",
+    "path": "dota/items/ash_legion_shield.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/ash_legion_shield.png"
+  },
+  {
+    "kind": "item",
+    "key": "riftshadow_prism",
+    "name": "Riftshadow Prism",
+    "category": "Neutral tier 4",
+    "path": "dota/items/riftshadow_prism.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/riftshadow_prism.png"
+  },
+  {
+    "kind": "item",
+    "key": "metamorphic_mandible",
+    "name": "Metamorphic Mandible",
+    "category": "Neutral tier 2",
+    "path": "dota/items/metamorphic_mandible.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/metamorphic_mandible.png"
+  },
+  {
+    "kind": "item",
+    "key": "idol_of_screeauk",
+    "name": "Idol of Scree'auk",
+    "category": "Neutral tier 3",
+    "path": "dota/items/idol_of_screeauk.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/idol_of_screeauk.png"
+  },
+  {
+    "kind": "item",
+    "key": "flayers_bota",
+    "name": "Flayer's Bota",
+    "category": "Item",
+    "path": "dota/items/flayers_bota.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/flayers_bota.png"
+  },
+  {
+    "kind": "item",
+    "key": "spellslinger",
+    "name": "Spellslinger",
+    "category": "Neutral tier 2",
+    "path": "dota/items/spellslinger.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/spellslinger.png"
+  },
+  {
+    "kind": "item",
+    "key": "prophets_pendulum",
+    "name": "Prophet's Pendulum",
+    "category": "Neutral tier 3",
+    "path": "dota/items/prophets_pendulum.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/prophets_pendulum.png"
+  },
+  {
+    "kind": "item",
+    "key": "stonefeather_satchel",
+    "name": "Stonefeather Satchel",
+    "category": "Neutral tier 1",
+    "path": "dota/items/stonefeather_satchel.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/stonefeather_satchel.png"
+  },
+  {
+    "kind": "item",
+    "key": "enchanters_bauble",
+    "name": "Enchanter's Bauble",
+    "category": "Neutral tier 3",
+    "path": "dota/items/enchanters_bauble.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enchanters_bauble.png"
+  },
+  {
+    "kind": "item",
+    "key": "harmonizer",
+    "name": "Harmonizer",
+    "category": "Neutral tier 3",
+    "path": "dota/items/harmonizer.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/harmonizer.png"
+  },
+  {
+    "kind": "item",
+    "key": "helm_of_the_hivemind",
+    "name": "Helm of the Hivemind",
+    "category": "Neutral tier 4",
+    "path": "dota/items/helm_of_the_hivemind.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/helm_of_the_hivemind.png"
+  },
+  {
+    "kind": "item",
+    "key": "claszian_timepiece",
+    "name": "Claszian Timepiece",
+    "category": "Item",
+    "path": "dota/items/claszian_timepiece.png",
+    "source": "vpk://dota/panorama/images/items/claszian_timepiece_png.vtex_c"
+  },
+  {
+    "kind": "item",
+    "key": "brick",
+    "name": "Brick",
+    "category": "Neutral tier 2",
+    "path": "dota/items/brick.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/brick.png"
+  },
+  {
+    "kind": "item",
+    "key": "balmhook",
+    "name": "Balmhook",
+    "category": "Neutral tier 3",
+    "path": "dota/items/balmhook.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/balmhook.png"
+  },
+  {
+    "kind": "item",
+    "key": "conjurers_catalyst",
+    "name": "Conjurer's Catalyst",
+    "category": "Neutral tier 4",
+    "path": "dota/items/conjurers_catalyst.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/conjurers_catalyst.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_vital",
+    "name": "Vital",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_vital.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_vital.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_hulking",
+    "name": "Hulking",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_hulking.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_hulking.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_manic",
+    "name": "Manic",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_manic.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_manic.png"
+  },
+  {
+    "kind": "item",
+    "key": "foragers_kit",
+    "name": "Forager's Kit",
+    "category": "Neutral tier 1",
+    "path": "dota/items/foragers_kit.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/foragers_kit.png"
+  },
+  {
+    "kind": "item",
+    "key": "foragers_health",
+    "name": "Vital Toadstool",
+    "category": "Item",
+    "path": "dota/items/foragers_health.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/foragers_health.png"
+  },
+  {
+    "kind": "item",
+    "key": "foragers_stats",
+    "name": "Ironwood Nut",
+    "category": "Item",
+    "path": "dota/items/foragers_stats.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/foragers_stats.png"
+  },
+  {
+    "kind": "item",
+    "key": "foragers_mana",
+    "name": "Tomo'kan Ringcap",
+    "category": "Item",
+    "path": "dota/items/foragers_mana.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/foragers_mana.png"
+  },
+  {
+    "kind": "item",
+    "key": "chasm_stone",
+    "name": "Chasm Stone",
+    "category": "Item",
+    "path": "dota/items/chasm_stone.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/chasm_stone.png"
+  },
+  {
+    "kind": "item",
+    "key": "partisans_brand",
+    "name": "Partisan's Brand",
+    "category": "Neutral tier 2",
+    "path": "dota/items/partisans_brand.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/partisans_brand.png"
+  },
+  {
+    "kind": "item",
+    "key": "enhancement_nimble",
+    "name": "Nimble",
+    "category": "Enchantment",
+    "path": "dota/items/enhancement_nimble.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/enhancement_nimble.png"
+  },
+  {
+    "kind": "item",
+    "key": "tidehunter_fish",
+    "name": "Leviathan's Fish",
+    "category": "Item",
+    "path": "dota/items/tidehunter_fish.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/tidehunter_fish.png"
+  },
+  {
+    "kind": "item",
+    "key": "red_ledger",
+    "name": "Red Ledger",
+    "category": "Neutral tier 1",
+    "path": "dota/items/red_ledger.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/red_ledger.png"
+  },
+  {
+    "kind": "item",
+    "key": "berserkers_hood",
+    "name": "Berserker's Hood",
+    "category": "Item",
+    "path": "dota/items/berserkers_hood.png",
+    "source": "vpk://dota/panorama/images/items/berserkers_hood_png.vtex_c"
+  },
+  {
+    "kind": "item",
+    "key": "vile_phial",
+    "name": "Vile Phial",
+    "category": "Neutral tier 3",
+    "path": "dota/items/vile_phial.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/vile_phial.png"
+  },
+  {
+    "kind": "item",
+    "key": "nothl_sigil",
+    "name": "Nothl Sigil",
+    "category": "Item",
+    "path": "dota/items/nothl_sigil.png",
+    "source": "vpk://dota/panorama/images/items/nothl_sigil_png.vtex_c"
+  },
+  {
+    "kind": "item",
+    "key": "recipe_berserkers_sabatons",
+    "name": "Sabatons of Mordiggian Recipe",
+    "category": "Recipe",
+    "path": "dota/items/recipe.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/recipe.png"
+  },
+  {
+    "kind": "item",
+    "key": "berserkers_sabatons",
+    "name": "Sabatons of Mordiggian",
+    "category": "Item",
+    "path": "dota/items/berserkers_sabatons.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/items/berserkers_sabatons.png"
+  },
+  {
+    "kind": "ability",
+    "key": "dawnbreaker_luminosity",
+    "name": "Luminosity",
+    "category": "Dawnbreaker",
+    "path": "dota/abilities/dawnbreaker_luminosity.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/abilities/dawnbreaker_luminosity.png"
+  },
+  {
+    "kind": "ability",
+    "key": "dawnbreaker_solar_guardian",
+    "name": "Solar Guardian",
+    "category": "Dawnbreaker",
+    "path": "dota/abilities/dawnbreaker_solar_guardian.png",
+    "source": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/abilities/dawnbreaker_solar_guardian.png"
+  }
+]

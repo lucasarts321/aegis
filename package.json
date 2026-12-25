@@ -1,0 +1,36 @@
+{
+  "name": "aegis",
+  "version": "1.15.1",
+  "description": "Coach for the Dota 2 mode Midway of Madness",
+  "scripts": {
+    "art": "node scripts/placeholders.mjs --remove && cargo run --release --manifest-path src-tauri/art/Cargo.toml --",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "node scripts/ui-tests.mjs",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "tauri": "tauri"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/cinzel": "^5.3.1",
+    "@tauri-apps/api": "^2.13.0",
+    "lucide-react": "^1.94.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "private": true,
+  "license": "MIT"
+}

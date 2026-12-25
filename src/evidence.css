@@ -1,0 +1,135 @@
+.mc-evidence {
+  background: #131a1fe6;
+  border: 1px solid #394750;
+  border-radius: 6px;
+  margin: -8px 0 15px;
+  font-size: 13px;
+}
+.mc-evidence summary,
+.me-controls,
+.me-controls label,
+.me-sockets > div,
+.me-sockets p,
+.me-repeats,
+.mc-evidence button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.mc-evidence summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  gap: 6px 14px;
+  color: var(--muted);
+}
+.mc-evidence summary b,
+.mc-evidence summary svg:first-child,
+.mc-evidence button {
+  color: var(--gold);
+}
+.mc-evidence summary strong {
+  color: #95dac6;
+}
+.mc-evidence summary small {
+  color: #e9edf0;
+  font-size: 13px;
+  flex: 1 1 320px;
+}
+.mc-evidence summary svg:last-child,
+.me-controls button {
+  margin-left: auto;
+}
+.mc-evidence[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.me-body {
+  padding: 14px 16px;
+  border-top: 1px solid #394750;
+}
+.me-controls {
+  gap: 9px 24px;
+}
+.me-controls select {
+  background: #0d131a;
+  border-radius: 4px;
+  padding: 5px 9px;
+  border: 1px solid #52636e;
+}
+.me-repeats span,
+.me-sockets button {
+  border: 1px solid #34454b;
+  background: #1e2a31;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+.me-repeats span {
+  color: #9de4cd;
+}
+.me-table {
+  max-height: 240px;
+  overflow: auto;
+  margin: 12px 0;
+  max-width: 840px;
+  font-variant-numeric: tabular-nums;
+}
+.me-table > div {
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ffffff11;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.me-table > div:first-child,
+.me-sockets p,
+.me-body p {
+  color: #b8c6cf;
+}
+.me-table > div > :first-child {
+  text-align: left;
+}
+.me-sockets .art {
+  width: 33px;
+  height: 24px;
+}
+.me-sockets button {
+  color: #cfd7db;
+  overflow-wrap: anywhere;
+}
+.me-sockets button[aria-pressed="true"] {
+  border-color: #dbb470;
+  color: var(--gold);
+  background: #49382366;
+}
+@media (max-width: 640px) {
+  .mc-evidence summary {
+    gap: 6px 10px;
+  }
+  .mc-evidence summary small {
+    flex-basis: 100%;
+    order: 6;
+  }
+  .me-table > div {
+    font-size: 11px;
+    gap: 3px;
+    grid-template-columns: 1.3fr 1.2fr 1fr 1fr;
+  }
+  .me-controls button {
+    margin-left: 0;
+  }
+  .me-sockets p svg {
+    display: none;
+  }
+}
+.mc-coach .me-call {
+  display: block;
+  margin-top: 5px;
+  color: #96e0ce;
+  font-size: 13px;
+}
+.mc-coach .me-body p {
+  margin: 10px 0;
+}

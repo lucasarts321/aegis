@@ -1,0 +1,9 @@
+name: Idea
+description: Something Aegis should do
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should Aegis do, and when would it help?
+    validations:
+      required: true

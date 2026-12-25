@@ -1,0 +1,297 @@
+[
+ {
+  "matchId": "9000000900",
+  "session": 1798009646862,
+  "start": 1798009646862,
+  "end": 1798012458821,
+  "data": {
+   "abilities": {
+    "ability0": {
+     "name": "venomancer_venomous_gale"
+    },
+    "ability1": {
+     "name": "venomancer_snakekiss"
+    },
+    "ability2": {
+     "name": "venomancer_plague_ward"
+    },
+    "ability3": {
+     "name": "venomancer_noxious_plague"
+    }
+   },
+   "emptyItemSlots": [
+    "neutral1",
+    "preserved_neutral10",
+    "preserved_neutral6",
+    "preserved_neutral7",
+    "preserved_neutral8",
+    "preserved_neutral9",
+    "slot6",
+    "slot7",
+    "slot8",
+    "stash0",
+    "stash1",
+    "stash2",
+    "stash3",
+    "stash4",
+    "stash5",
+    "teleport0"
+   ],
+   "gold": 363,
+   "hero": {
+    "id": 40,
+    "level": 27,
+    "name": "npc_dota_hero_venomancer"
+   },
+   "items": {
+    "neutral0": {
+     "name": "item_dark_carnival_souvenir_activator"
+    },
+    "slot0": {
+     "name": "item_point_booster"
+    },
+    "slot1": {
+     "name": "item_glimmer_cape"
+    },
+    "slot2": {
+     "name": "item_cyclone"
+    },
+    "slot3": {
+     "name": "item_kaya_and_sange"
+    },
+    "slot4": {
+     "name": "item_shivas_guard"
+    },
+    "slot5": {
+     "name": "item_guardian_greaves"
+    }
+   },
+   "map": {
+    "clock_time": 2550,
+    "game_state": "DOTA_GAMERULES_STATE_POST_GAME",
+    "matchid": "9000000900",
+    "name": "camp",
+    "win_team": "radiant"
+   },
+   "player": {
+    "deaths": 13
+   }
+  }
+ },
+ {
+  "matchId": "9000000899",
+  "session": 1797924816004,
+  "start": 1797924816004,
+  "end": 1797927413140,
+  "data": {
+   "abilities": {
+    "ability0": {
+     "name": "spirit_breaker_charge_of_darkness_dc"
+    },
+    "ability1": {
+     "name": "spirit_breaker_bulldoze"
+    },
+    "ability2": {
+     "name": "spirit_breaker_greater_bash_dc"
+    },
+    "ability3": {
+     "name": "spirit_breaker_nether_strike_dc"
+    }
+   },
+   "emptyItemSlots": [
+    "neutral1",
+    "preserved_neutral10",
+    "preserved_neutral6",
+    "preserved_neutral7",
+    "preserved_neutral8",
+    "preserved_neutral9",
+    "slot6",
+    "slot7",
+    "slot8",
+    "stash0",
+    "stash1",
+    "stash2",
+    "stash3",
+    "stash4",
+    "stash5",
+    "teleport0"
+   ],
+   "gold": 161,
+   "hero": {
+    "id": 71,
+    "level": 25,
+    "name": "npc_dota_hero_spirit_breaker"
+   },
+   "items": {
+    "neutral0": {
+     "name": "item_dark_carnival_souvenir_activator"
+    },
+    "slot0": {
+     "name": "item_pavise"
+    },
+    "slot1": {
+     "name": "item_cyclone"
+    },
+    "slot2": {
+     "name": "item_shivas_guard"
+    },
+    "slot3": {
+     "name": "item_consecrated_wraps"
+    },
+    "slot4": {
+     "name": "item_mask_of_madness"
+    },
+    "slot5": {
+     "name": "item_phase_boots"
+    }
+   },
+   "map": {
+    "clock_time": 2745,
+    "game_state": "DOTA_GAMERULES_STATE_POST_GAME",
+    "matchid": "9000000899",
+    "name": "camp",
+    "win_team": "dire"
+   },
+   "player": {
+    "deaths": 20
+   }
+  }
+ },
+ {
+  "matchId": "9000000898",
+  "session": 1797915251081,
+  "start": 1797915251081,
+  "end": 1797916559118,
+  "data": {
+   "abilities": {
+    "ability0": {
+     "name": "dawnbreaker_fire_wreath"
+    },
+    "ability1": {
+     "name": "dawnbreaker_celestial_hammer"
+    },
+    "ability2": {
+     "name": "dawnbreaker_luminosity_dc"
+    },
+    "ability3": {
+     "name": "dawnbreaker_solar_guardian"
+    }
+   },
+   "emptyItemSlots": [
+    "neutral1",
+    "preserved_neutral10",
+    "preserved_neutral6",
+    "preserved_neutral7",
+    "preserved_neutral8",
+    "preserved_neutral9",
+    "slot2",
+    "slot3",
+    "slot6",
+    "slot7",
+    "slot8",
+    "stash0",
+    "stash1",
+    "stash2",
+    "stash3",
+    "stash4",
+    "stash5",
+    "teleport0"
+   ],
+   "gold": 886,
+   "hero": {
+    "id": 135,
+    "level": 11,
+    "name": "npc_dota_hero_dawnbreaker"
+   },
+   "items": {
+    "neutral0": {
+     "name": "item_dark_carnival_souvenir_activator"
+    },
+    "slot0": {
+     "name": "item_headdress"
+    },
+    "slot1": {
+     "name": "item_blight_stone"
+    },
+    "slot4": {
+     "name": "item_pipe"
+    },
+    "slot5": {
+     "name": "item_phase_boots"
+    }
+   },
+   "map": {
+    "clock_time": 1209,
+    "game_state": "DOTA_GAMERULES_STATE_POST_GAME",
+    "matchid": "9000000898",
+    "name": "camp",
+    "win_team": "dire"
+   },
+   "player": {
+    "deaths": 9
+   }
+  }
+ },
+ {
+  "matchId": "9000000897",
+  "session": 1797896668899,
+  "start": 1797896668899,
+  "end": 1797899711844,
+  "data": {
+   "abilities": {
+    "ability0": {
+     "name": "hoodwink_acorn_shot"
+    },
+    "ability1": {
+     "name": "hoodwink_bushwhack"
+    },
+    "ability2": {
+     "name": "hoodwink_scurry"
+    },
+    "ability3": {
+     "name": "hoodwink_sharpshooter"
+    }
+   },
+   "emptyItemSlots": [],
+   "gold": 613,
+   "hero": {
+    "id": 123,
+    "level": 26,
+    "name": "npc_dota_hero_hoodwink"
+   },
+   "items": {
+    "neutral0": {
+     "name": "item_dark_carnival_souvenir_activator"
+    },
+    "slot0": {
+     "name": "item_dragon_lance"
+    },
+    "slot1": {
+     "name": "item_butterfly"
+    },
+    "slot2": {
+     "name": "item_greater_crit"
+    },
+    "slot3": {
+     "name": "item_mage_slayer"
+    },
+    "slot4": {
+     "name": "item_power_treads"
+    },
+    "slot5": {
+     "name": "item_watchers_gaze"
+    }
+   },
+   "map": {
+    "clock_time": 2953,
+    "game_state": "DOTA_GAMERULES_STATE_POST_GAME",
+    "matchid": "9000000897",
+    "name": "camp",
+    "win_team": "dire"
+   },
+   "player": {
+    "deaths": 9
+   }
+  }
+ }
+]

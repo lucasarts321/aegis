@@ -1,0 +1,147 @@
+.link-bar {
+  margin-top: 18px;
+  position: relative;
+  font-size: 13px;
+  color: #bcc5cc;
+  border: 1px solid #41474c;
+  border-radius: 5px;
+  background: linear-gradient(100deg, #171f24f7, #10161bef);
+}
+.link-strip,
+.link-state,
+.link-tools,
+.link-bar button,
+.link-review-list,
+.link-review-list span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.link-strip,
+.link-state,
+.link-tools,
+.link-review-list {
+  flex-wrap: wrap;
+}
+.link-strip {
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+.link-bar button,
+.mc-coach .link-bar button {
+  font-weight: 700;
+  color: #d0d8db;
+  padding: 6px;
+  gap: 7px;
+  line-height: 1.4;
+}
+.link-bar .link-state .link-info {
+  color: var(--gold);
+}
+.link-bar .link-state.linked .link-info {
+  color: #95dfbb;
+}
+.link-state small,
+.link-tools small {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.link-tools small {
+  max-width: 32ch;
+}
+.link-bar button:hover,
+.mc-coach .link-bar button:hover {
+  color: #fbdaa1;
+}
+.link-bar .link-tools .link-watch {
+  color: #f6d59c;
+  border: 1px solid #b18c5559;
+  background: #edc5830d;
+  padding: 8px 13px;
+  border-radius: 4px;
+}
+.link-bar .link-tools .link-watch[aria-pressed="true"] {
+  color: #a8e9ca;
+  border-color: #74c6a165;
+  background: #70bfa010;
+}
+.link-details,
+.link-review {
+  border-top: 1px solid #3e454b;
+  padding: 12px 19px;
+}
+.link-details p,
+.link-review p,
+.mc-coach .link-bar p {
+  margin: 5px 0;
+  line-height: 1.55;
+  max-width: 95ch;
+  overflow-wrap: anywhere;
+}
+.link-review summary {
+  color: var(--gold);
+  font-weight: 700;
+  cursor: pointer;
+}
+.link-review img {
+  max-width: 100%;
+  max-height: 55vh;
+  display: block;
+  margin: 15px auto;
+}
+.link-review-list {
+  margin: 12px 0;
+}
+.link-review-list span {
+  background: #10151b;
+  border: 1px solid #36414a;
+  padding: 5px 10px 5px 5px;
+  gap: 8px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+.link-review-list .art {
+  padding: 0;
+  width: 42px;
+  height: 32px;
+}
+.link-review-list .art img {
+  margin: 0;
+}
+.link-review .link-tools {
+  justify-content: flex-end;
+}
+.link-bar + .mc-head {
+  padding-top: 20px;
+}
+@media (max-width: 790px) {
+  .link-strip {
+    padding: 9px 11px;
+    gap: 6px;
+  }
+  .link-bar {
+    font-size: 12px;
+  }
+  .link-tools,
+  .link-state {
+    gap: 5px;
+  }
+  .link-tools small {
+    width: 100%;
+    max-width: none;
+    margin-bottom: 4px;
+  }
+  .link-state small {
+    order: 3;
+    width: 100%;
+  }
+  .link-bar .link-tools .link-watch {
+    padding: 6px 9px;
+  }
+}
+.mc-coach .mc-optional {
+  font-size: 12px;
+  color: #dcbd93;
+  line-height: 1.55;
+  margin: 0 0 12px;
+}

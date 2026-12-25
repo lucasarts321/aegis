@@ -1,0 +1,393 @@
+.ap-picker {
+  --ap-gutter: clamp(14px, 2.5vw, 28px);
+  width: min(1000px, 94vw);
+  max-width: 100%;
+  height: min(820px, 90dvh);
+  max-height: 100%;
+  padding: 0;
+  color: #f4f1e8;
+  background: #13191e;
+  border-radius: 7px;
+  border: 1px solid #927647;
+  box-shadow: 0 24px 80px #000b;
+  overflow: hidden;
+}
+.ap-picker::backdrop {
+  background: #03070ad9;
+  backdrop-filter: blur(6px);
+}
+.ap-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.ap-picker header,
+.ap-picker footer {
+  padding: 18px var(--ap-gutter);
+  background: linear-gradient(130deg, #22282c, #161c21 70%);
+}
+.ap-picker header {
+  border-bottom: 1px solid var(--line);
+}
+.ap-picker
+  :is(
+    .ap-head,
+    .ap-tools,
+    .ap-query,
+    .ap-tabs,
+    .ap-actions,
+    .ap-summary,
+    .ap-strip,
+    h3
+  ) {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ap-picker .ap-head,
+.ap-picker .ap-summary {
+  justify-content: space-between;
+}
+.ap-picker h2 {
+  margin: 4px 0 0;
+  font:
+    600 clamp(20px, 2.4vw, 29px)/1.18 Cinzel,
+    serif;
+  letter-spacing: -0.02em;
+}
+.ap-picker button {
+  display: grid;
+  place-items: center;
+  color: #bdc6ce;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 8px;
+}
+.ap-picker button:hover:enabled {
+  color: white;
+  background-color: #ffffff09;
+}
+.ap-picker .ap-tools {
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.ap-query {
+  flex: 1 1 255px;
+  color: #a9b2bd;
+  border: 1px solid #414c52;
+  border-radius: 4px;
+  background: #0a0e12;
+  padding: 0 10px;
+  min-width: 0;
+  min-height: 42px;
+}
+.ap-query:focus-within {
+  border-color: var(--gold);
+}
+.ap-query > svg {
+  flex: none;
+}
+.ap-query input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 0;
+  font-size: 14px;
+  background: none;
+  color: #fff;
+  border: none;
+  outline: none;
+}
+.ap-picker .ap-tabs {
+  gap: 2px;
+  background: #0b1014;
+  padding: 4px;
+  border: 1px solid #394249;
+  border-radius: 4px;
+  flex-wrap: wrap;
+}
+.ap-tabs button {
+  padding: 7px 12px;
+  font-size: 12px;
+}
+.ap-tabs button[aria-pressed="true"] {
+  background: #372f23;
+  color: var(--gold);
+  box-shadow: inset 0 0 0 1px #eac38452;
+}
+.ap-results {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  min-height: 0;
+  padding: 0 var(--ap-gutter) 24px;
+  scrollbar-gutter: stable;
+  scrollbar-color: #675841 #101519;
+  scrollbar-width: thin;
+}
+.ap-picker h3 {
+  font-size: 11px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin: 20px 0 10px;
+}
+.ap-picker h3 small {
+  color: var(--muted);
+  font:
+    700 12px "Manrope Variable",
+    sans-serif;
+  letter-spacing: 0;
+}
+.ap-picker h3::after {
+  content: "";
+  height: 1px;
+  background: #d8b98030;
+  flex: 1;
+}
+.ap-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+}
+.ap-tiles button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  background: #1d252c;
+  color: #e4e9ee;
+  text-align: left;
+  border: 1px solid #354047;
+  line-height: 1.35;
+  padding: 7px;
+  overflow-wrap: anywhere;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
+}
+.ap-tiles button[aria-pressed="true"] {
+  background: #302d24;
+  color: #ffe2ad;
+  border-color: #bfa36b;
+}
+.ap-tiles button:hover:enabled {
+  background-color: #2a333a;
+  border-color: #e6c283;
+}
+.ap-tiles .art {
+  width: 47px;
+  height: 40px;
+  border-radius: 3px;
+}
+.ap-tiles :is(.ability, .souvenir) {
+  height: 42px;
+  width: 42px;
+}
+.ap-tiles button strong {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px #000b;
+  background: var(--gold);
+  color: #17110b;
+}
+.ap-portraits {
+  grid-template-columns: repeat(auto-fill, minmax(144px, 1fr));
+  gap: 10px;
+}
+.ap-portraits button {
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.ap-portraits .art {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.78;
+  border-radius: 0;
+}
+.ap-portraits button > span:nth-child(2) {
+  text-align: center;
+  margin: auto;
+  padding: 7px 4px;
+}
+.ap-portraits button strong {
+  top: 7px;
+  left: 7px;
+  width: 22px;
+  height: 22px;
+}
+.ap-empty {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--muted);
+}
+.ap-empty button {
+  margin: 8px auto;
+  color: var(--gold);
+}
+.ap-picker footer {
+  border-top: 1px solid #89714a80;
+  padding-block: 12px 16px;
+}
+.ap-summary {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.ap-summary button {
+  padding: 2px;
+  color: #d7dce2;
+  font-size: 12px;
+}
+.ap-picker .ap-strip {
+  flex: 1;
+  min-width: 0;
+  gap: 7px;
+  color: #b0bcc5;
+  font-size: 13px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  padding: 4px;
+}
+.ap-strip button {
+  position: relative;
+  padding: 0;
+  flex: none;
+  overflow: hidden;
+}
+.ap-strip button .art {
+  width: 43px;
+  height: 36px;
+}
+.ap-strip button svg {
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: #fff;
+  background: #0b0f13db;
+}
+.ap-strip button:hover .art {
+  opacity: 0.55;
+}
+.ap-actions > button {
+  min-height: 42px;
+  padding-inline: 16px;
+}
+.ap-picker button.ap-apply {
+  padding-inline: 26px;
+  color: #211807;
+  background: linear-gradient(155deg, #fbe2aa, #dfaf64);
+  font-weight: 800;
+}
+.ap-picker button.ap-apply:hover:enabled {
+  filter: brightness(1.08);
+  color: #211807;
+}
+@media (max-width: 760px) {
+  .ap-picker .ap-tools {
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .ap-picker .ap-tabs {
+    width: 100%;
+  }
+  .ap-tabs button {
+    flex: 1;
+    padding: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .ap-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ap-portraits {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .ap-picker {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+  }
+  .ap-picker header {
+    padding-block: 14px;
+  }
+  .ap-picker .ap-query {
+    gap: 7px;
+  }
+  .ap-query input {
+    font-size: 13px;
+  }
+  .ap-picker .ap-tabs {
+    gap: 1px;
+    padding: 3px;
+  }
+  .ap-tabs button {
+    padding-inline: 3px;
+  }
+  .ap-tiles button {
+    font-size: 12px;
+  }
+  .ap-tiles:not(.ap-portraits) button {
+    padding: 6px;
+    gap: 7px;
+  }
+  .ap-tiles:not(.ap-portraits) .art {
+    width: 35px;
+    height: 35px;
+  }
+  .ap-picker .ap-actions {
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+  .ap-actions .ap-strip {
+    flex-basis: 100%;
+    min-height: 44px;
+  }
+  .ap-picker button.ap-apply {
+    min-width: 47%;
+  }
+  .ap-picker .ap-summary {
+    margin: 0;
+  }
+}
+@media (max-height: 520px) {
+  .ap-picker {
+    height: 100dvh;
+    width: 100%;
+    border-radius: 0;
+  }
+  .ap-picker :is(header, footer) {
+    padding-block: 6px;
+  }
+  .ap-head .eyebrow {
+    display: none;
+  }
+  .ap-picker h2 {
+    font-size: 19px;
+  }
+  .ap-picker .ap-tools {
+    margin: 2px 0;
+    gap: 4px;
+  }
+  .ap-picker .ap-actions {
+    flex-wrap: nowrap;
+  }
+  .ap-actions .ap-strip {
+    flex: 1;
+  }
+  .ap-picker .ap-summary {
+    margin: 0;
+  }
+}

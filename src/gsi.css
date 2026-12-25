@@ -1,0 +1,361 @@
+.gsi {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  --gs-ok: #89d4b8;
+  --gs-pad: clamp(16px, 2.2vw, 28px);
+}
+.gsi :is(h1, h2, h3, p, ol, dl, dd) {
+  margin: 0;
+}
+.gsi h1 {
+  font:
+    600 clamp(23px, 3vw, 36px) Cinzel,
+    serif;
+  margin-top: 10px;
+}
+.gsi h2 {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.gsi
+  :is(
+    .gs-head,
+    small,
+    button,
+    h2,
+    .gs-live,
+    .gs-vitals,
+    .gs-vitals span,
+    .gs-speed,
+    .gs-switch,
+    .gs-privacy,
+    .gs-metrics div,
+    .gs-summary
+  ) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gsi :is(.gs-head, .gs-live, .gs-summary, .gs-switch) {
+  flex-wrap: wrap;
+}
+.gsi :is(.gs-head, .gs-metrics div, .gs-summary) {
+  justify-content: space-between;
+}
+.gsi
+  :is(
+    h2 svg,
+    small,
+    strong,
+    .gs-empty svg,
+    .gs-speed svg,
+    .gs-speed b,
+    .gs-live b,
+    .gs-warn,
+    .gs-related
+  ) {
+  color: var(--gold);
+}
+.gsi :is(small, .gs-label) {
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.gsi :is(button, select) {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #12151a;
+  min-height: 42px;
+  padding: 8px 13px;
+  font-size: 14px;
+  max-width: 100%;
+  font-weight: 650;
+}
+.gsi button:not(:disabled):hover,
+.gsi button[aria-pressed="true"] {
+  border-color: #ebc58360;
+  color: var(--gold);
+  background: #ebc5830d;
+}
+.gsi button svg {
+  width: 16px;
+  height: 16px;
+}
+.gsi :is(p, time, dt, .gs-label, .gs-storage span, .gs-speed, li div > div) {
+  color: var(--muted);
+  font-size: 13px;
+}
+.gsi p {
+  margin-top: 8px;
+}
+.gsi p[role="alert"] {
+  color: #ffb7a8;
+}
+.gsi .gs-on {
+  color: var(--gs-ok);
+}
+.gs-lead,
+.gs-grid > article,
+.gs-grid > aside {
+  padding: var(--gs-pad);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  min-width: 0;
+}
+.gs-lead {
+  background: linear-gradient(110deg, #ebc5830a, transparent 70%), var(--panel);
+}
+.gs-live {
+  margin: 14px 0;
+  font-size: 14px;
+}
+.gs-vitals > span {
+  border-left: 1px solid var(--line);
+  padding-inline: 12px;
+}
+.gsi :is(.gs-hero, .gs-inventory, .gs-match) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.gsi :is(.gs-match, .gs-inventory, .gs-vitals) {
+  flex-wrap: wrap;
+}
+.gs-hero b {
+  font-weight: 700;
+}
+.gs-live .gs-hero b {
+  font-size: 18px;
+}
+.gs-portrait,
+.gs-item {
+  width: 46px;
+  aspect-ratio: 16 / 9;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px #d7bd8033;
+}
+.gs-live .gs-portrait {
+  width: 94px;
+}
+.gsi .gs-inventory {
+  gap: 4px;
+}
+.gs-live .gs-inventory {
+  margin-left: auto;
+}
+.gsi .gs-inventory button {
+  padding: 0;
+  border-radius: 4px;
+  min-height: 0;
+}
+.gsi .gs-inventory button:hover {
+  border-color: var(--gold);
+}
+.gs-item {
+  width: 35px;
+  aspect-ratio: 1.38;
+}
+.gs-live .gs-item {
+  width: 50px;
+}
+.gs-unknown {
+  max-width: 100%;
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: capitalize;
+  color: var(--muted);
+}
+.gs-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(310px, 30%);
+  gap: 20px;
+  align-items: start;
+  margin-top: 20px;
+}
+.gs-empty {
+  text-align: center;
+  min-height: 395px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 20px;
+}
+.gs-empty svg {
+  margin-bottom: 12px;
+}
+.gs-empty p {
+  max-width: 300px;
+}
+.gs-summary {
+  margin: 18px 0 14px;
+  font-size: 14px;
+}
+.gsi :is(.gs-summary b, li b, .gs-row, .gs-live b, li > span) {
+  text-transform: capitalize;
+}
+.gsi .gs-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+.gs-stats dd {
+  font-weight: 700;
+  font-size: clamp(16px, 1.6vw, 21px);
+  margin-top: 4px;
+}
+.gs-related {
+  margin-bottom: 10px;
+}
+.gsi .gs-switch {
+  gap: 6px;
+}
+.gsi .gs-switch button {
+  font-size: 13px;
+  gap: 7px;
+  padding-inline: 10px;
+}
+.gsi ol {
+  padding: 0;
+  list-style: none;
+}
+.gsi li {
+  display: grid;
+  align-items: baseline;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  font-size: 14px;
+}
+.gsi li > span {
+  font-size: 12px;
+  font-weight: 650;
+}
+.gsi li:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.gs-row {
+  display: grid;
+  grid-template-columns: 70px minmax(135px, 1fr) 60px minmax(0, 1.5fr);
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  font-size: 13px;
+}
+.gsi summary {
+  cursor: pointer;
+}
+.gsi summary:hover,
+.gsi details[open] {
+  background: #11141a;
+}
+.gsi pre {
+  padding: 12px;
+  max-height: 320px;
+  overflow: auto;
+  font-size: 13px;
+}
+.gs-pages,
+.gs-storage {
+  margin: 18px 0;
+}
+.gs-speed {
+  margin-top: 14px;
+  border-block: 1px solid var(--line);
+  padding-block: 14px;
+  flex-wrap: wrap;
+}
+.gs-speed b {
+  font-size: 18px;
+}
+.gsi .gs-metrics {
+  margin: 12px 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.gs-metrics div {
+  padding-block: 4px;
+}
+.gs-metrics dd {
+  font-size: 14px;
+  font-weight: 700;
+}
+.gsi aside label {
+  font-size: 13px;
+  color: var(--muted);
+}
+.gsi aside select {
+  width: 100%;
+  display: block;
+  margin-top: 6px;
+  color: #f6f4ef;
+}
+.gsi .gs-privacy {
+  font-size: 12px;
+  margin-top: 12px;
+}
+.gsi dialog .gs-head {
+  margin-top: 20px;
+}
+.gsi dialog .primary {
+  width: auto;
+  background: var(--gold);
+  color: #101318;
+}
+@media (max-width: 880px) {
+  .gs-grid {
+    grid-template-columns: 1fr;
+  }
+  .gs-empty {
+    min-height: 210px;
+  }
+}
+@media (max-width: 560px) {
+  .gsi .gs-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .gsi li {
+    grid-template-columns: 1fr auto;
+    gap: 3px 8px;
+  }
+  .gsi li time {
+    grid-column: 1/-1;
+  }
+  .gs-row {
+    grid-template-columns: 70px 1fr 60px;
+  }
+  .gs-row > span:last-child {
+    grid-column: 1/-1;
+  }
+  .gs-label {
+    display: none;
+  }
+  .gsi .gs-switch button {
+    font-size: 12px;
+    padding-inline: 7px;
+  }
+  .gs-live .gs-inventory {
+    margin-left: 0;
+  }
+  .gs-vitals > span {
+    padding-inline: 0;
+    border: 0;
+    font-size: 12px;
+  }
+  .gs-row .gs-hero {
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+}
+.gsi .gs-coverage {
+  margin: -6px 0 20px;
+}

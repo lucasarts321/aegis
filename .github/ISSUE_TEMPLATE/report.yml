@@ -1,0 +1,40 @@
+name: Something is wrong
+description: Bad advice, a misread screen, or a crash
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Aegis version
+      description: In Setup, or in the name of the setup file.
+      placeholder: 1.15.1
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen resolution in Dota
+      placeholder: 2560 x 1440
+    validations:
+      required: true
+  - type: input
+    id: hero
+    attributes:
+      label: Hero and round
+      placeholder: Dawnbreaker, shop after round 6
+  - type: textarea
+    id: said
+    attributes:
+      label: What Aegis said
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and why
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: Screenshot
+      description: Drag in a picture of the whole Dota screen. Cover player names and chat first, because everyone can see this report.
