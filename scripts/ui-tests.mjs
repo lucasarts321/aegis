@@ -37,7 +37,10 @@ const run = (name) =>
         // Shown on the pull request, without opening the log.
         if (process.env.GITHUB_ACTIONS)
           console.log(
-            "::error title=" + name + "::" + text.trim().replace(/\r?\n/g, "%0A"),
+            "::error title=" +
+              name +
+              "::" +
+              text.trim().replace(/\r?\n/g, "%0A"),
           );
       }
       done();
