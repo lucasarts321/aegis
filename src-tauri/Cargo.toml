@@ -2,7 +2,7 @@
 name="aegis"
 license="MIT"
 repository="https://github.com/lucasarts321/aegis"
-version="1.15.1"
+version="1.16.0"
 edition="2021"
 [build-dependencies]
 tauri-build="2"

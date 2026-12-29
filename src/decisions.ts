@@ -10,7 +10,7 @@ import type { Reading } from "./vision";
 export const saveEverything = true;
 
 export type Panel = {
-  kind: "shop" | "souvenir" | "npc" | "unknown";
+  kind: "shop" | "souvenir" | "npc" | "draft" | "unknown";
   status: "read" | "partial" | "unread";
   /** The same panel keeps its key from frame to frame. */
   key: string;

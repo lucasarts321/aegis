@@ -44,6 +44,8 @@ export type DecodedSignal = {
   active: boolean;
   status: string;
   midway?: boolean;
+  /** Heroes are being picked. `picked` is the player's own, once locked in. */
+  draft?: { picked?: string };
   match?: string;
   hero?: string;
   level?: number;
@@ -280,6 +282,14 @@ export function decodeSignal(
   const state = slug(frame.map?.game_state);
   const midway = mode(frame);
   if (midway === false) return { ...inactive("Outside Midway"), midway };
+  if (midway && /(heroselection|strategytime)$/.test(state)) {
+    const picked = decodePlayer(frame, entries, midway).hero;
+    return {
+      ...inactive("Waiting for gameplay"),
+      midway,
+      draft: picked ? { picked } : {},
+    };
+  }
   if (
     /(postgame|disconnect|heroselection|waitforplayerstoload|strategytime|init)$/.test(
       state,

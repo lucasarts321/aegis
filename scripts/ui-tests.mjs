@@ -8,8 +8,16 @@ import { existsSync, readdirSync } from "node:fs";
 spawnSync(process.execPath, ["scripts/placeholders.mjs"], { stdio: "inherit" });
 const named = process.argv.slice(2);
 const read = existsSync(".work/vision-shop.json");
+const { pictures: draft } = await import("../tests/draft-frames.mjs");
 const needsRead = ["sync", "ai-guard-ui"];
-const other = ["art", "nav", "pictures", "puppet-archive", "target-catalog"];
+const other = [
+  "draft-frames",
+  "art",
+  "nav",
+  "pictures",
+  "puppet-archive",
+  "target-catalog",
+];
 const names = readdirSync("tests")
   .filter((f) => /^[\w-]+\.mjs$/.test(f))
   .map((f) => f.slice(0, -4))
@@ -17,6 +25,10 @@ const names = readdirSync("tests")
 const failed = [];
 let finished = 0;
 const queue = names.filter((n) => {
+  if (n === "draft-ui" && draft.skip) {
+    console.log("SKIP draft-ui, " + draft.skip);
+    return false;
+  }
   if (read || !needsRead.includes(n)) return true;
   console.log("SKIP " + n + ", run the local_ocr test first");
   return false;

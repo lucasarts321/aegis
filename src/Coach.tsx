@@ -2,7 +2,9 @@ import { HudWatch, type HudRead } from "./hud";
 import { buildDirection, looseReminders, shopPlan } from "./shop-plan";
 import { isTauri } from "@tauri-apps/api/core";
 import { Views } from "./Views";
-import Ready, { type PhoneStatus } from "./Ready";
+import Ready, { percent, type PhoneStatus } from "./Ready";
+import DraftView, { useDraft } from "./DraftView";
+import { draftPicks, pickReason } from "./draft";
 import type { Row } from "./journal";
 import { openers } from "./hero-facts";
 import { remember, suggestions, surprise } from "./next-hero";
@@ -92,6 +94,7 @@ import {
   rewardIcon,
   canShowHome,
   homeCue,
+  draftCue,
   type Cue,
   type Goal,
   type Home,
@@ -343,6 +346,8 @@ function Roster({
   );
 }
 
+/** Win rate that a finished hero must add before it is worth naming. */
+const safer = 0.04;
 export default function Coach(props: Props) {
   const { entries, error } = useLibrary();
   const heroes = entries.filter(
@@ -391,6 +396,11 @@ export default function Coach(props: Props) {
     setChosen(name);
   }, []);
   const run = props.runs?.[0];
+  const drafting = feed.auto ? feed.signal.draft : undefined;
+  const { read: seats, locked } = useDraft(feed.signal, watch, heroes);
+  useEffect(() => {
+    if (drafting) setView("now");
+  }, [!!drafting]);
   const next = useMemo(
     () =>
       suggestions(
@@ -400,17 +410,24 @@ export default function Coach(props: Props) {
           .map((e) => e.name),
         isWon,
         props.runs,
-      ).map((row) => ({
-        ...row,
-        entry: entries.find(
-          (e) =>
-            e.collection === "midway" &&
-            e.kind === "hero" &&
-            e.name === row.name,
-        )!,
-      })),
-    [props.book, entries, isWon, props.runs],
+      )
+        .map((row) => ({
+          ...row,
+          entry: entries.find(
+            (e) =>
+              e.collection === "midway" &&
+              e.kind === "hero" &&
+              e.name === row.name,
+          )!,
+        }))
+        // A hero that isn't unlocked can't be the next one to play.
+        .sort((a, b) => +locked.includes(a.name) - +locked.includes(b.name)),
+    [props.book, entries, isWon, props.runs, locked],
   );
+  const ready = useMemo(() => {
+    const free = next.filter((n) => !locked.includes(n.name));
+    return free.length ? free : next;
+  }, [next, locked]);
   // Someone new each time Aegis opens and after each run.
   const shownAfter = useRef<string>(undefined);
   useEffect(() => {
@@ -419,8 +436,8 @@ export default function Coach(props: Props) {
     if (shownAfter.current === after && next.some((n) => n.name === chosen))
       return;
     shownAfter.current = after;
-    choose(surprise(next, run?.hero));
-  }, [next, chosen, choose, run?.key, run?.hero, props.bookPending]);
+    choose(surprise(ready, run?.hero));
+  }, [ready, next, chosen, choose, run?.key, run?.hero, props.bookPending]);
   const home = useMemo((): Home | undefined => {
     const row = next.find((n) => n.name === chosen);
     if (!row || props.bookPending) return;
@@ -461,8 +478,81 @@ export default function Coach(props: Props) {
     run,
     feed.signal.status,
   ]);
+  const picked = drafting?.picked;
+  const draft = useMemo((): Home | undefined => {
+    if (!drafting) return;
+    const { done, total } = props.goal;
+    const all = done >= total;
+    const picks = draftPicks(
+      heroes.map((e) => e.name),
+      isWon,
+      seats,
+      locked,
+    );
+    const name = picked ?? picks[0]?.name;
+    const entry = heroes.find((e) => e.name === name);
+    if (!entry) return;
+    // Someone who only wants the win should know about a much safer hero.
+    const safest = picks
+      .filter((p) => !p.needed)
+      .find((p) => p.rate >= picks[0].rate + safer);
+    const others = picks.slice(1, safest ? 2 : 3);
+    if (safest && !others.includes(safest)) others.push(safest);
+    const team = seats?.taken ?? [];
+    return {
+      hero: { ...badge(entry), render: `renders/${entry.key}.png` },
+      why: picked
+        ? "Locked in. Your first souvenir choice comes right after the start."
+        : pickReason(picks[0], team, all),
+      souvenirs: picked
+        ? openers(props.book, picked).best.map((o) => ({
+            name: o.name,
+            path:
+              entries.find((e) => e.kind === "souvenir" && e.name === o.name)
+                ?.path ?? "",
+            rate: o.rate,
+          }))
+        : [],
+      done,
+      total,
+      note: picked
+        ? "Your plan starts with the match."
+        : !watch
+          ? "Shop reading is paused, so check that the hero is free."
+          : !seats
+            ? "Reading the pick screen. Keep Dota in front."
+            : team.length
+              ? "Picked by your team: " + team.join(", ") + "."
+              : "Nobody on your team has picked yet.",
+      draft: {
+        label: picked ? "Your hero" : "Pick this hero",
+        others: picked
+          ? []
+          : others.map((p) => ({
+              ...badge(heroes.find((e) => e.name === p.name)!),
+              note:
+                "About " +
+                percent(p.rate) +
+                (all ? "" : p.needed ? ", still needed" : ", already won"),
+            })),
+      },
+    };
+  }, [
+    !!drafting,
+    picked,
+    seats,
+    locked,
+    watch,
+    isWon,
+    entries,
+    props.book,
+    props.goal,
+  ]);
   useEffect(() => {
-    if (hero || !heroes.length) return;
+    if (draft) props.publish(draftCue(draft));
+  }, [draft, props.publish]);
+  useEffect(() => {
+    if (draft || hero || !heroes.length) return;
     const status = feed.auto ? feed.signal.status : "",
       problem = feed.auto ? feed.signal.problem : undefined;
     props.publish(
@@ -478,6 +568,7 @@ export default function Coach(props: Props) {
     feed.signal.status,
     feed.signal.problem,
     home,
+    draft,
   ]);
   if (error || !heroes.length)
     return (
@@ -500,6 +591,16 @@ export default function Coach(props: Props) {
     />
   );
   const last = hero ? "" : saved("active");
+  // Until the match starts, this comes before the last run's board.
+  if (draft && view === "now")
+    return (
+      <>
+        <LinkBar feed={feed} watch={watch} setWatch={setWatch}>
+          {isTauri() && tabs}
+        </LinkBar>
+        <DraftView home={draft} entries={entries} />
+      </>
+    );
   if (!hero)
     return (
       <>
@@ -517,7 +618,7 @@ export default function Coach(props: Props) {
             next={next.map((n) => n.entry)}
             run={run}
             choose={(e) => choose(e.name)}
-            another={() => choose(surprise(next, chosen))}
+            another={() => choose(surprise(ready, chosen))}
           />
         ) : (
           <Roster heroes={heroes} start={start} />

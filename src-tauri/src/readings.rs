@@ -111,7 +111,7 @@ impl Store {
     }
     fn add(&self, n: &Note, ms: u64, jpg: Option<Vec<u8>>) -> Result<i64, String> {
         if n.session <= 0
-            || !["shop", "souvenir", "npc", "unknown"].contains(&n.kind.as_str())
+            || !["shop", "souvenir", "npc", "draft", "unknown"].contains(&n.kind.as_str())
             || !["read", "partial", "unread"].contains(&n.status.as_str())
         {
             return Err("Unknown kind of reading.".into());

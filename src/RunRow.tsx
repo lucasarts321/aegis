@@ -14,6 +14,7 @@ import type { Scores } from "./scores";
 import { gaps, type Gap } from "./run-details";
 import { Art, type Entry } from "./reference";
 import RunReview from "./RunReview";
+import RunDamage from "./RunDamage";
 
 export const stats = {
   damage: "Damage",
@@ -215,6 +216,7 @@ export default function RunRow({
               )}
             </div>
           )}
+          <RunDamage run={run} />
           {!!run.shops?.length && (
             <RunReview boards={run.shops} library={library} />
           )}

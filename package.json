@@ -1,6 +1,6 @@
 {
   "name": "aegis",
-  "version": "1.15.1",
+  "version": "1.16.0",
   "description": "Coach for the Dota 2 mode Midway of Madness",
   "scripts": {
     "art": "node scripts/placeholders.mjs --remove && cargo run --release --manifest-path src-tauri/art/Cargo.toml --",

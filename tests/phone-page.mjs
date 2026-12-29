@@ -602,6 +602,37 @@ try {
       path: process.env.PHONE_SHOTS + "/home.png",
       fullPage: true,
     });
+  // While heroes are being picked the same screen names one, and two others.
+  publish({
+    title: "Pick Oracle",
+    detail: home.why,
+    gold: 0,
+    speechKey: "draft:Oracle",
+    view: {
+      home: {
+        ...home,
+        souvenirs: [],
+        note: "Picked by your team: Lina, Mars.",
+        draft: {
+          label: "Pick this hero",
+          others: [
+            { ...icon("shredder"), note: "About 41%, still needed" },
+            { ...icon("legion_commander"), note: "About 48%, already won" },
+          ],
+        },
+      },
+    },
+  });
+  await visible("Pick this hero");
+  await visible("Also good right now");
+  await visible("About 48%, already won");
+  await visible("Picked by your team: Lina, Mars.");
+  assert.equal(await page.getByText("Next hero for Baby Roshan").count(), 0);
+  if (process.env.PHONE_SHOTS)
+    await page.screenshot({
+      path: process.env.PHONE_SHOTS + "/draft.png",
+      fullPage: true,
+    });
   publish(shop);
   await visible(shop.title);
   assert.equal(await page.locator("#home").isVisible(), false);

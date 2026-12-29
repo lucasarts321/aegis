@@ -16,6 +16,8 @@ export type JournalRun = {
   notes: string;
   /** When the match ended, or was last seen. */
   at?: number;
+  /** Hero level at the end, from Dota’s feed. */
+  level?: number;
   /** Dota’s feed session, to match what was read during play. */
   session?: number;
   /** The rest are reference IDs. */
@@ -105,6 +107,7 @@ export function completedRuns(rows: Ending[], entries: Entry[]): JournalRun[] {
       kills: "",
       taken: "",
       deaths: String(integer(frame.player?.deaths, 99999) ?? ""),
+      level,
       notes,
       at: row.end,
       session: row.session,

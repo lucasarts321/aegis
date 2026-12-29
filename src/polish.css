@@ -229,6 +229,16 @@
 .next-first li:first-child > div > span {
   color: var(--gold);
 }
+.home.draft {
+  grid-template-columns: minmax(0, 1fr);
+}
+.draft .next-first ol {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+.home .draft-note {
+  color: #cdd5dc;
+  font-size: 16px;
+}
 .home-courier {
   display: flex;
   flex-direction: column;

@@ -230,6 +230,7 @@ export function enrich(
   if (fact && fact.hero === run.hero) {
     full.at ??= fact.at;
     full.deaths ||= fact.deaths;
+    full.level ??= fact.level;
     if (full.outcome === "Result unknown") full.outcome = fact.outcome;
     if (!full.gear?.length) full.gear = fact.gear;
     if (!full.souvenirs?.length) full.souvenirs = fact.souvenirs;

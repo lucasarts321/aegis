@@ -3,6 +3,7 @@
 A coach for **Midway of Madness**, the Dota 2 mode, on Windows. It reads the shop on your screen and tells you what to buy, pin and reroll, on your PC and on your phone.
 
 - **A plan for every shop.** It looks ahead to the later shops and says what to buy, in which order and what to save for.
+- **Help on the pick screen.** It suggests a hero that is still free, that you need and that fits your team.
 - **Every reward has a suggestion.** Souvenirs, augments and the characters you meet between fights. When it isn't sure, it says **Likely** and tells you what to check.
 - **Based on public matches.** Items, augments and first souvenirs are weighed by how they did for your hero.
 - **It plays nothing for you.** Aegis looks at the screen and at the data feed that Dota offers. It sends no clicks or keys to the game and never touches its memory.

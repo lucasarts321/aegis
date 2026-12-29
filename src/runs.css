@@ -443,3 +443,34 @@ article[data-picked="true"] .run-pick {
   height: 32px;
   border-radius: 6px;
 }
+
+/* Final damage of a run next to winning players of the same hero. */
+.run-damage dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+.run-damage dl > div {
+  padding: 14px 16px;
+  border: 1px solid #ffffff1c;
+  border-radius: 12px;
+  background: #1b2530;
+}
+.run-damage dt,
+.run-damage dd small,
+.run-damage > small {
+  color: var(--muted);
+}
+.run-damage dd {
+  margin: 4px 0 0;
+}
+.run-damage dd small {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+.run-damage > small {
+  display: block;
+  margin-top: 12px;
+}

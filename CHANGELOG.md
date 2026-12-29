@@ -1,5 +1,10 @@
 # Changes
 
+## 1.16
+
+- **Hero suggestions on the pick screen.** AEGIS reads who is free, picked or locked, and suggests a hero you still need that fits the team. Keep Dota in front while you pick.
+- **Damage next to winning players.** When a run has its final counts, Review compares your damage and boss damage with public wins on the same hero.
+
 ## 1.15.1
 
 - **Pins name the part.** A pin for an augment on a part says which part to pin.

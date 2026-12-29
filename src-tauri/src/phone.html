@@ -625,6 +625,11 @@
       #home li span:nth-child(2) {
         flex: 1;
       }
+      #home li small {
+        display: block;
+        color: #aab4be;
+        font-weight: 600;
+      }
       #home li:first-child b {
         color: var(--gold);
       }
@@ -1686,9 +1691,11 @@
           tag(
             "p",
             "",
-            h.done < h.total
-              ? "Next hero for Baby Roshan"
-              : "A strong hero for your next run",
+            h.draft
+              ? h.draft.label
+              : h.done < h.total
+                ? "Next hero for Baby Roshan"
+                : "A strong hero for your next run",
           ),
           tag("h1", "", h.hero.name),
         );
@@ -1699,6 +1706,20 @@
           name,
         );
         about.append(tag("p", "", h.why));
+        const others = h.draft?.others || [];
+        if (others.length) {
+          const list = tag("ul");
+          list.append(
+            ...others.map((o) => {
+              const row = tag("li"),
+                text = tag("span", "", o.name);
+              text.append(tag("small", "", o.note));
+              row.append(art(o, "Shield"), text);
+              return row;
+            }),
+          );
+          about.append(tag("h2", "", "Also good right now"), list);
+        }
         if (h.souvenirs.length) {
           const list = tag("ul");
           list.append(
@@ -1755,7 +1776,9 @@
           new Set([
             large,
             "midway/baby-roshan.png",
-            ...[h.hero, ...h.souvenirs, h.last?.hero].map((p) => p?.path),
+            ...[h.hero, ...others, ...h.souvenirs, h.last?.hero].map(
+              (p) => p?.path,
+            ),
           ]),
         );
       }

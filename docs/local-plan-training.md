@@ -222,6 +222,19 @@ Should teammates' roles change the build? Checked on 137,981 public Puppet King 
 - Choosing the first souvenir by the teammates' roles did no better than choosing it by hero alone, on games it had not seen.
 - So the shop has no new team rule. A role gap matters a little when picking heroes, not when buying items.
 
+## Hero picking
+
+What to suggest on the pick screen, from the same 137,981 games. `scripts/draft-book.mjs` fits one number per hero, one per pair of heroes, and the team's account upgrades, into `src/draft-book.json`.
+
+- The hero matters most: about 50% for Legion Commander down to 24% for Spirit Breaker, at equal upgrades. Plain win rates hide part of this, because some heroes are mostly played on upgraded accounts. Legion Commander is 43% in the plain numbers.
+- The order holds over time: the older and newer half of the games agree (r 0.93).
+- Teammates matter a little. In games the model had not seen, the worst fifth of teams by pairs won 2.6 points less than their heroes suggest, and the best fifth 1.1 points more (±1).
+- Aegis's four roles added almost nothing on unseen games, so the suggestion uses pairs instead of roles.
+
+The game feed announces the pick screen but not the teammates, so `src/draft.ts` reads the row of portraits: free, picked by a teammate (gray) or not unlocked (padlock). It was checked on five frames of one real draft, 21 December 2026 at 3440 x 1440, with nothing misread. Portraits covered by a larger one are skipped until they show again. A hero that a teammate picked and this account has not unlocked may count only as locked. No example of that yet.
+
+Heroes without a win come first, because only those count for Baby Roshan. A finished hero is named when it wins at least 4 points more often. These numbers show what goes together with winning, not what causes it.
+
 ## Pattern search
 
 An open search on 137,981 public Puppet King games for what separates wins from losses. 1,645 patterns were tested on 60% of the games: 393 stood out, and 324 of those also held on the other 40%. Players were compared at the same hero, round, gold and account upgrades, and the strongest patterns again at the same level and deaths.

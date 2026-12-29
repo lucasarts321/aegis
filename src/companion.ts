@@ -32,6 +32,12 @@ export type Home = {
   last?: { hero: Icon; outcome: string };
   /** What to do now. */
   note: string;
+  /** Set while heroes are being picked. */
+  draft?: {
+    label: string;
+    /** The next best heroes. Empty once the player has one. */
+    others: (Icon & { note: string })[];
+  };
 };
 /** One step of the shop plan, already ticked off. */
 export type BoughtStep = { name: string; path?: string; cost?: number };
@@ -91,6 +97,16 @@ export function homeCue(home: Home): Cue {
     title: home.hero.name + " is next for Baby Roshan",
     detail: home.note,
     gold: 0,
+    view: { home },
+  };
+}
+export function draftCue(home: Home): Cue {
+  const picked = !home.draft?.others.length;
+  return {
+    title: (picked ? "" : "Pick ") + home.hero.name,
+    detail: home.why,
+    gold: 0,
+    ...(picked ? {} : { speechKey: "draft:" + home.hero.name }),
     view: { home },
   };
 }
