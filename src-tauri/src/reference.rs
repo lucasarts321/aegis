@@ -434,7 +434,7 @@ mod tests {
     }
 
     #[test]
-    fn verifies_installed_catalogs_when_available() {
+    fn verifies_catalogs_and_the_pictures_that_were_copied() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../reference");
         if !["midway", "dota"]
             .iter()
@@ -443,7 +443,11 @@ mod tests {
             return;
         }
         let data = tempfile::tempdir().unwrap();
-        let lib = Library::load(root, data.path().to_owned()).unwrap();
+        let lib = Library::load(root.clone(), data.path().to_owned()).unwrap();
+        // The pictures are not in the repository. See npm run art.
+        if !root.join("midway/baby-roshan.png").is_file() {
+            return;
+        }
         for path in &lib.paths {
             lib.image(path).unwrap_or_else(|e| panic!("{path} — {e}"));
         }

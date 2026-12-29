@@ -44,7 +44,17 @@ const run = (name) =>
       console.log(
         (code ? "FAIL " : "ok   ") + name + (code ? "\n" + text : ""),
       );
-      if (code) failed.push(name);
+      if (code) {
+        failed.push(name);
+        // Shown on the pull request, without opening the log.
+        if (process.env.GITHUB_ACTIONS)
+          console.log(
+            "::error title=" +
+              name +
+              "::" +
+              text.trim().replace(/\r?\n/g, "%0A"),
+          );
+      }
       done();
     });
   });
