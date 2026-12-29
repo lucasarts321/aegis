@@ -2,7 +2,7 @@ name: Tests
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: ["**"]
 permissions:
   contents: read
 concurrency:
@@ -13,8 +13,8 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -28,12 +28,12 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             ~/.cargo/registry
@@ -43,4 +43,12 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: cargo test --release --manifest-path src-tauri/art/Cargo.toml
-      - run: cargo test --release --manifest-path src-tauri/Cargo.toml
+      - name: Windows app tests
+        shell: bash
+        run: cargo test --release --manifest-path src-tauri/Cargo.toml 2>&1 | tee app.log
+      - name: Show what failed
+        if: failure()
+        shell: bash
+        run: |
+          grep -E 'FAILED|panicked|^error|exit code|assertion|left:|right:' app.log | head -20 |
+            while IFS= read -r line; do echo "::error::$line"; done

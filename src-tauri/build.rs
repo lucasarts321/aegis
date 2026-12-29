@@ -1,5 +1,17 @@
 fn main() {
-    tauri_build::build();
+    // With Microsoft's linker Tauri gives its manifest to the app only. The tests
+    // need it too, or Windows refuses to start them.
+    if std::env::var("CARGO_CFG_TARGET_ENV").as_deref() == Ok("msvc") {
+        let file = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("windows.manifest");
+        println!("cargo:rerun-if-changed={}", file.display());
+        println!("cargo:rustc-link-arg=/MANIFEST:EMBED");
+        println!("cargo:rustc-link-arg=/MANIFESTINPUT:{}", file.display());
+        let windows = tauri_build::WindowsAttributes::new_without_app_manifest();
+        let attributes = tauri_build::Attributes::new().windows_attributes(windows);
+        tauri_build::try_build(attributes).unwrap();
+    } else {
+        tauri_build::build();
+    }
     // Recent MinGW includes a fallback manifest. Tauri supplies its own.
     if cfg!(windows) && std::env::var("CARGO_CFG_TARGET_ENV").as_deref() == Ok("gnu") {
         if let Ok(result) = std::process::Command::new("gcc").arg("-dumpspecs").output() {
